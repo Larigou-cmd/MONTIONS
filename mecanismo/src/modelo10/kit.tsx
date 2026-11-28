@@ -11,8 +11,8 @@ import { SANS } from "../fonts";
 import { H, IN, OUT, P, W, it, rgba, tri } from "../lib";
 
 export const COR10 = {
-  BG0: "#03100d",
-  BG1: "#072019",
+  BG0: "#06211a", // clareado em 28/11/2026 (era #03100d): "o verde tá quase preto"
+  BG1: "#0d3a2e", // era #072019
   NEON: "#3dff8f", // caminho aceso, certo, solução
   LIMAO: "#f2e52e", // atenção
   LARANJA: "#ff9d3d", // fome (grelina)
@@ -102,7 +102,7 @@ export const Fundo10: React.FC<{ f: number; grade?: number }> = ({
     </svg>
     <AbsoluteFill
       style={{
-        background: `radial-gradient(ellipse 900px 1250px at 50% 46%, transparent 55%, ${rgba("#000000", 0.55)} 100%)`,
+        background: `radial-gradient(ellipse 900px 1250px at 50% 46%, transparent 55%, ${rgba("#000000", 0.4)} 100%)`,
       }}
     />
   </AbsoluteFill>

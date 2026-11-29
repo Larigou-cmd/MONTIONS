@@ -194,7 +194,7 @@ export const VideoElevador: React.FC<{ semAudio?: boolean }> = ({
         fim={tf(2.3)}
         tam={92}
       />
-      <Chip texto="ELE NÃO CAI ✓" ini={tf(2.34)} fim={tf(4.35)} y={400} fundo="#2bd47a" tam={62} />
+      <Chip texto="QUASE NUNCA CAI ✓" ini={tf(2.22)} fim={tf(4.35)} y={400} fundo="#2bd47a" tam={62} />
 
       <Titulo linhas={["VAMOS TIRAR", "AS PAREDES"]} ini={tf(7.4)} fim={tf(9.45)} />
       <Chip texto="CABOS DE AÇO" ini={tf(11.74)} fim={tf(13.05)} y={380} fundo="#ffcc22" tam={56} />

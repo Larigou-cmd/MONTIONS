@@ -9,7 +9,7 @@ Frase final (escrita primeiro): o elevador é uma gangorra com um contrapeso, e 
 - C (história): "Em 1854, um homem mandou cortar o cabo do elevador. Com ele em cima."
 
 ## Narração (gancho A), cerca de 170 palavras, uns 72 s
-E se o cabo do elevador arrebentar? Calma: ele não cai. E o motivo está escondido no poço.
+E se o cabo do elevador arrebentar? Calma: ele quase nunca cai. E o motivo está escondido no poço.
 
 Vamos tirar as paredes do prédio. O elevador é uma caixa pendurada em cabos de aço. Eles passam por uma roda lá em cima, girada por um motor.
 

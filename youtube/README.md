@@ -102,6 +102,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 93 | Para que serve a ondansetrona? (boneco de palito no Flow com o traço do PixVerse; voz dela, sem música, SFX do Openverse) | [93_ondansetrona.md](textos/93_ondansetrona.md) | [capa_ondansetrona.png](capas/capa_ondansetrona.png) |
 | 94 | A codeína vira morfina no seu fígado (1º vídeo no modelo molécula neon, fundo verde; voz dela, sem música, SFX do Openverse) | [94_codeina_vira_morfina.md](textos/94_codeina_vira_morfina.md) | [capa_codeina.png](capas/capa_codeina.png) |
 | 95 | Metformina baixa a vitamina B12? (Modelo 10 · Corpo aceso, fundo mais claro; voz dela tratada, sem música, SFX do Openverse e do SFX Kit) | [95_metformina_b12.md](textos/95_metformina_b12.md) | [capa_metformina_b12.png](capas/capa_metformina_b12.png) |
+| 96 | Agonia depois do soro: acatisia (1º vídeo com a farmacêutica pixel falando: Google Vids + boca no ElevenLabs Veed; voz dela, fundo arp CC0, SFX do Openverse) | [96_acatisia.md](textos/96_acatisia.md) | [capa_acatisia.png](capas/capa_acatisia.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

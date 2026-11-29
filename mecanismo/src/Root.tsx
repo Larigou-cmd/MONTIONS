@@ -1,4 +1,5 @@
 import { VideoAcatisia, VideoAcatisiaVids, VideoAcatisiaEleven, DURATION_ACATISIA } from "./acatisiaFlow/Video";
+import { CapaAcatisia } from "./acatisiaFlow/Capa";
 import { VideoMetforminaB12, CapaMetforminaB12, DURATION_METFORMINA_B12 } from "./metforminaB12/Video";
 import { VideoCodeinaPrevia, VideoCodeina, CapaCodeina, DURATION_CODEINA_PREVIA } from "./codeinaMolecula/Video";
 import { CodeinaEstilo, DURATION_CODEINA_ESTILO } from "./codeinaMolecula/Estilo";
@@ -1100,6 +1101,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Acatisia" component={VideoAcatisia} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaVids" component={VideoAcatisiaVids} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaEleven" component={VideoAcatisiaEleven} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
+    <Composition id="CapaAcatisia" component={CapaAcatisia} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition
       id="Ondansetrona"
       component={VideoOndansetrona}

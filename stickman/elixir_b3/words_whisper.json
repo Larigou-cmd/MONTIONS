@@ -1,0 +1,859 @@
+{
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.22,
+   "word": "Esse"
+  },
+  {
+   "start": 0.22,
+   "end": 0.74,
+   "word": "charope"
+  },
+  {
+   "start": 0.74,
+   "end": 0.94,
+   "word": "foi"
+  },
+  {
+   "start": 0.94,
+   "end": 1.38,
+   "word": "testado"
+  },
+  {
+   "start": 1.38,
+   "end": 1.52,
+   "word": "no"
+  },
+  {
+   "start": 1.52,
+   "end": 2.02,
+   "word": "sabor,"
+  },
+  {
+   "start": 2.42,
+   "end": 2.52,
+   "word": "na"
+  },
+  {
+   "start": 2.52,
+   "end": 2.88,
+   "word": "cor"
+  },
+  {
+   "start": 2.88,
+   "end": 3.26,
+   "word": "e"
+  },
+  {
+   "start": 3.26,
+   "end": 3.38,
+   "word": "no"
+  },
+  {
+   "start": 3.38,
+   "end": 3.8,
+   "word": "cheiro."
+  },
+  {
+   "start": 4.28,
+   "end": 4.5,
+   "word": "Só"
+  },
+  {
+   "start": 4.5,
+   "end": 4.82,
+   "word": "ninguém"
+  },
+  {
+   "start": 4.82,
+   "end": 5.5,
+   "word": "testou"
+  },
+  {
+   "start": 5.5,
+   "end": 5.7,
+   "word": "se"
+  },
+  {
+   "start": 5.7,
+   "end": 5.84,
+   "word": "ele"
+  },
+  {
+   "start": 5.84,
+   "end": 6.36,
+   "word": "matava."
+  },
+  {
+   "start": 6.98,
+   "end": 7.34,
+   "word": "Estados"
+  },
+  {
+   "start": 7.34,
+   "end": 7.82,
+   "word": "Unidos,"
+  },
+  {
+   "start": 8.2,
+   "end": 9.72,
+   "word": "1937."
+  },
+  {
+   "start": 10.4,
+   "end": 10.54,
+   "word": "Uma"
+  },
+  {
+   "start": 10.54,
+   "end": 10.98,
+   "word": "empresa"
+  },
+  {
+   "start": 10.98,
+   "end": 11.32,
+   "word": "queria"
+  },
+  {
+   "start": 11.32,
+   "end": 11.64,
+   "word": "vender"
+  },
+  {
+   "start": 11.64,
+   "end": 11.8,
+   "word": "um"
+  },
+  {
+   "start": 11.8,
+   "end": 12.28,
+   "word": "remédio"
+  },
+  {
+   "start": 12.28,
+   "end": 12.52,
+   "word": "contra"
+  },
+  {
+   "start": 12.52,
+   "end": 13.18,
+   "word": "infecções,"
+  },
+  {
+   "start": 13.68,
+   "end": 13.8,
+   "word": "a"
+  },
+  {
+   "start": 13.8,
+   "end": 14.26,
+   "word": "sulfa"
+  },
+  {
+   "start": 14.26,
+   "end": 14.84,
+   "word": "nilamida,"
+  },
+  {
+   "start": 15.12,
+   "end": 15.24,
+   "word": "em"
+  },
+  {
+   "start": 15.24,
+   "end": 15.5,
+   "word": "versão"
+  },
+  {
+   "start": 15.5,
+   "end": 16.02,
+   "word": "líquida."
+  },
+  {
+   "start": 16.66,
+   "end": 16.78,
+   "word": "O"
+  },
+  {
+   "start": 16.78,
+   "end": 17.1,
+   "word": "químico"
+  },
+  {
+   "start": 17.1,
+   "end": 17.66,
+   "word": "dissolveu"
+  },
+  {
+   "start": 17.66,
+   "end": 17.76,
+   "word": "o"
+  },
+  {
+   "start": 17.76,
+   "end": 18.0,
+   "word": "pó"
+  },
+  {
+   "start": 18.0,
+   "end": 18.16,
+   "word": "num"
+  },
+  {
+   "start": 18.16,
+   "end": 18.64,
+   "word": "solvente"
+  },
+  {
+   "start": 18.64,
+   "end": 19.4,
+   "word": "adocicado"
+  },
+  {
+   "start": 19.4,
+   "end": 19.7,
+   "word": "e"
+  },
+  {
+   "start": 19.7,
+   "end": 19.96,
+   "word": "pôs"
+  },
+  {
+   "start": 19.96,
+   "end": 20.26,
+   "word": "sabor"
+  },
+  {
+   "start": 20.26,
+   "end": 20.44,
+   "word": "de"
+  },
+  {
+   "start": 20.44,
+   "end": 21.16,
+   "word": "framboesa."
+  },
+  {
+   "start": 21.52,
+   "end": 21.8,
+   "word": "Só"
+  },
+  {
+   "start": 21.8,
+   "end": 21.94,
+   "word": "que"
+  },
+  {
+   "start": 21.94,
+   "end": 22.04,
+   "word": "o"
+  },
+  {
+   "start": 22.04,
+   "end": 22.42,
+   "word": "problema"
+  },
+  {
+   "start": 22.42,
+   "end": 22.88,
+   "word": "estava"
+  },
+  {
+   "start": 22.88,
+   "end": 23.04,
+   "word": "no"
+  },
+  {
+   "start": 23.04,
+   "end": 23.7,
+   "word": "solvente."
+  },
+  {
+   "start": 24.2,
+   "end": 24.42,
+   "word": "Era"
+  },
+  {
+   "start": 24.42,
+   "end": 25.2,
+   "word": "diaitileno"
+  },
+  {
+   "start": 25.2,
+   "end": 25.78,
+   "word": "-glicol,"
+  },
+  {
+   "start": 26.12,
+   "end": 26.26,
+   "word": "um"
+  },
+  {
+   "start": 26.26,
+   "end": 26.68,
+   "word": "líquido"
+  },
+  {
+   "start": 26.68,
+   "end": 27.06,
+   "word": "usado"
+  },
+  {
+   "start": 27.06,
+   "end": 27.32,
+   "word": "como"
+  },
+  {
+   "start": 27.32,
+   "end": 27.64,
+   "word": "anti"
+  },
+  {
+   "start": 27.64,
+   "end": 28.38,
+   "word": "-congelante."
+  },
+  {
+   "start": 28.38,
+   "end": 28.98,
+   "word": "E"
+  },
+  {
+   "start": 28.98,
+   "end": 29.26,
+   "word": "ele"
+  },
+  {
+   "start": 29.26,
+   "end": 29.6,
+   "word": "é"
+  },
+  {
+   "start": 29.6,
+   "end": 29.7,
+   "word": "um"
+  },
+  {
+   "start": 29.7,
+   "end": 30.24,
+   "word": "veneno."
+  },
+  {
+   "start": 30.64,
+   "end": 30.8,
+   "word": "O"
+  },
+  {
+   "start": 30.8,
+   "end": 31.18,
+   "word": "charope"
+  },
+  {
+   "start": 31.18,
+   "end": 31.54,
+   "word": "chegou"
+  },
+  {
+   "start": 31.54,
+   "end": 31.72,
+   "word": "a"
+  },
+  {
+   "start": 31.72,
+   "end": 32.12,
+   "word": "15"
+  },
+  {
+   "start": 32.12,
+   "end": 32.74,
+   "word": "estados."
+  },
+  {
+   "start": 33.28,
+   "end": 33.54,
+   "word": "Muitos"
+  },
+  {
+   "start": 33.54,
+   "end": 34.16,
+   "word": "pacientes"
+  },
+  {
+   "start": 34.16,
+   "end": 34.42,
+   "word": "eram"
+  },
+  {
+   "start": 34.42,
+   "end": 34.94,
+   "word": "crianças"
+  },
+  {
+   "start": 34.94,
+   "end": 35.2,
+   "word": "com"
+  },
+  {
+   "start": 35.2,
+   "end": 35.36,
+   "word": "dor"
+  },
+  {
+   "start": 35.36,
+   "end": 35.52,
+   "word": "de"
+  },
+  {
+   "start": 35.52,
+   "end": 36.02,
+   "word": "garganta."
+  },
+  {
+   "start": 36.52,
+   "end": 36.8,
+   "word": "Mais"
+  },
+  {
+   "start": 36.8,
+   "end": 37.0,
+   "word": "de"
+  },
+  {
+   "start": 37.0,
+   "end": 37.36,
+   "word": "100"
+  },
+  {
+   "start": 37.36,
+   "end": 37.92,
+   "word": "pessoas"
+  },
+  {
+   "start": 37.92,
+   "end": 38.5,
+   "word": "morreram."
+  },
+  {
+   "start": 38.98,
+   "end": 39.3,
+   "word": "Quase"
+  },
+  {
+   "start": 39.3,
+   "end": 39.64,
+   "word": "todos"
+  },
+  {
+   "start": 39.64,
+   "end": 39.94,
+   "word": "os"
+  },
+  {
+   "start": 39.94,
+   "end": 40.36,
+   "word": "fiscais"
+  },
+  {
+   "start": 40.36,
+   "end": 40.46,
+   "word": "do"
+  },
+  {
+   "start": 40.46,
+   "end": 40.86,
+   "word": "governo"
+  },
+  {
+   "start": 40.86,
+   "end": 41.36,
+   "word": "saíram"
+  },
+  {
+   "start": 41.36,
+   "end": 41.66,
+   "word": "atrás"
+  },
+  {
+   "start": 41.66,
+   "end": 41.86,
+   "word": "dos"
+  },
+  {
+   "start": 41.86,
+   "end": 42.46,
+   "word": "frascos,"
+  },
+  {
+   "start": 42.66,
+   "end": 42.76,
+   "word": "de"
+  },
+  {
+   "start": 42.76,
+   "end": 43.06,
+   "word": "porta"
+  },
+  {
+   "start": 43.06,
+   "end": 43.26,
+   "word": "em"
+  },
+  {
+   "start": 43.26,
+   "end": 43.58,
+   "word": "porta."
+  },
+  {
+   "start": 44.02,
+   "end": 44.16,
+   "word": "E"
+  },
+  {
+   "start": 44.16,
+   "end": 44.44,
+   "word": "aqui"
+  },
+  {
+   "start": 44.44,
+   "end": 44.64,
+   "word": "vem"
+  },
+  {
+   "start": 44.64,
+   "end": 44.76,
+   "word": "o"
+  },
+  {
+   "start": 44.76,
+   "end": 45.36,
+   "word": "absurdo."
+  },
+  {
+   "start": 45.9,
+   "end": 46.4,
+   "word": "Nenhuma"
+  },
+  {
+   "start": 46.4,
+   "end": 46.74,
+   "word": "lei"
+  },
+  {
+   "start": 46.74,
+   "end": 47.24,
+   "word": "exigia"
+  },
+  {
+   "start": 47.24,
+   "end": 47.58,
+   "word": "teste"
+  },
+  {
+   "start": 47.58,
+   "end": 47.78,
+   "word": "de"
+  },
+  {
+   "start": 47.78,
+   "end": 48.36,
+   "word": "segurança."
+  },
+  {
+   "start": 48.78,
+   "end": 48.92,
+   "word": "A"
+  },
+  {
+   "start": 48.92,
+   "end": 49.24,
+   "word": "empresa"
+  },
+  {
+   "start": 49.24,
+   "end": 49.52,
+   "word": "só"
+  },
+  {
+   "start": 49.52,
+   "end": 49.8,
+   "word": "foi"
+  },
+  {
+   "start": 49.8,
+   "end": 50.3,
+   "word": "punida"
+  },
+  {
+   "start": 50.3,
+   "end": 50.58,
+   "word": "porque"
+  },
+  {
+   "start": 50.58,
+   "end": 50.96,
+   "word": "chamou"
+  },
+  {
+   "start": 50.96,
+   "end": 51.06,
+   "word": "o"
+  },
+  {
+   "start": 51.06,
+   "end": 51.36,
+   "word": "produto"
+  },
+  {
+   "start": 51.36,
+   "end": 51.7,
+   "word": "de"
+  },
+  {
+   "start": 51.7,
+   "end": 52.48,
+   "word": "elixir."
+  },
+  {
+   "start": 52.82,
+   "end": 52.96,
+   "word": "E"
+  },
+  {
+   "start": 52.96,
+   "end": 53.48,
+   "word": "elixir"
+  },
+  {
+   "start": 53.48,
+   "end": 53.8,
+   "word": "tinha"
+  },
+  {
+   "start": 53.8,
+   "end": 54.0,
+   "word": "que"
+  },
+  {
+   "start": 54.0,
+   "end": 54.18,
+   "word": "ter"
+  },
+  {
+   "start": 54.18,
+   "end": 54.48,
+   "word": "álcool."
+  },
+  {
+   "start": 54.48,
+   "end": 54.98,
+   "word": "Por"
+  },
+  {
+   "start": 54.98,
+   "end": 55.34,
+   "word": "isso,"
+  },
+  {
+   "start": 55.56,
+   "end": 55.74,
+   "word": "em"
+  },
+  {
+   "start": 55.74,
+   "end": 57.14,
+   "word": "1938,"
+  },
+  {
+   "start": 57.64,
+   "end": 58.0,
+   "word": "saiu"
+  },
+  {
+   "start": 58.0,
+   "end": 58.12,
+   "word": "a"
+  },
+  {
+   "start": 58.12,
+   "end": 58.3,
+   "word": "lei"
+  },
+  {
+   "start": 58.3,
+   "end": 58.46,
+   "word": "que"
+  },
+  {
+   "start": 58.46,
+   "end": 58.86,
+   "word": "obriga"
+  },
+  {
+   "start": 58.86,
+   "end": 59.18,
+   "word": "todo"
+  },
+  {
+   "start": 59.18,
+   "end": 59.34,
+   "word": "o"
+  },
+  {
+   "start": 59.34,
+   "end": 59.74,
+   "word": "remédio"
+  },
+  {
+   "start": 59.74,
+   "end": 60.08,
+   "word": "novo"
+  },
+  {
+   "start": 60.08,
+   "end": 60.36,
+   "word": "a"
+  },
+  {
+   "start": 60.36,
+   "end": 60.84,
+   "word": "provar"
+  },
+  {
+   "start": 60.84,
+   "end": 60.96,
+   "word": "que"
+  },
+  {
+   "start": 60.96,
+   "end": 61.06,
+   "word": "é"
+  },
+  {
+   "start": 61.06,
+   "end": 61.48,
+   "word": "seguro"
+  },
+  {
+   "start": 61.48,
+   "end": 61.98,
+   "word": "antes"
+  },
+  {
+   "start": 61.98,
+   "end": 62.2,
+   "word": "de"
+  },
+  {
+   "start": 62.2,
+   "end": 62.38,
+   "word": "ser"
+  },
+  {
+   "start": 62.38,
+   "end": 62.92,
+   "word": "vendido."
+  },
+  {
+   "start": 63.3,
+   "end": 63.56,
+   "word": "Manda"
+  },
+  {
+   "start": 63.56,
+   "end": 63.72,
+   "word": "pra"
+  },
+  {
+   "start": 63.72,
+   "end": 63.92,
+   "word": "quem"
+  },
+  {
+   "start": 63.92,
+   "end": 64.16,
+   "word": "acha"
+  },
+  {
+   "start": 64.16,
+   "end": 64.34,
+   "word": "que"
+  },
+  {
+   "start": 64.34,
+   "end": 64.76,
+   "word": "remédio"
+  },
+  {
+   "start": 64.76,
+   "end": 65.04,
+   "word": "nasce"
+  },
+  {
+   "start": 65.04,
+   "end": 65.34,
+   "word": "pronto."
+  },
+  {
+   "start": 65.88,
+   "end": 66.02,
+   "word": "Me"
+  },
+  {
+   "start": 66.02,
+   "end": 66.42,
+   "word": "siga"
+  },
+  {
+   "start": 66.42,
+   "end": 66.58,
+   "word": "para"
+  },
+  {
+   "start": 66.58,
+   "end": 66.88,
+   "word": "mais"
+  },
+  {
+   "start": 66.88,
+   "end": 67.22,
+   "word": "dicas"
+  },
+  {
+   "start": 67.22,
+   "end": 67.36,
+   "word": "de"
+  },
+  {
+   "start": 67.36,
+   "end": 68.16,
+   "word": "farmacologia"
+  },
+  {
+   "start": 68.16,
+   "end": 68.44,
+   "word": "e"
+  },
+  {
+   "start": 68.44,
+   "end": 69.16,
+   "word": "curiosidade"
+  },
+  {
+   "start": 69.16,
+   "end": 69.48,
+   "word": "sobre"
+  },
+  {
+   "start": 69.48,
+   "end": 69.64,
+   "word": "a"
+  },
+  {
+   "start": 69.64,
+   "end": 69.84,
+   "word": "área."
+  }
+ ]
+}

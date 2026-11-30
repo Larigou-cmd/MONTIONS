@@ -1,0 +1,7916 @@
+{
+ "version": 1,
+ "style": "B3",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "voice": {
+  "path": "narration.wav",
+  "lead": 0,
+  "tail": 0.6
+ },
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 0.72,
+   "text": "ESSE XAROPE"
+  },
+  {
+   "start": 0.74,
+   "end": 1.3599999999999999,
+   "text": "FOI TESTADO"
+  },
+  {
+   "start": 1.38,
+   "end": 2.86,
+   "text": "NO SABOR, NA COR"
+  },
+  {
+   "start": 2.88,
+   "end": 3.92,
+   "text": "E NO CHEIRO."
+  },
+  {
+   "start": 4.28,
+   "end": 5.48,
+   "text": "SÓ NINGUÉM TESTOU"
+  },
+  {
+   "start": 5.5,
+   "end": 6.48,
+   "text": "SE ELE MATAVA."
+  },
+  {
+   "start": 6.98,
+   "end": 9.84,
+   "text": "ESTADOS UNIDOS, 1937."
+  },
+  {
+   "start": 10.4,
+   "end": 11.3,
+   "text": "UMA EMPRESA QUERIA"
+  },
+  {
+   "start": 11.32,
+   "end": 12.26,
+   "text": "VENDER UM REMÉDIO"
+  },
+  {
+   "start": 12.28,
+   "end": 13.3,
+   "text": "CONTRA INFECÇÕES,"
+  },
+  {
+   "start": 13.68,
+   "end": 14.96,
+   "text": "A SULFANILAMIDA,"
+  },
+  {
+   "start": 15.12,
+   "end": 16.14,
+   "text": "EM VERSÃO LÍQUIDA."
+  },
+  {
+   "start": 16.66,
+   "end": 17.64,
+   "text": "O QUÍMICO DISSOLVEU"
+  },
+  {
+   "start": 17.66,
+   "end": 17.98,
+   "text": "O PÓ"
+  },
+  {
+   "start": 18.0,
+   "end": 19.38,
+   "text": "NUM SOLVENTE ADOCICADO"
+  },
+  {
+   "start": 19.4,
+   "end": 20.240000000000002,
+   "text": "E PÔS SABOR"
+  },
+  {
+   "start": 20.26,
+   "end": 21.28,
+   "text": "DE FRAMBOESA."
+  },
+  {
+   "start": 21.52,
+   "end": 22.400000000000002,
+   "text": "SÓ QUE O PROBLEMA"
+  },
+  {
+   "start": 22.42,
+   "end": 23.82,
+   "text": "ESTAVA NO SOLVENTE."
+  },
+  {
+   "start": 24.2,
+   "end": 25.9,
+   "text": "ERA DIETILENOGLICOL,"
+  },
+  {
+   "start": 26.12,
+   "end": 27.04,
+   "text": "UM LÍQUIDO USADO"
+  },
+  {
+   "start": 27.06,
+   "end": 28.36,
+   "text": "COMO ANTICONGELANTE."
+  },
+  {
+   "start": 28.38,
+   "end": 30.36,
+   "text": "E ELE É UM VENENO."
+  },
+  {
+   "start": 30.64,
+   "end": 31.52,
+   "text": "O XAROPE CHEGOU"
+  },
+  {
+   "start": 31.54,
+   "end": 32.86,
+   "text": "A QUINZE ESTADOS."
+  },
+  {
+   "start": 33.28,
+   "end": 34.13999999999999,
+   "text": "MUITOS PACIENTES"
+  },
+  {
+   "start": 34.16,
+   "end": 34.919999999999995,
+   "text": "ERAM CRIANÇAS"
+  },
+  {
+   "start": 34.94,
+   "end": 36.14,
+   "text": "COM DOR DE GARGANTA."
+  },
+  {
+   "start": 36.52,
+   "end": 37.9,
+   "text": "MAIS DE CEM PESSOAS"
+  },
+  {
+   "start": 37.92,
+   "end": 38.62,
+   "text": "MORRERAM."
+  },
+  {
+   "start": 38.98,
+   "end": 39.62,
+   "text": "QUASE TODOS"
+  },
+  {
+   "start": 39.64,
+   "end": 40.339999999999996,
+   "text": "OS FISCAIS"
+  },
+  {
+   "start": 40.36,
+   "end": 41.339999999999996,
+   "text": "DO GOVERNO SAÍRAM"
+  },
+  {
+   "start": 41.36,
+   "end": 42.58,
+   "text": "ATRÁS DOS FRASCOS,"
+  },
+  {
+   "start": 42.66,
+   "end": 43.7,
+   "text": "DE PORTA EM PORTA."
+  },
+  {
+   "start": 44.02,
+   "end": 44.62,
+   "text": "E AQUI VEM"
+  },
+  {
+   "start": 44.64,
+   "end": 45.48,
+   "text": "O ABSURDO:"
+  },
+  {
+   "start": 45.9,
+   "end": 47.22,
+   "text": "NENHUMA LEI EXIGIA"
+  },
+  {
+   "start": 47.24,
+   "end": 48.48,
+   "text": "TESTE DE SEGURANÇA."
+  },
+  {
+   "start": 48.78,
+   "end": 49.22,
+   "text": "A EMPRESA"
+  },
+  {
+   "start": 49.24,
+   "end": 50.279999999999994,
+   "text": "SÓ FOI PUNIDA"
+  },
+  {
+   "start": 50.3,
+   "end": 50.94,
+   "text": "PORQUE CHAMOU"
+  },
+  {
+   "start": 50.96,
+   "end": 51.339999999999996,
+   "text": "O PRODUTO"
+  },
+  {
+   "start": 51.36,
+   "end": 52.6,
+   "text": "DE \"ELIXIR\","
+  },
+  {
+   "start": 52.82,
+   "end": 53.779999999999994,
+   "text": "E ELIXIR TINHA"
+  },
+  {
+   "start": 53.8,
+   "end": 54.459999999999994,
+   "text": "QUE TER ÁLCOOL."
+  },
+  {
+   "start": 54.48,
+   "end": 57.26,
+   "text": "POR ISSO, EM 1938,"
+  },
+  {
+   "start": 57.64,
+   "end": 58.279999999999994,
+   "text": "SAIU A LEI"
+  },
+  {
+   "start": 58.3,
+   "end": 58.839999999999996,
+   "text": "QUE OBRIGA"
+  },
+  {
+   "start": 58.86,
+   "end": 60.059999999999995,
+   "text": "TODO REMÉDIO NOVO"
+  },
+  {
+   "start": 60.08,
+   "end": 61.459999999999994,
+   "text": "A PROVAR QUE É SEGURO"
+  },
+  {
+   "start": 61.48,
+   "end": 63.04,
+   "text": "ANTES DE SER VENDIDO."
+  },
+  {
+   "start": 63.3,
+   "end": 63.9,
+   "text": "MANDA PARA QUEM"
+  },
+  {
+   "start": 63.92,
+   "end": 64.74000000000001,
+   "text": "ACHA QUE REMÉDIO"
+  },
+  {
+   "start": 64.76,
+   "end": 65.46,
+   "text": "NASCE PRONTO."
+  },
+  {
+   "start": 65.88,
+   "end": 66.4,
+   "text": "ME SIGA"
+  },
+  {
+   "start": 66.42,
+   "end": 67.2,
+   "text": "PARA MAIS DICAS"
+  },
+  {
+   "start": 67.22,
+   "end": 68.14,
+   "text": "DE FARMACOLOGIA"
+  },
+  {
+   "start": 68.16,
+   "end": 69.14,
+   "text": "E CURIOSIDADES"
+  },
+  {
+   "start": 69.16,
+   "end": 69.96,
+   "text": "SOBRE A ÁREA."
+  }
+ ],
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 6.98,
+   "layers": [
+    {
+     "type": "group",
+     "id": "frasco1",
+     "x": 140,
+     "y": 820,
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco1-corpo",
+       "x": 0,
+       "y": 150.0,
+       "w": 250.0,
+       "h": 375.0,
+       "radius": 42.5,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco1-liquido",
+       "x": 15.0,
+       "y": 216.75,
+       "w": 220.0,
+       "h": 293.25,
+       "radius": 30.0,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "frasco1-gargalo",
+       "x": 82.5,
+       "y": 62.5,
+       "w": 85.0,
+       "h": 100.0,
+       "radius": 12.5,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco1-rolha",
+       "x": 72.5,
+       "y": 12.5,
+       "w": 105.0,
+       "h": 60.0,
+       "radius": 15.0,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "frasco1-rotulo",
+       "x": 37.5,
+       "y": 262.5,
+       "w": 175.0,
+       "h": 137.5,
+       "radius": 10.0,
+       "fill": "#e7e9eb"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "linha-sabor",
+     "x": 560,
+     "y": 640,
+     "from": 1.37,
+     "motion": {
+      "role": "information",
+      "reason": "A linha do teste entra quando a fala cita esse teste"
+     },
+     "keys": [
+      {
+       "t": 1.37,
+       "alpha": 0.25,
+       "x": 620
+      },
+      {
+       "t": 1.6700000000000002,
+       "alpha": 1,
+       "x": 560
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "ic-colher-concha",
+       "x": 40,
+       "y": 30,
+       "w": 110,
+       "h": 70,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "ic-colher-cabo",
+       "x": 140,
+       "y": 55,
+       "w": 140,
+       "h": 22,
+       "radius": 11,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "linha-sabor-caixa",
+       "x": 330,
+       "y": 0,
+       "w": 150,
+       "h": 150,
+       "radius": 22,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "linha-cor",
+     "x": 560,
+     "y": 860,
+     "from": 2.37,
+     "motion": {
+      "role": "information",
+      "reason": "A linha do teste entra quando a fala cita esse teste"
+     },
+     "keys": [
+      {
+       "t": 2.37,
+       "alpha": 0.25,
+       "x": 620
+      },
+      {
+       "t": 2.67,
+       "alpha": 1,
+       "x": 560
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "ic-gota",
+       "commands": [
+        [
+         "M",
+         150,
+         10
+        ],
+        [
+         "Q",
+         230,
+         110,
+         150,
+         140
+        ],
+        [
+         "Q",
+         70,
+         110,
+         150,
+         10
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#d98ea3",
+       "stroke": "#e7e9eb",
+       "lineWidth": 5
+      },
+      {
+       "type": "rect",
+       "id": "linha-cor-caixa",
+       "x": 330,
+       "y": 0,
+       "w": 150,
+       "h": 150,
+       "radius": 22,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "linha-cheiro",
+     "x": 560,
+     "y": 1080,
+     "from": 3.23,
+     "motion": {
+      "role": "information",
+      "reason": "A linha do teste entra quando a fala cita esse teste"
+     },
+     "keys": [
+      {
+       "t": 3.23,
+       "alpha": 0.25,
+       "x": 620
+      },
+      {
+       "t": 3.53,
+       "alpha": 1,
+       "x": 560
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "ic-cheiro-1",
+       "commands": [
+        [
+         "M",
+         60,
+         120
+        ],
+        [
+         "Q",
+         90,
+         70,
+         60,
+         30
+        ]
+       ],
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 9
+      },
+      {
+       "type": "path",
+       "id": "ic-cheiro-2",
+       "commands": [
+        [
+         "M",
+         130,
+         130
+        ],
+        [
+         "Q",
+         160,
+         75,
+         130,
+         20
+        ]
+       ],
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 9
+      },
+      {
+       "type": "path",
+       "id": "ic-cheiro-3",
+       "commands": [
+        [
+         "M",
+         200,
+         120
+        ],
+        [
+         "Q",
+         230,
+         70,
+         200,
+         30
+        ]
+       ],
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 9
+      },
+      {
+       "type": "rect",
+       "id": "linha-cheiro-caixa",
+       "x": 330,
+       "y": 0,
+       "w": 150,
+       "h": 150,
+       "radius": 22,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "visto-sabor",
+     "points": [
+      [
+       900,
+       725
+      ],
+      [
+       935,
+       765
+      ],
+      [
+       1000,
+       675
+      ]
+     ],
+     "color": "#e7e9eb",
+     "lineWidth": 12,
+     "from": 1.67,
+     "motion": {
+      "role": "information",
+      "reason": "O visto marca o teste que a narração acabou de citar"
+     },
+     "keys": [
+      {
+       "t": 1.67,
+       "progress": 0
+      },
+      {
+       "t": 2.02,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "visto-cor",
+     "points": [
+      [
+       900,
+       945
+      ],
+      [
+       935,
+       985
+      ],
+      [
+       1000,
+       895
+      ]
+     ],
+     "color": "#e7e9eb",
+     "lineWidth": 12,
+     "from": 2.67,
+     "motion": {
+      "role": "information",
+      "reason": "O visto marca o teste que a narração acabou de citar"
+     },
+     "keys": [
+      {
+       "t": 2.67,
+       "progress": 0
+      },
+      {
+       "t": 3.02,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "visto-cheiro",
+     "points": [
+      [
+       900,
+       1165
+      ],
+      [
+       935,
+       1205
+      ],
+      [
+       1000,
+       1115
+      ]
+     ],
+     "color": "#e7e9eb",
+     "lineWidth": 12,
+     "from": 3.53,
+     "motion": {
+      "role": "information",
+      "reason": "O visto marca o teste que a narração acabou de citar"
+     },
+     "keys": [
+      {
+       "t": 3.53,
+       "progress": 0
+      },
+      {
+       "t": 3.88,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "linha-seguranca",
+     "x": 560,
+     "y": 1320,
+     "from": 4.4,
+     "motion": {
+      "role": "information",
+      "reason": "Aparece o teste que ninguém fez: o de segurança"
+     },
+     "keys": [
+      {
+       "t": 4.4,
+       "alpha": 0.25,
+       "x": 620
+      },
+      {
+       "t": 4.75,
+       "alpha": 1,
+       "x": 560
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "ic-caveira-cranio",
+       "x": 70,
+       "y": 0,
+       "w": 150,
+       "h": 130,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "ic-caveira-queixo",
+       "x": 105,
+       "y": 105,
+       "w": 80,
+       "h": 45,
+       "radius": 12,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "ellipse",
+       "id": "ic-caveira-olho-e",
+       "x": 100,
+       "y": 45,
+       "w": 36,
+       "h": 36,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "ic-caveira-olho-d",
+       "x": 155,
+       "y": 45,
+       "w": 36,
+       "h": 36,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "linha-seguranca-caixa",
+       "x": 330,
+       "y": 0,
+       "w": 150,
+       "h": 150,
+       "radius": 22,
+       "fill": "none",
+       "stroke": "#e0473e",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "interrogacao",
+     "x": 920,
+     "y": 1345,
+     "from": 5.74,
+     "motion": {
+      "role": "information",
+      "reason": "A caixa do teste de segurança fica sem visto: ninguém testou"
+     },
+     "keys": [
+      {
+       "t": 5.74,
+       "alpha": 0.25,
+       "y": 1385
+      },
+      {
+       "t": 6.09,
+       "alpha": 1,
+       "y": 1345
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "interrogacao-gancho",
+       "commands": [
+        [
+         "M",
+         10,
+         30
+        ],
+        [
+         "Q",
+         10,
+         0,
+         40,
+         0
+        ],
+        [
+         "Q",
+         72,
+         0,
+         72,
+         32
+        ],
+        [
+         "Q",
+         72,
+         55,
+         42,
+         68
+        ],
+        [
+         "L",
+         42,
+         82
+        ]
+       ],
+       "fill": "none",
+       "stroke": "#e0473e",
+       "lineWidth": 12
+      },
+      {
+       "type": "ellipse",
+       "id": "interrogacao-ponto",
+       "x": 34,
+       "y": 94,
+       "w": 17,
+       "h": 17,
+       "fill": "#e0473e"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Frasco à esquerda e lista vertical de testes à direita; a lista cresce de cima para baixo e o teste de segurança fica por último, sem visto.",
+    "regions": [
+     {
+      "id": "r-frasco",
+      "role": "prop",
+      "layer_ids": [
+       "frasco1"
+      ],
+      "region": {
+       "x": 120,
+       "y": 800,
+       "w": 300,
+       "h": 560
+      },
+      "intent": "O xarope testado, sempre visível enquanto a lista cresce."
+     },
+     {
+      "id": "r-lista",
+      "role": "information",
+      "layer_ids": [
+       "linha-sabor",
+       "linha-cor",
+       "linha-cheiro",
+       "linha-seguranca",
+       "visto-sabor",
+       "visto-cor",
+       "visto-cheiro",
+       "interrogacao"
+      ],
+      "region": {
+       "x": 540,
+       "y": 600,
+       "w": 586,
+       "h": 1078
+      },
+      "intent": "Quatro linhas de teste com caixa; três ganham visto e a última fica vazia."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-sabor",
+      "cue_index": 2,
+      "kind": "state_change",
+      "layer_ids": [
+       "linha-sabor",
+       "visto-sabor"
+      ],
+      "start": 1.37,
+      "end": 2.02,
+      "before": "Lista vazia ao lado do frasco",
+      "after": "Linha da colher com a caixa marcada",
+      "purpose": "Mostrar que o sabor foi testado"
+     },
+     {
+      "id": "ev-cor",
+      "cue_index": 2,
+      "kind": "state_change",
+      "layer_ids": [
+       "linha-cor",
+       "visto-cor"
+      ],
+      "start": 2.37,
+      "end": 3.02,
+      "before": "Só o teste de sabor marcado",
+      "after": "Linha da gota rosa marcada",
+      "purpose": "Mostrar que a cor foi testada"
+     },
+     {
+      "id": "ev-cheiro",
+      "cue_index": 3,
+      "kind": "state_change",
+      "layer_ids": [
+       "linha-cheiro",
+       "visto-cheiro"
+      ],
+      "start": 3.23,
+      "end": 3.88,
+      "before": "Dois testes marcados",
+      "after": "Linha do cheiro marcada; três testes feitos",
+      "purpose": "Completar os três testes que foram feitos"
+     },
+     {
+      "id": "ev-seguranca",
+      "cue_index": 4,
+      "kind": "state_change",
+      "layer_ids": [
+       "linha-seguranca"
+      ],
+      "start": 4.4,
+      "end": 4.75,
+      "before": "A lista termina no cheiro",
+      "after": "Surge a linha da caveira com caixa vermelha vazia",
+      "purpose": "Mostrar o teste que faltou: o de segurança"
+     },
+     {
+      "id": "ev-sem-visto",
+      "cue_index": 5,
+      "kind": "state_change",
+      "layer_ids": [
+       "interrogacao"
+      ],
+      "start": 5.74,
+      "end": 6.09,
+      "before": "Caixa vermelha vazia",
+      "after": "Um ponto de interrogação vermelho ocupa a caixa",
+      "purpose": "Ninguém sabia se o xarope matava"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "visto-sabor",
+      "role": "emphasis"
+     },
+     {
+      "id": "visto-cor",
+      "role": "emphasis"
+     },
+     {
+      "id": "visto-cheiro",
+      "role": "emphasis"
+     },
+     {
+      "id": "ic-cheiro-1",
+      "role": "artwork"
+     },
+     {
+      "id": "ic-cheiro-2",
+      "role": "artwork"
+     },
+     {
+      "id": "ic-cheiro-3",
+      "role": "artwork"
+     }
+    ]
+   }
+  },
+  {
+   "start": 6.98,
+   "end": 10.4,
+   "layers": [
+    {
+     "type": "text",
+     "id": "titulo-eua",
+     "text": "ESTADOS UNIDOS",
+     "x": 300,
+     "y": 250,
+     "w": 800,
+     "size": 72,
+     "bold": true,
+     "keys": [
+      {
+       "t": 0,
+       "alpha": 0
+      },
+      {
+       "t": 0.3,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "id": "titulo-1937",
+     "text": "1937",
+     "x": 470,
+     "y": 430,
+     "w": 500,
+     "size": 140,
+     "bold": true,
+     "from": 1.2199999999999989,
+     "keys": [
+      {
+       "t": 1.2199999999999989,
+       "alpha": 0
+      },
+      {
+       "t": 1.519999999999999,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fabrica",
+     "x": 250,
+     "y": 900,
+     "children": [
+      {
+       "type": "rect",
+       "id": "fab-chamine",
+       "x": 590,
+       "y": -140,
+       "w": 90,
+       "h": 260,
+       "radius": 8,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "fab-predio",
+       "x": 0,
+       "y": 60,
+       "w": 780,
+       "h": 560,
+       "radius": 14,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "path",
+       "id": "fab-telhado",
+       "commands": [
+        [
+         "M",
+         0,
+         60
+        ],
+        [
+         "L",
+         130,
+         -40
+        ],
+        [
+         "L",
+         260,
+         60
+        ],
+        [
+         "L",
+         390,
+         -40
+        ],
+        [
+         "L",
+         520,
+         60
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "group",
+       "id": "fab-janelas",
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "rect",
+         "id": "jan-00",
+         "x": 60,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-01",
+         "x": 230,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-02",
+         "x": 400,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-03",
+         "x": 570,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-10",
+         "x": 60,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-11",
+         "x": 230,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-12",
+         "x": 400,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        },
+        {
+         "type": "rect",
+         "id": "jan-13",
+         "x": 570,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#3a3d43"
+        }
+       ]
+      },
+      {
+       "type": "group",
+       "id": "fab-luzes",
+       "x": 0,
+       "y": 0,
+       "from": 0.4,
+       "keys": [
+        {
+         "t": 0.4,
+         "alpha": 0
+        },
+        {
+         "t": 1.0,
+         "alpha": 1
+        }
+       ],
+       "children": [
+        {
+         "type": "rect",
+         "id": "jan-acesa-00",
+         "x": 60,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-01",
+         "x": 230,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-02",
+         "x": 400,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-03",
+         "x": 570,
+         "y": 140,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-10",
+         "x": 60,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-11",
+         "x": 230,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-12",
+         "x": 400,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "rect",
+         "id": "jan-acesa-13",
+         "x": 570,
+         "y": 310,
+         "w": 110,
+         "h": 110,
+         "radius": 10,
+         "fill": "#e7e9eb"
+        }
+       ]
+      },
+      {
+       "type": "group",
+       "id": "fab-fumaca",
+       "x": 0,
+       "y": 0,
+       "children": [
+        {
+         "type": "ellipse",
+         "id": "fumaca-0",
+         "x": 590,
+         "y": -60,
+         "w": 90,
+         "h": 70,
+         "fill": "#858990",
+         "from": 1.2199999999999989,
+         "motion": {
+          "role": "prop",
+          "reason": "A fábrica começa a funcionar em 1937"
+         },
+         "keys": [
+          {
+           "t": 1.2199999999999989,
+           "alpha": 0,
+           "y": -40
+          },
+          {
+           "t": 2.6199999999999988,
+           "alpha": 0.85,
+           "y": -260
+          }
+         ]
+        },
+        {
+         "type": "ellipse",
+         "id": "fumaca-1",
+         "x": 605,
+         "y": -60,
+         "w": 110,
+         "h": 84,
+         "fill": "#858990",
+         "from": 1.569999999999999,
+         "motion": {
+          "role": "prop",
+          "reason": "A fábrica começa a funcionar em 1937"
+         },
+         "keys": [
+          {
+           "t": 1.569999999999999,
+           "alpha": 0,
+           "y": -40
+          },
+          {
+           "t": 2.969999999999999,
+           "alpha": 0.85,
+           "y": -300
+          }
+         ]
+        },
+        {
+         "type": "ellipse",
+         "id": "fumaca-2",
+         "x": 620,
+         "y": -60,
+         "w": 130,
+         "h": 98,
+         "fill": "#858990",
+         "from": 1.9199999999999988,
+         "motion": {
+          "role": "prop",
+          "reason": "A fábrica começa a funcionar em 1937"
+         },
+         "keys": [
+          {
+           "t": 1.9199999999999988,
+           "alpha": 0,
+           "y": -40
+          },
+          {
+           "t": 3.3199999999999985,
+           "alpha": 0.85,
+           "y": -340
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "caminhao",
+     "x": 95,
+     "y": 1530,
+     "motion": {
+      "role": "prop",
+      "reason": "Um caminhão de entregas chega à fábrica: a empresa vende remédios"
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 95
+      },
+      {
+       "t": 1.6,
+       "x": 420
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "cam-bau",
+       "x": 0,
+       "y": 0,
+       "w": 230,
+       "h": 110,
+       "radius": 10,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "cam-cabine",
+       "x": 236,
+       "y": 30,
+       "w": 90,
+       "h": 80,
+       "radius": 14,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "cam-roda-1",
+       "x": 30,
+       "y": 90,
+       "w": 56,
+       "h": 56,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "cam-roda-2",
+       "x": 240,
+       "y": 90,
+       "w": 56,
+       "h": 56,
+       "fill": "#858990"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Título curto no alto e a fábrica de 1937 embaixo, com a chaminé soltando fumaça para dentro do espaço livre.",
+    "regions": [
+     {
+      "id": "r-titulo",
+      "role": "information",
+      "layer_ids": [
+       "titulo-eua",
+       "titulo-1937"
+      ],
+      "region": {
+       "x": 120,
+       "y": 190,
+       "w": 1000,
+       "h": 400
+      },
+      "intent": "Lugar e ano da história, lidos em um relance."
+     },
+     {
+      "id": "r-fabrica",
+      "role": "prop",
+      "layer_ids": [
+       "fabrica",
+       "caminhao"
+      ],
+      "region": {
+       "x": 90,
+       "y": 560,
+       "w": 1030,
+       "h": 1115
+      },
+      "intent": "A fábrica inteira, da fumaça subindo ao caminhão que chega na frente."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-caminhao",
+      "cue_index": 6,
+      "kind": "action",
+      "layer_ids": [
+       "caminhao",
+       "fab-luzes"
+      ],
+      "start": 6.98,
+      "end": 8.58,
+      "before": "Fábrica apagada e rua vazia",
+      "after": "Janelas acesas e caminhão de entregas parado na porta",
+      "purpose": "Apresentar uma empresa que fabrica e entrega remédios"
+     },
+     {
+      "id": "ev-fumaca",
+      "cue_index": 6,
+      "kind": "action",
+      "layer_ids": [
+       "fumaca-0",
+       "fumaca-1",
+       "fumaca-2"
+      ],
+      "start": 8.2,
+      "end": 10.299999999999999,
+      "before": "Chaminé parada",
+      "after": "Três nuvens de fumaça subindo",
+      "purpose": "A produção começa em 1937"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 10.4,
+   "end": 16.66,
+   "layers": [
+    {
+     "type": "group",
+     "id": "fab-mini",
+     "x": 120,
+     "y": 300,
+     "children": [
+      {
+       "type": "rect",
+       "id": "fabm-predio",
+       "x": 0,
+       "y": 40,
+       "w": 260,
+       "h": 180,
+       "radius": 10,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 5
+      },
+      {
+       "type": "rect",
+       "id": "fabm-chamine",
+       "x": 190,
+       "y": -40,
+       "w": 40,
+       "h": 90,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "comprimidos",
+     "x": 150,
+     "y": 850,
+     "from": 1.3000000000000003,
+     "motion": {
+      "role": "prop",
+      "reason": "O remédio da empresa aparece quando a fala diz remédio"
+     },
+     "keys": [
+      {
+       "t": 1.3000000000000003,
+       "alpha": 0,
+       "y": 800
+      },
+      {
+       "t": 1.6500000000000004,
+       "alpha": 1,
+       "y": 850
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "comp-0",
+       "x": 0,
+       "y": 0,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "comp-1",
+       "x": 95,
+       "y": 0,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "comp-2",
+       "x": 190,
+       "y": 0,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "comp-3",
+       "x": 0,
+       "y": 70,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "comp-4",
+       "x": 95,
+       "y": 70,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "comp-5",
+       "x": 190,
+       "y": 70,
+       "w": 85,
+       "h": 55,
+       "radius": 27,
+       "fill": "#e7e9eb",
+       "stroke": "#858990",
+       "lineWidth": 4
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "microbios",
+     "x": 760,
+     "y": 820,
+     "from": 2.019999999999999,
+     "motion": {
+      "role": "actor",
+      "reason": "As infecções entram em cena quando a fala diz infecções"
+     },
+     "keys": [
+      {
+       "t": 2.019999999999999,
+       "alpha": 0,
+       "x": 860
+      },
+      {
+       "t": 2.419999999999999,
+       "alpha": 1,
+       "x": 760
+      }
+     ],
+     "children": [
+      {
+       "type": "group",
+       "id": "micro-0",
+       "x": 0,
+       "y": 0,
+       "pivotX": 60,
+       "pivotY": 60,
+       "children": [
+        {
+         "type": "ellipse",
+         "id": "micro-0-corpo",
+         "x": 0,
+         "y": 0,
+         "w": 120,
+         "h": 120,
+         "fill": "#858990"
+        },
+        {
+         "type": "ellipse",
+         "id": "micro-0-olho",
+         "x": 70,
+         "y": 35,
+         "w": 22,
+         "h": 22,
+         "fill": "#e7e9eb"
+        }
+       ],
+       "motion": {
+        "role": "actor",
+        "reason": "Os micróbios encolhem diante do remédio contra infecções"
+       },
+       "keys": [
+        {
+         "t": 3.2799999999999994,
+         "scaleX": 1,
+         "scaleY": 1,
+         "alpha": 1
+        },
+        {
+         "t": 4.079999999999999,
+         "scaleX": 0.35,
+         "scaleY": 0.35,
+         "alpha": 0.4
+        }
+       ]
+      },
+      {
+       "type": "group",
+       "id": "micro-1",
+       "x": 150,
+       "y": 70,
+       "pivotX": 60,
+       "pivotY": 60,
+       "children": [
+        {
+         "type": "ellipse",
+         "id": "micro-1-corpo",
+         "x": 0,
+         "y": 0,
+         "w": 120,
+         "h": 120,
+         "fill": "#858990"
+        },
+        {
+         "type": "ellipse",
+         "id": "micro-1-olho",
+         "x": 70,
+         "y": 35,
+         "w": 22,
+         "h": 22,
+         "fill": "#e7e9eb"
+        }
+       ],
+       "motion": {
+        "role": "actor",
+        "reason": "Os micróbios encolhem diante do remédio contra infecções"
+       },
+       "keys": [
+        {
+         "t": 3.2799999999999994,
+         "scaleX": 1,
+         "scaleY": 1,
+         "alpha": 1
+        },
+        {
+         "t": 4.079999999999999,
+         "scaleX": 0.35,
+         "scaleY": 0.35,
+         "alpha": 0.4
+        }
+       ]
+      },
+      {
+       "type": "group",
+       "id": "micro-2",
+       "x": 40,
+       "y": 170,
+       "pivotX": 60,
+       "pivotY": 60,
+       "children": [
+        {
+         "type": "ellipse",
+         "id": "micro-2-corpo",
+         "x": 0,
+         "y": 0,
+         "w": 120,
+         "h": 120,
+         "fill": "#858990"
+        },
+        {
+         "type": "ellipse",
+         "id": "micro-2-olho",
+         "x": 70,
+         "y": 35,
+         "w": 22,
+         "h": 22,
+         "fill": "#e7e9eb"
+        }
+       ],
+       "motion": {
+        "role": "actor",
+        "reason": "Os micróbios encolhem diante do remédio contra infecções"
+       },
+       "keys": [
+        {
+         "t": 3.2799999999999994,
+         "scaleX": 1,
+         "scaleY": 1,
+         "alpha": 1
+        },
+        {
+         "t": 4.079999999999999,
+         "scaleX": 0.35,
+         "scaleY": 0.35,
+         "alpha": 0.4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "id": "rotulo-sulfa",
+     "text": "SULFANILAMIDA",
+     "x": 150,
+     "y": 1140,
+     "w": 600,
+     "size": 54,
+     "bold": true,
+     "from": 3.2799999999999994,
+     "keys": [
+      {
+       "t": 3.2799999999999994,
+       "alpha": 0
+      },
+      {
+       "t": 3.579999999999999,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "id": "seta-liquido",
+     "x": 425,
+     "y": 910,
+     "w": 475.1,
+     "angle": 0.8599,
+     "from": 4.74,
+     "motion": {
+      "role": "information",
+      "reason": "O comprimido passa a ser vendido como líquido"
+     },
+     "keys": [
+      {
+       "t": 4.74,
+       "progress": 0
+      },
+      {
+       "t": 5.24,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "frasco3",
+     "x": 640,
+     "y": 1260,
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco3-corpo",
+       "x": 0,
+       "y": 114.0,
+       "w": 190.0,
+       "h": 285.0,
+       "radius": 32.3,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco3-gargalo",
+       "x": 62.699999999999996,
+       "y": 47.5,
+       "w": 64.6,
+       "h": 76.0,
+       "radius": 9.5,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco3-rolha",
+       "x": 55.099999999999994,
+       "y": 9.5,
+       "w": 79.8,
+       "h": 45.599999999999994,
+       "radius": 11.399999999999999,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "frasco3-rotulo",
+       "x": 28.5,
+       "y": 199.5,
+       "w": 133.0,
+       "h": 104.5,
+       "radius": 7.6,
+       "fill": "#e7e9eb"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "frasco3-enche",
+     "x": 651,
+     "y": 1385,
+     "pivotX": 84,
+     "pivotY": 262,
+     "from": 5.14,
+     "motion": {
+      "role": "prop",
+      "reason": "O frasco se enche: versão líquida"
+     },
+     "keys": [
+      {
+       "t": 5.14,
+       "scaleY": 0.03
+      },
+      {
+       "t": 6.04,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco3-enche-liq",
+       "x": 0,
+       "y": 0,
+       "w": 168,
+       "h": 262,
+       "radius": 22,
+       "fill": "#b9bdc3"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Empresa pequena no alto, comprimidos contra micróbios no meio e, embaixo, a seta que transforma o remédio em frasco de xarope.",
+    "regions": [
+     {
+      "id": "r-empresa",
+      "role": "prop",
+      "layer_ids": [
+       "fab-mini"
+      ],
+      "region": {
+       "x": 110,
+       "y": 240,
+       "w": 290,
+       "h": 300
+      },
+      "intent": "Lembra que é a empresa que quer vender."
+     },
+     {
+      "id": "r-remedio",
+      "role": "contact",
+      "layer_ids": [
+       "comprimidos",
+       "microbios",
+       "rotulo-sulfa"
+      ],
+      "region": {
+       "x": 110,
+       "y": 790,
+       "w": 1000,
+       "h": 450
+      },
+      "intent": "O remédio e as infecções que ele combate."
+     },
+     {
+      "id": "r-liquido",
+      "role": "prop",
+      "layer_ids": [
+       "seta-liquido",
+       "frasco3",
+       "frasco3-enche"
+      ],
+      "region": {
+       "x": 380,
+       "y": 870,
+       "w": 500,
+       "h": 800
+      },
+      "intent": "Do comprimido para o frasco cheio de líquido."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-remedio",
+      "cue_index": 8,
+      "kind": "state_change",
+      "layer_ids": [
+       "comprimidos"
+      ],
+      "start": 11.700000000000001,
+      "end": 12.05,
+      "before": "Só a empresa no alto",
+      "after": "Comprimidos brancos no meio da tela",
+      "purpose": "Apresentar o remédio que a empresa vendia"
+     },
+     {
+      "id": "ev-microbios",
+      "cue_index": 9,
+      "kind": "state_change",
+      "layer_ids": [
+       "microbios"
+      ],
+      "start": 12.42,
+      "end": 12.82,
+      "before": "Comprimidos sozinhos",
+      "after": "Micróbios cinza ao lado dos comprimidos",
+      "purpose": "Mostrar contra o que o remédio serve: infecções"
+     },
+     {
+      "id": "ev-infeccao",
+      "cue_index": 10,
+      "kind": "action",
+      "layer_ids": [
+       "micro-0",
+       "micro-1",
+       "micro-2"
+      ],
+      "start": 13.68,
+      "end": 14.48,
+      "before": "Micróbios grandes ao lado dos comprimidos",
+      "after": "Micróbios encolhidos e apagados",
+      "purpose": "A sulfanilamida combate infecções"
+     },
+     {
+      "id": "ev-vira-liquido",
+      "cue_index": 11,
+      "kind": "relationship",
+      "layer_ids": [
+       "seta-liquido"
+      ],
+      "start": 15.14,
+      "end": 15.64,
+      "before": "Comprimidos sem ligação com o frasco",
+      "after": "Seta liga os comprimidos ao frasco",
+      "purpose": "O remédio em comprimido vira versão líquida"
+     },
+     {
+      "id": "ev-enche",
+      "cue_index": 11,
+      "kind": "state_change",
+      "layer_ids": [
+       "frasco3-enche"
+      ],
+      "start": 15.540000000000001,
+      "end": 16.44,
+      "before": "Frasco vazio",
+      "after": "Frasco cheio de líquido",
+      "purpose": "Mostrar a versão líquida pronta"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "seta-liquido",
+      "role": "connector",
+      "event_id": "ev-vira-liquido",
+      "relation": "o comprimido vira xarope no frasco",
+      "directed": true,
+      "source": {
+       "layer_id": "comprimidos",
+       "x": 275,
+       "y": 60
+      },
+      "target": {
+       "layer_id": "frasco3",
+       "x": 95,
+       "y": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "start": 16.66,
+   "end": 21.52,
+   "layers": [
+    {
+     "type": "rect",
+     "id": "bancada",
+     "x": 120,
+     "y": 1500,
+     "w": 1000,
+     "h": 40,
+     "radius": 10,
+     "fill": "#858990"
+    },
+    {
+     "type": "group",
+     "id": "quimico",
+     "x": 420,
+     "y": 900,
+     "children": [
+      {
+       "type": "rect",
+       "id": "quimico-perna-e",
+       "x": 52,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "quimico-perna-d",
+       "x": 108,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "quimico-tronco",
+       "x": 30,
+       "y": 130,
+       "w": 140,
+       "h": 300,
+       "radius": 40,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "quimico-cabeca",
+       "x": 40,
+       "y": 0,
+       "w": 120,
+       "h": 120,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "group",
+       "id": "quim-braco",
+       "x": 150,
+       "y": 160,
+       "pivotX": 10,
+       "pivotY": 18,
+       "motion": {
+        "role": "actor",
+        "reason": "O químico levanta o braço sobre o balão para despejar o pó"
+       },
+       "keys": [
+        {
+         "t": 0,
+         "angle": 0.15
+        },
+        {
+         "t": 0.4400000000000013,
+         "angle": 0.15
+        },
+        {
+         "t": 0.8400000000000013,
+         "angle": -0.25
+        },
+        {
+         "t": 2.1400000000000015,
+         "angle": -0.25
+        },
+        {
+         "t": 2.5400000000000014,
+         "angle": 0.15
+        }
+       ],
+       "children": [
+        {
+         "type": "rect",
+         "id": "quim-braco-osso",
+         "x": 0,
+         "y": 0,
+         "w": 340,
+         "h": 36,
+         "radius": 18,
+         "fill": "#b9bdc3"
+        },
+        {
+         "type": "group",
+         "id": "quim-copo",
+         "x": 320,
+         "y": 18,
+         "pivotX": 0,
+         "pivotY": 0,
+         "motion": {
+          "role": "prop",
+          "reason": "O copo vira e o pó cai no balão"
+         },
+         "keys": [
+          {
+           "t": 0.8400000000000013,
+           "angle": 0
+          },
+          {
+           "t": 1.2400000000000013,
+           "angle": 1.3
+          },
+          {
+           "t": 2.0400000000000014,
+           "angle": 1.3
+          },
+          {
+           "t": 2.4400000000000013,
+           "angle": 0
+          }
+         ],
+         "children": [
+          {
+           "type": "rect",
+           "id": "quim-copo-vidro",
+           "x": -35,
+           "y": -90,
+           "w": 70,
+           "h": 90,
+           "radius": 10,
+           "fill": "none",
+           "stroke": "#e7e9eb",
+           "lineWidth": 6
+          },
+          {
+           "type": "rect",
+           "id": "quim-po",
+           "x": -27,
+           "y": -34,
+           "w": 54,
+           "h": 26,
+           "radius": 6,
+           "fill": "#e7e9eb"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "balao",
+     "x": 770,
+     "y": 1120,
+     "children": [
+      {
+       "type": "rect",
+       "id": "balao-gargalo",
+       "x": 110,
+       "y": 0,
+       "w": 70,
+       "h": 120,
+       "radius": 8,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "ellipse",
+       "id": "balao-corpo",
+       "x": 0,
+       "y": 100,
+       "w": 290,
+       "h": 280,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "balao-liquido",
+     "x": 790,
+     "y": 1300,
+     "pivotX": 125,
+     "pivotY": 180,
+     "from": 1.5,
+     "motion": {
+      "role": "prop",
+      "reason": "O solvente adocicado enche o balão"
+     },
+     "keys": [
+      {
+       "t": 1.5,
+       "alpha": 0,
+       "scaleY": 0.2
+      },
+      {
+       "t": 2.3,
+       "alpha": 1,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "balao-liquido-forma",
+       "x": 0,
+       "y": 0,
+       "w": 250,
+       "h": 180,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "balao-rosa",
+     "x": 790,
+     "y": 1300,
+     "w": 250,
+     "h": 180,
+     "fill": "#d98ea3",
+     "from": 3.780000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "O líquido fica cor de framboesa"
+     },
+     "keys": [
+      {
+       "t": 3.780000000000001,
+       "alpha": 0
+      },
+      {
+       "t": 4.380000000000001,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "conta-gotas",
+     "x": 870,
+     "y": 760,
+     "from": 2.780000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "O conta-gotas de framboesa desce sobre o balão"
+     },
+     "keys": [
+      {
+       "t": 2.780000000000001,
+       "alpha": 0,
+       "y": 700
+      },
+      {
+       "t": 3.080000000000001,
+       "alpha": 1,
+       "y": 760
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "cg-bulbo",
+       "x": 20,
+       "y": 0,
+       "w": 60,
+       "h": 70,
+       "radius": 28,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "cg-tubo",
+       "x": 38,
+       "y": 60,
+       "w": 24,
+       "h": 130,
+       "radius": 8,
+       "fill": "#e7e9eb"
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-0",
+     "x": 905,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.2400000000000013,
+     "to": 2.1400000000000015,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.2400000000000013,
+       "y": 990
+      },
+      {
+       "t": 1.8400000000000012,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-1",
+     "x": 919,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.3600000000000012,
+     "to": 2.2200000000000015,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.3600000000000012,
+       "y": 990
+      },
+      {
+       "t": 1.8900000000000012,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-2",
+     "x": 933,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.4800000000000013,
+     "to": 2.3000000000000016,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.4800000000000013,
+       "y": 990
+      },
+      {
+       "t": 1.9400000000000013,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-3",
+     "x": 905,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.6000000000000014,
+     "to": 2.3800000000000017,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.6000000000000014,
+       "y": 990
+      },
+      {
+       "t": 1.990000000000001,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-4",
+     "x": 919,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.7200000000000013,
+     "to": 2.4600000000000013,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.7200000000000013,
+       "y": 990
+      },
+      {
+       "t": 2.0400000000000014,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "grao-5",
+     "x": 933,
+     "y": 990,
+     "w": 16,
+     "h": 16,
+     "fill": "#e7e9eb",
+     "from": 1.8400000000000012,
+     "to": 2.5400000000000014,
+     "motion": {
+      "role": "prop",
+      "reason": "O pó cai dentro do balão"
+     },
+     "keys": [
+      {
+       "t": 1.8400000000000012,
+       "y": 990
+      },
+      {
+       "t": 2.090000000000001,
+       "y": 1200
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "gota-0",
+     "x": 905,
+     "y": 940,
+     "w": 22,
+     "h": 30,
+     "fill": "#d98ea3",
+     "from": 3.180000000000001,
+     "to": 3.780000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "Gotas de sabor framboesa caem no balão"
+     },
+     "keys": [
+      {
+       "t": 3.180000000000001,
+       "y": 940
+      },
+      {
+       "t": 3.680000000000001,
+       "y": 1180
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "gota-1",
+     "x": 905,
+     "y": 940,
+     "w": 22,
+     "h": 30,
+     "fill": "#d98ea3",
+     "from": 3.430000000000001,
+     "to": 4.030000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "Gotas de sabor framboesa caem no balão"
+     },
+     "keys": [
+      {
+       "t": 3.430000000000001,
+       "y": 940
+      },
+      {
+       "t": 3.930000000000001,
+       "y": 1180
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "gota-2",
+     "x": 905,
+     "y": 940,
+     "w": 22,
+     "h": 30,
+     "fill": "#d98ea3",
+     "from": 3.680000000000001,
+     "to": 4.280000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "Gotas de sabor framboesa caem no balão"
+     },
+     "keys": [
+      {
+       "t": 3.680000000000001,
+       "y": 940
+      },
+      {
+       "t": 4.1800000000000015,
+       "y": 1180
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "O químico à esquerda de pé na bancada, o balão de vidro à direita; tudo o que cai entra no balão por cima.",
+    "regions": [
+     {
+      "id": "r-quimico",
+      "role": "actor",
+      "layer_ids": [
+       "quimico"
+      ],
+      "region": {
+       "x": 400,
+       "y": 640,
+       "w": 640,
+       "h": 910
+      },
+      "intent": "O químico inteiro, o braço e o copo que despejam o pó sobre o balão."
+     },
+     {
+      "id": "r-balao",
+      "role": "contact",
+      "layer_ids": [
+       "bancada",
+       "balao",
+       "balao-liquido",
+       "balao-rosa",
+       "conta-gotas",
+       "grao-0",
+       "grao-1",
+       "grao-2",
+       "grao-3",
+       "grao-4",
+       "grao-5",
+       "gota-0",
+       "gota-1",
+       "gota-2"
+      ],
+      "region": {
+       "x": 120,
+       "y": 660,
+       "w": 1000,
+       "h": 890
+      },
+      "intent": "O balão recebendo o pó, o solvente e as gotas de framboesa."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-despeja",
+      "cue_index": 12,
+      "kind": "action",
+      "layer_ids": [
+       "quim-braco",
+       "quim-copo",
+       "grao-0",
+       "grao-1",
+       "grao-2",
+       "grao-3",
+       "grao-4",
+       "grao-5"
+      ],
+      "start": 17.1,
+      "end": 19.200000000000003,
+      "before": "Braço baixo segurando o copo de pó",
+      "after": "O braço sobe, o copo vira sobre o balão, o pó cai e o braço volta",
+      "purpose": "Mostrar o químico dissolvendo o pó"
+     },
+     {
+      "id": "ev-solvente",
+      "cue_index": 14,
+      "kind": "state_change",
+      "layer_ids": [
+       "balao-liquido"
+      ],
+      "start": 18.16,
+      "end": 18.96,
+      "before": "Balão vazio",
+      "after": "Balão com líquido claro",
+      "purpose": "O solvente adocicado entra na mistura"
+     },
+     {
+      "id": "ev-framboesa",
+      "cue_index": 16,
+      "kind": "state_change",
+      "layer_ids": [
+       "conta-gotas",
+       "balao-rosa",
+       "gota-0",
+       "gota-1",
+       "gota-2"
+      ],
+      "start": 19.44,
+      "end": 21.040000000000003,
+      "before": "Líquido claro",
+      "after": "Gotas caem e o líquido fica rosa-framboesa",
+      "purpose": "O sabor de framboesa foi colocado"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 21.52,
+   "end": 30.64,
+   "layers": [
+    {
+     "type": "group",
+     "id": "balao5",
+     "x": 180,
+     "y": 900,
+     "children": [
+      {
+       "type": "rect",
+       "id": "b5-gargalo",
+       "x": 110,
+       "y": 0,
+       "w": 70,
+       "h": 120,
+       "radius": 8,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "ellipse",
+       "id": "b5-corpo",
+       "x": 0,
+       "y": 100,
+       "w": 290,
+       "h": 280,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "ellipse",
+       "id": "b5-liquido",
+       "x": 20,
+       "y": 180,
+       "w": 250,
+       "h": 180,
+       "fill": "#d98ea3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "lupa",
+     "x": 250,
+     "y": 640,
+     "motion": {
+      "role": "prop",
+      "reason": "A lupa vai até o líquido: o problema está no solvente"
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 520,
+       "y": 400
+      },
+      {
+       "t": 1.5199999999999996,
+       "x": 250,
+       "y": 640
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "lupa-lente",
+       "x": 0,
+       "y": 0,
+       "w": 200,
+       "h": 200,
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 12
+      },
+      {
+       "type": "rect",
+       "id": "lupa-cabo",
+       "x": 170,
+       "y": 180,
+       "w": 40,
+       "h": 140,
+       "radius": 20,
+       "fill": "#b9bdc3",
+       "angle": -0.7
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "lata",
+     "x": 760,
+     "y": 820,
+     "from": 2.5799999999999996,
+     "motion": {
+      "role": "prop",
+      "reason": "A lata do solvente entra quando a fala diz o nome do líquido"
+     },
+     "keys": [
+      {
+       "t": 2.5799999999999996,
+       "x": 850,
+       "alpha": 0.3
+      },
+      {
+       "t": 3.0799999999999996,
+       "x": 760,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "lata-corpo",
+       "x": 0,
+       "y": 40,
+       "w": 260,
+       "h": 340,
+       "radius": 18,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "lata-bico",
+       "x": 180,
+       "y": 0,
+       "w": 50,
+       "h": 50,
+       "radius": 8,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "lata-floco",
+       "x": 80,
+       "y": 130,
+       "w": 100,
+       "h": 100,
+       "fill": "none",
+       "stroke": "#b9bdc3",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "id": "seta-lata",
+     "x": 760,
+     "y": 1060,
+     "w": 296.1,
+     "angle": 2.9376,
+     "from": 3.1799999999999997,
+     "motion": {
+      "role": "information",
+      "reason": "Liga a lata ao balão: o solvente do xarope é o líquido da lata"
+     },
+     "keys": [
+      {
+       "t": 3.1799999999999997,
+       "progress": 0
+      },
+      {
+       "t": 3.6799999999999997,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "carro",
+     "x": 640,
+     "y": 1480,
+     "from": 5.700000000000001,
+     "motion": {
+      "role": "prop",
+      "reason": "Um carro mostra para que serve o anticongelante"
+     },
+     "keys": [
+      {
+       "t": 5.700000000000001,
+       "x": 690,
+       "alpha": 0.3
+      },
+      {
+       "t": 6.300000000000001,
+       "x": 640,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "carro-corpo",
+       "x": 0,
+       "y": 40,
+       "w": 420,
+       "h": 90,
+       "radius": 30,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "carro-teto",
+       "x": 90,
+       "y": 0,
+       "w": 220,
+       "h": 60,
+       "radius": 24,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "carro-roda-1",
+       "x": 50,
+       "y": 100,
+       "w": 70,
+       "h": 70,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "carro-roda-2",
+       "x": 300,
+       "y": 100,
+       "w": 70,
+       "h": 70,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "lata-caveira",
+     "x": 815,
+     "y": 1240,
+     "pivotX": 75,
+     "pivotY": 70,
+     "from": 8.08,
+     "motion": {
+      "role": "information",
+      "reason": "Uma caveira marca o líquido como veneno"
+     },
+     "keys": [
+      {
+       "t": 8.08,
+       "scaleX": 0.3,
+       "scaleY": 0.3
+      },
+      {
+       "t": 8.53,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "cav5-cranio",
+       "x": 0,
+       "y": 0,
+       "w": 150,
+       "h": 130,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "cav5-queixo",
+       "x": 35,
+       "y": 105,
+       "w": 80,
+       "h": 45,
+       "radius": 12,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "ellipse",
+       "id": "cav5-olho-e",
+       "x": 30,
+       "y": 45,
+       "w": 36,
+       "h": 36,
+       "fill": "#e0473e"
+      },
+      {
+       "type": "ellipse",
+       "id": "cav5-olho-d",
+       "x": 85,
+       "y": 45,
+       "w": 36,
+       "h": 36,
+       "fill": "#e0473e"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Balão de xarope à esquerda, lata do solvente à direita, carro e caveira embaixo da lata.",
+    "regions": [
+     {
+      "id": "r-balao5",
+      "role": "information",
+      "layer_ids": [
+       "balao5",
+       "lupa",
+       "lata",
+       "seta-lata",
+       "carro",
+       "lata-caveira"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Balão de xarope à esquerda, lata do solvente à direita, carro e caveira embaixo da lata."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-lupa",
+      "cue_index": 18,
+      "kind": "action",
+      "layer_ids": [
+       "lupa"
+      ],
+      "start": 21.52,
+      "end": 23.04,
+      "before": "Lupa longe do balão",
+      "after": "Lupa sobre o líquido rosa",
+      "purpose": "Apontar que o problema está no líquido"
+     },
+     {
+      "id": "ev-lata",
+      "cue_index": 19,
+      "kind": "state_change",
+      "layer_ids": [
+       "lata"
+      ],
+      "start": 24.1,
+      "end": 24.6,
+      "before": "Só o balão",
+      "after": "Lata de solvente à direita",
+      "purpose": "Apresentar o dietilenoglicol"
+     },
+     {
+      "id": "ev-seta-lata",
+      "cue_index": 19,
+      "kind": "relationship",
+      "layer_ids": [
+       "seta-lata"
+      ],
+      "start": 24.7,
+      "end": 25.2,
+      "before": "Lata sem ligação com o balão",
+      "after": "Seta da lata para o balão",
+      "purpose": "O líquido da lata foi parar no xarope"
+     },
+     {
+      "id": "ev-carro",
+      "cue_index": 21,
+      "kind": "state_change",
+      "layer_ids": [
+       "carro"
+      ],
+      "start": 27.22,
+      "end": 27.82,
+      "before": "Lata sozinha",
+      "after": "Carro embaixo da lata",
+      "purpose": "O líquido é usado como anticongelante de carro"
+     },
+     {
+      "id": "ev-veneno",
+      "cue_index": 22,
+      "kind": "state_change",
+      "layer_ids": [
+       "lata-caveira"
+      ],
+      "start": 29.6,
+      "end": 30.05,
+      "before": "Lata sem aviso",
+      "after": "Caveira de olhos vermelhos ao lado da lata",
+      "purpose": "O solvente é um veneno"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "seta-lata",
+      "role": "connector",
+      "event_id": "ev-seta-lata",
+      "relation": "o solvente da lata vai para o balão",
+      "directed": true,
+      "source": {
+       "layer_id": "lata",
+       "x": 0,
+       "y": 240
+      },
+      "target": {
+       "layer_id": "balao5",
+       "x": 290,
+       "y": 220
+      }
+     }
+    ]
+   }
+  },
+  {
+   "start": 30.64,
+   "end": 33.28,
+   "layers": [
+    {
+     "type": "rect",
+     "id": "caixa",
+     "x": 440,
+     "y": 1430,
+     "w": 260,
+     "h": 180,
+     "radius": 14,
+     "fill": "#25282d",
+     "stroke": "#e7e9eb",
+     "lineWidth": 6
+    },
+    {
+     "type": "group",
+     "id": "mini-0",
+     "x": 130,
+     "y": 620,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.6799999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.5799999999999983,
+       "x": 130,
+       "y": 620,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-0-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-0-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-0-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-1",
+     "x": 320,
+     "y": 620,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.7099999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.6099999999999983,
+       "x": 320,
+       "y": 620,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-1-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-1-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-1-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-2",
+     "x": 510,
+     "y": 620,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.7399999999999982,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.6399999999999983,
+       "x": 510,
+       "y": 620,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-2-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-2-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-2-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-3",
+     "x": 700,
+     "y": 620,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.7699999999999982,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.6699999999999984,
+       "x": 700,
+       "y": 620,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-3-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-3-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-3-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-4",
+     "x": 890,
+     "y": 620,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.7999999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.6999999999999984,
+       "x": 890,
+       "y": 620,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-4-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-4-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-4-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-5",
+     "x": 130,
+     "y": 920,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.8299999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.7299999999999982,
+       "x": 130,
+       "y": 920,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-5-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-5-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-5-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-6",
+     "x": 320,
+     "y": 920,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.8599999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.7599999999999982,
+       "x": 320,
+       "y": 920,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-6-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-6-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-6-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-7",
+     "x": 510,
+     "y": 920,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.8899999999999982,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.7899999999999983,
+       "x": 510,
+       "y": 920,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-7-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-7-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-7-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-8",
+     "x": 700,
+     "y": 920,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.9199999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.8199999999999983,
+       "x": 700,
+       "y": 920,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-8-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-8-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-8-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-9",
+     "x": 890,
+     "y": 920,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.9499999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.8499999999999983,
+       "x": 890,
+       "y": 920,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-9-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-9-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-9-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-10",
+     "x": 130,
+     "y": 1220,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 0.9799999999999982,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.8799999999999983,
+       "x": 130,
+       "y": 1220,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-10-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-10-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-10-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-11",
+     "x": 320,
+     "y": 1220,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 1.0099999999999982,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.9099999999999984,
+       "x": 320,
+       "y": 1220,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-11-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-11-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-11-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-12",
+     "x": 510,
+     "y": 1220,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 1.0399999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.9399999999999982,
+       "x": 510,
+       "y": 1220,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-12-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-12-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-12-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-13",
+     "x": 700,
+     "y": 1220,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 1.0699999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.9699999999999984,
+       "x": 700,
+       "y": 1220,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-13-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-13-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-13-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mini-14",
+     "x": 890,
+     "y": 1220,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "Os frascos saem da caixa para quinze estados"
+     },
+     "keys": [
+      {
+       "t": 1.0999999999999983,
+       "x": 520,
+       "y": 1350,
+       "alpha": 0.4
+      },
+      {
+       "t": 1.9999999999999982,
+       "x": 890,
+       "y": 1220,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mini-14-c",
+       "x": 0,
+       "y": 30,
+       "w": 90,
+       "h": 140,
+       "radius": 18,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 4
+      },
+      {
+       "type": "rect",
+       "id": "mini-14-r",
+       "x": 15,
+       "y": 80,
+       "w": 60,
+       "h": 45,
+       "radius": 6,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "mini-14-t",
+       "x": 28,
+       "y": 0,
+       "w": 34,
+       "h": 36,
+       "radius": 6,
+       "fill": "#858990"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Caixa de entrega embaixo; quinze frascos saem dela e formam uma grade, um para cada estado.",
+    "regions": [
+     {
+      "id": "r-caixa",
+      "role": "information",
+      "layer_ids": [
+       "caixa",
+       "mini-0",
+       "mini-1",
+       "mini-2",
+       "mini-3",
+       "mini-4",
+       "mini-5",
+       "mini-6",
+       "mini-7",
+       "mini-8",
+       "mini-9",
+       "mini-10",
+       "mini-11",
+       "mini-12",
+       "mini-13",
+       "mini-14"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Caixa de entrega embaixo; quinze frascos saem dela e formam uma grade, um para cada estado."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-15",
+      "cue_index": 24,
+      "kind": "action",
+      "layer_ids": [
+       "mini-0",
+       "mini-1",
+       "mini-2",
+       "mini-3",
+       "mini-4",
+       "mini-5",
+       "mini-6",
+       "mini-7",
+       "mini-8",
+       "mini-9",
+       "mini-10",
+       "mini-11",
+       "mini-12",
+       "mini-13",
+       "mini-14"
+      ],
+      "start": 31.32,
+      "end": 32.67,
+      "before": "Uma caixa fechada",
+      "after": "Quinze frascos espalhados em grade",
+      "purpose": "O xarope chegou a quinze estados"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 33.28,
+   "end": 36.52,
+   "layers": [
+    {
+     "type": "group",
+     "id": "cama",
+     "x": 560,
+     "y": 1180,
+     "children": [
+      {
+       "type": "rect",
+       "id": "cama-colchao",
+       "x": 0,
+       "y": 0,
+       "w": 520,
+       "h": 90,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "cama-cabeceira",
+       "x": 450,
+       "y": -160,
+       "w": 40,
+       "h": 260,
+       "radius": 12,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "cama-pe-1",
+       "x": 20,
+       "y": 80,
+       "w": 30,
+       "h": 120,
+       "radius": 8,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "cama-pe-2",
+       "x": 470,
+       "y": 80,
+       "w": 30,
+       "h": 120,
+       "radius": 8,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "mae",
+     "x": 230,
+     "y": 900,
+     "children": [
+      {
+       "type": "path",
+       "id": "mae-vestido",
+       "commands": [
+        [
+         "M",
+         30,
+         330
+        ],
+        [
+         "L",
+         0,
+         470
+        ],
+        [
+         "L",
+         200,
+         470
+        ],
+        [
+         "L",
+         170,
+         330
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "mae-perna-e",
+       "x": 52,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "mae-perna-d",
+       "x": 108,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "mae-tronco",
+       "x": 30,
+       "y": 130,
+       "w": 140,
+       "h": 250,
+       "radius": 40,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "ellipse",
+       "id": "mae-cabeca",
+       "x": 40,
+       "y": 0,
+       "w": 120,
+       "h": 120,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "group",
+       "id": "mae-braco",
+       "x": 160,
+       "y": 170,
+       "pivotX": 10,
+       "pivotY": 18,
+       "motion": {
+        "role": "actor",
+        "reason": "A mãe leva a colher de xarope até a criança"
+       },
+       "keys": [
+        {
+         "t": 0,
+         "angle": 0.6
+        },
+        {
+         "t": 1.4400000000000006,
+         "angle": 0.6
+        },
+        {
+         "t": 2.0400000000000005,
+         "angle": -0.15
+        }
+       ],
+       "children": [
+        {
+         "type": "rect",
+         "id": "mae-braco-osso",
+         "x": 0,
+         "y": 0,
+         "w": 300,
+         "h": 34,
+         "radius": 17,
+         "fill": "#e7e9eb"
+        },
+        {
+         "type": "ellipse",
+         "id": "mae-colher",
+         "x": 290,
+         "y": -12,
+         "w": 60,
+         "h": 40,
+         "fill": "#d98ea3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "crianca",
+     "x": 760,
+     "y": 860,
+     "scaleX": 0.62,
+     "scaleY": 0.62,
+     "pivotX": 100,
+     "pivotY": 590,
+     "motion": {
+      "role": "actor",
+      "reason": "A criança doente aparece sentada na cama"
+     },
+     "keys": [
+      {
+       "t": 0.7400000000000005,
+       "y": 920,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.3400000000000005,
+       "y": 860,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "cr-perna-e",
+       "x": 52,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "cr-perna-d",
+       "x": 108,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "cr-tronco",
+       "x": 30,
+       "y": 130,
+       "w": 140,
+       "h": 250,
+       "radius": 40,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "ellipse",
+       "id": "cr-cabeca",
+       "x": 40,
+       "y": 0,
+       "w": 120,
+       "h": 120,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "cr-cachecol",
+       "x": 35,
+       "y": 110,
+       "w": 130,
+       "h": 40,
+       "radius": 18,
+       "fill": "#e0473e"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "dor",
+     "x": 820,
+     "y": 900,
+     "pivotX": 60,
+     "pivotY": 60,
+     "from": 1.940000000000002,
+     "motion": {
+      "role": "information",
+      "reason": "Um anel vermelho mostra a dor de garganta"
+     },
+     "keys": [
+      {
+       "t": 1.940000000000002,
+       "scaleX": 0.4,
+       "scaleY": 0.4
+      },
+      {
+       "t": 2.540000000000002,
+       "scaleX": 1.2,
+       "scaleY": 1.2
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "dor-anel",
+       "x": 0,
+       "y": 0,
+       "w": 120,
+       "h": 120,
+       "fill": "none",
+       "stroke": "#e0473e",
+       "lineWidth": 8
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "A mãe em pé à esquerda dá o xarope à criança de cachecol sentada na cama à direita.",
+    "regions": [
+     {
+      "id": "r-cama",
+      "role": "contact",
+      "layer_ids": [
+       "cama",
+       "mae",
+       "crianca",
+       "dor"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "A mãe em pé à esquerda dá o xarope à criança de cachecol sentada na cama à direita."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-crianca",
+      "cue_index": 26,
+      "kind": "action",
+      "layer_ids": [
+       "crianca"
+      ],
+      "start": 34.02,
+      "end": 34.62,
+      "before": "Cama vazia",
+      "after": "Criança de cachecol sentada na cama",
+      "purpose": "Muitos pacientes eram crianças"
+     },
+     {
+      "id": "ev-colher",
+      "cue_index": 26,
+      "kind": "action",
+      "layer_ids": [
+       "mae-braco"
+      ],
+      "start": 34.72,
+      "end": 35.32,
+      "before": "Braço da mãe baixo",
+      "after": "Colher de xarope na frente da criança",
+      "purpose": "A criança tomou o xarope"
+     },
+     {
+      "id": "ev-dor",
+      "cue_index": 27,
+      "kind": "state_change",
+      "layer_ids": [
+       "dor"
+      ],
+      "start": 35.22,
+      "end": 35.82,
+      "before": "Pescoço sem marca",
+      "after": "Anel vermelho no pescoço da criança",
+      "purpose": "Ela tomava o xarope por dor de garganta"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 36.52,
+   "end": 38.98,
+   "layers": [
+    {
+     "type": "group",
+     "id": "fila-0",
+     "x": 180,
+     "y": 420,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 0.15,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.5,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-0-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-0-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-1",
+     "x": 180,
+     "y": 535,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 0.33999999999999997,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.69,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-1-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-1-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-2",
+     "x": 180,
+     "y": 650,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 0.53,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.88,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-2-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-2-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-3",
+     "x": 180,
+     "y": 765,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 0.7200000000000001,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.07,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-3-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-3-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-4",
+     "x": 180,
+     "y": 880,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 0.91,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.26,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-4-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-4-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-5",
+     "x": 180,
+     "y": 995,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 1.0999999999999999,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.4499999999999997,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-5-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-5-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-6",
+     "x": 180,
+     "y": 1110,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 1.29,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.6400000000000001,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-6-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-6-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-7",
+     "x": 180,
+     "y": 1225,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 1.48,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.83,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-7-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-7-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-8",
+     "x": 180,
+     "y": 1340,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 1.67,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.02,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-8-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-8-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#b9bdc3"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "fila-9",
+     "x": 180,
+     "y": 1455,
+     "motion": {
+      "role": "information",
+      "reason": "As fileiras somam mais de cem pessoas"
+     },
+     "keys": [
+      {
+       "t": 1.8599999999999999,
+       "x": 100,
+       "alpha": 0.3
+      },
+      {
+       "t": 2.21,
+       "x": 180,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "fila-9-0",
+       "x": 0,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-1",
+       "x": 88,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-2",
+       "x": 176,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-3",
+       "x": 264,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-4",
+       "x": 352,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-5",
+       "x": 440,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-6",
+       "x": 528,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-7",
+       "x": 616,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-8",
+       "x": 704,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      },
+      {
+       "type": "ellipse",
+       "id": "fila-9-9",
+       "x": 792,
+       "y": 0,
+       "w": 60,
+       "h": 60,
+       "fill": "#858990"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Grade de cem pequenas cabeças cinza, entrando fileira por fileira de cima para baixo.",
+    "regions": [
+     {
+      "id": "r-fila-0",
+      "role": "information",
+      "layer_ids": [
+       "fila-0",
+       "fila-1",
+       "fila-2",
+       "fila-3",
+       "fila-4",
+       "fila-5",
+       "fila-6",
+       "fila-7",
+       "fila-8",
+       "fila-9"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Grade de cem pequenas cabeças cinza, entrando fileira por fileira de cima para baixo."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-cem",
+      "cue_index": 28,
+      "kind": "state_change",
+      "layer_ids": [
+       "fila-0",
+       "fila-1",
+       "fila-2",
+       "fila-3",
+       "fila-4",
+       "fila-5",
+       "fila-6",
+       "fila-7",
+       "fila-8",
+       "fila-9"
+      ],
+      "start": 36.67,
+      "end": 38.73,
+      "before": "Tela vazia",
+      "after": "Cem cabeças em dez fileiras",
+      "purpose": "Mostrar o tamanho da tragédia sem mostrar corpos"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 38.98,
+   "end": 44.02,
+   "layers": [
+    {
+     "type": "group",
+     "id": "casa",
+     "x": 730,
+     "y": 760,
+     "children": [
+      {
+       "type": "path",
+       "id": "casa-telhado",
+       "commands": [
+        [
+         "M",
+         -40,
+         140
+        ],
+        [
+         "L",
+         170,
+         0
+        ],
+        [
+         "L",
+         380,
+         140
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "casa-parede",
+       "x": 0,
+       "y": 140,
+       "w": 340,
+       "h": 660,
+       "radius": 6,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "casa-porta",
+       "x": 70,
+       "y": 360,
+       "w": 200,
+       "h": 440,
+       "radius": 10,
+       "fill": "#3a3d43",
+       "stroke": "#b9bdc3",
+       "lineWidth": 6
+      }
+     ]
+    },
+    {
+     "type": "rect",
+     "id": "caixa9",
+     "x": 590,
+     "y": 1490,
+     "w": 200,
+     "h": 130,
+     "radius": 12,
+     "fill": "#25282d",
+     "stroke": "#e7e9eb",
+     "lineWidth": 6
+    },
+    {
+     "type": "group",
+     "id": "fiscal",
+     "x": 200,
+     "y": 960,
+     "children": [
+      {
+       "type": "rect",
+       "id": "fiscal-perna-e",
+       "x": 52,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "fiscal-perna-d",
+       "x": 108,
+       "y": 330,
+       "w": 40,
+       "h": 260,
+       "radius": 20,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "fiscal-tronco",
+       "x": 30,
+       "y": 130,
+       "w": 140,
+       "h": 300,
+       "radius": 40,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "ellipse",
+       "id": "fiscal-cabeca",
+       "x": 40,
+       "y": 0,
+       "w": 120,
+       "h": 120,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "group",
+       "id": "fisc-braco",
+       "x": 150,
+       "y": 170,
+       "pivotX": 10,
+       "pivotY": 18,
+       "motion": {
+        "role": "actor",
+        "reason": "O fiscal bate na porta"
+       },
+       "keys": [
+        {
+         "t": 2.2800000000000025,
+         "angle": 0.5
+        },
+        {
+         "t": 2.4800000000000026,
+         "angle": -0.3
+        },
+        {
+         "t": 2.6800000000000024,
+         "angle": 0.1
+        },
+        {
+         "t": 2.8800000000000026,
+         "angle": -0.3
+        }
+       ],
+       "children": [
+        {
+         "type": "rect",
+         "id": "fisc-braco-osso",
+         "x": 0,
+         "y": 0,
+         "w": 200,
+         "h": 34,
+         "radius": 17,
+         "fill": "#b9bdc3"
+        }
+       ]
+      },
+      {
+       "type": "rect",
+       "id": "fiscal-aba",
+       "x": 15,
+       "y": 8,
+       "w": 170,
+       "h": 18,
+       "radius": 9,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "fiscal-copa",
+       "x": 50,
+       "y": -45,
+       "w": 100,
+       "h": 60,
+       "radius": 14,
+       "fill": "#858990"
+      }
+     ],
+     "motion": {
+      "role": "actor",
+      "reason": "O fiscal anda até a porta da casa"
+     },
+     "keys": [
+      {
+       "t": 0,
+       "x": 110
+      },
+      {
+       "t": 0.9600000000000009,
+       "x": 420
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "frasco9",
+     "x": 860,
+     "y": 1200,
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco9-corpo",
+       "x": 0,
+       "y": 54.0,
+       "w": 90.0,
+       "h": 135.0,
+       "radius": 15.3,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco9-liquido",
+       "x": 5.4,
+       "y": 78.03,
+       "w": 79.2,
+       "h": 105.57,
+       "radius": 10.8,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "frasco9-gargalo",
+       "x": 29.7,
+       "y": 22.5,
+       "w": 30.6,
+       "h": 36.0,
+       "radius": 4.5,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco9-rolha",
+       "x": 26.1,
+       "y": 4.5,
+       "w": 37.800000000000004,
+       "h": 21.6,
+       "radius": 5.4,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "frasco9-rotulo",
+       "x": 13.5,
+       "y": 94.5,
+       "w": 63.0,
+       "h": 49.5,
+       "radius": 3.6,
+       "fill": "#e7e9eb"
+      }
+     ],
+     "from": 2.8800000000000026,
+     "motion": {
+      "role": "prop",
+      "reason": "Da porta sai um frasco que vai para a caixa do fiscal"
+     },
+     "keys": [
+      {
+       "t": 2.8800000000000026,
+       "x": 860,
+       "y": 1200
+      },
+      {
+       "t": 3.9800000000000013,
+       "x": 640,
+       "y": 1420
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Rua à noite: o fiscal de chapéu caminha até a porta da casa, bate e recolhe o frasco na caixa.",
+    "regions": [
+     {
+      "id": "r-casa",
+      "role": "contact",
+      "layer_ids": [
+       "casa",
+       "caixa9",
+       "fiscal",
+       "frasco9"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Rua à noite: o fiscal de chapéu caminha até a porta da casa, bate e recolhe o frasco na caixa."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-anda",
+      "cue_index": 31,
+      "kind": "action",
+      "layer_ids": [
+       "fiscal"
+      ],
+      "start": 38.98,
+      "end": 39.94,
+      "before": "Fiscal longe da casa",
+      "after": "Fiscal parado em frente à porta",
+      "purpose": "Os fiscais foram atrás dos frascos"
+     },
+     {
+      "id": "ev-bate",
+      "cue_index": 33,
+      "kind": "action",
+      "layer_ids": [
+       "fisc-braco"
+      ],
+      "start": 41.26,
+      "end": 41.86,
+      "before": "Braço parado",
+      "after": "O fiscal bateu na porta",
+      "purpose": "Busca de casa em casa"
+     },
+     {
+      "id": "ev-recolhe",
+      "cue_index": 34,
+      "kind": "action",
+      "layer_ids": [
+       "frasco9"
+      ],
+      "start": 41.86,
+      "end": 42.96,
+      "before": "Frasco na porta",
+      "after": "Frasco dentro da caixa do fiscal",
+      "purpose": "Os frascos foram recolhidos"
+     }
+    ],
+    "graphics": []
+   }
+  },
+  {
+   "start": 44.02,
+   "end": 48.78,
+   "layers": [
+    {
+     "type": "group",
+     "id": "lei-doc",
+     "x": 230,
+     "y": 520,
+     "motion": {
+      "role": "prop",
+      "reason": "O livro de leis da época entra em cena"
+     },
+     "keys": [
+      {
+       "t": 0.05,
+       "y": 620,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.6,
+       "y": 520,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "doc-folha",
+       "x": 0,
+       "y": 0,
+       "w": 820,
+       "h": 1000,
+       "radius": 18,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "doc-linha-0",
+       "x": 70,
+       "y": 110,
+       "w": 460,
+       "h": 26,
+       "radius": 13,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "doc-linha-1",
+       "x": 70,
+       "y": 240,
+       "w": 460,
+       "h": 26,
+       "radius": 13,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "doc-linha-2",
+       "x": 70,
+       "y": 370,
+       "w": 460,
+       "h": 26,
+       "radius": 13,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "doc-linha-3",
+       "x": 70,
+       "y": 500,
+       "w": 460,
+       "h": 26,
+       "radius": 13,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "doc-caixa-0",
+       "x": 620,
+       "y": 90,
+       "w": 70,
+       "h": 70,
+       "radius": 10,
+       "fill": "none",
+       "stroke": "#b9bdc3",
+       "lineWidth": 5
+      },
+      {
+       "type": "rect",
+       "id": "doc-caixa-1",
+       "x": 620,
+       "y": 220,
+       "w": 70,
+       "h": 70,
+       "radius": 10,
+       "fill": "none",
+       "stroke": "#b9bdc3",
+       "lineWidth": 5
+      },
+      {
+       "type": "rect",
+       "id": "doc-caixa-2",
+       "x": 620,
+       "y": 350,
+       "w": 70,
+       "h": 70,
+       "radius": 10,
+       "fill": "none",
+       "stroke": "#b9bdc3",
+       "lineWidth": 5
+      },
+      {
+       "type": "rect",
+       "id": "doc-caixa-3",
+       "x": 620,
+       "y": 480,
+       "w": 70,
+       "h": 70,
+       "radius": 10,
+       "fill": "none",
+       "stroke": "#b9bdc3",
+       "lineWidth": 5
+      },
+      {
+       "type": "text",
+       "id": "doc-teste",
+       "text": "TESTE DE SEGURANÇA",
+       "x": 70,
+       "y": 680,
+       "w": 700,
+       "size": 58,
+       "bold": true
+      },
+      {
+       "type": "rect",
+       "id": "doc-caixa-seg",
+       "x": 620,
+       "y": 790,
+       "w": 110,
+       "h": 110,
+       "radius": 14,
+       "fill": "none",
+       "stroke": "#e0473e",
+       "lineWidth": 8
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "risco-lei",
+     "points": [
+      [
+       280,
+       1170
+      ],
+      [
+       1000,
+       1270
+      ]
+     ],
+     "color": "#e0473e",
+     "lineWidth": 14,
+     "from": 1.8799999999999955,
+     "motion": {
+      "role": "information",
+      "reason": "Um risco vermelho mostra que nenhuma lei pedia teste de segurança"
+     },
+     "keys": [
+      {
+       "t": 1.8799999999999955,
+       "progress": 0
+      },
+      {
+       "t": 2.3799999999999955,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "caneta",
+     "x": 280,
+     "y": 1170,
+     "from": 1.5799999999999954,
+     "motion": {
+      "role": "prop",
+      "reason": "A caneta vermelha risca o item do teste de segurança"
+     },
+     "keys": [
+      {
+       "t": 1.5799999999999954,
+       "x": 280,
+       "y": 1060
+      },
+      {
+       "t": 1.8799999999999955,
+       "x": 280,
+       "y": 1170
+      },
+      {
+       "t": 2.3799999999999955,
+       "x": 1000,
+       "y": 1270
+      },
+      {
+       "t": 2.7799999999999954,
+       "x": 1010,
+       "y": 1150
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "caneta-corpo",
+       "x": -10,
+       "y": -170,
+       "w": 34,
+       "h": 150,
+       "radius": 12,
+       "fill": "#b9bdc3",
+       "angle": 0.35
+      },
+      {
+       "type": "rect",
+       "id": "caneta-ponta",
+       "x": -6,
+       "y": -30,
+       "w": 22,
+       "h": 34,
+       "radius": 6,
+       "fill": "#e0473e",
+       "angle": 0.35
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "anel-vazio",
+     "x": 850,
+     "y": 1310,
+     "pivotX": 55,
+     "pivotY": 55,
+     "from": 3.559999999999998,
+     "motion": {
+      "role": "information",
+      "reason": "A caixa do teste fica destacada: vazia"
+     },
+     "keys": [
+      {
+       "t": 3.559999999999998,
+       "scaleX": 1.6,
+       "scaleY": 1.6,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.059999999999998,
+       "scaleX": 1,
+       "scaleY": 1,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "ellipse",
+       "id": "anel-vazio-e",
+       "x": -30,
+       "y": -30,
+       "w": 170,
+       "h": 170,
+       "fill": "none",
+       "stroke": "#e0473e",
+       "lineWidth": 6
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "A folha da lei ocupa o centro; embaixo, a linha do teste de segurança é riscada e sua caixa fica vazia.",
+    "regions": [
+     {
+      "id": "r-lei-doc",
+      "role": "information",
+      "layer_ids": [
+       "lei-doc",
+       "risco-lei",
+       "caneta",
+       "anel-vazio"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "A folha da lei ocupa o centro; embaixo, a linha do teste de segurança é riscada e sua caixa fica vazia."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-doc",
+      "cue_index": 35,
+      "kind": "state_change",
+      "layer_ids": [
+       "lei-doc"
+      ],
+      "start": 44.07,
+      "end": 44.62,
+      "before": "Tela vazia",
+      "after": "Folha de lei com itens e caixas",
+      "purpose": "Apresentar o que a lei da época exigia"
+     },
+     {
+      "id": "ev-risco",
+      "cue_index": 37,
+      "kind": "action",
+      "layer_ids": [
+       "caneta",
+       "risco-lei"
+      ],
+      "start": 45.6,
+      "end": 46.8,
+      "before": "Item do teste de segurança sem marca",
+      "after": "Item riscado em vermelho",
+      "purpose": "Nenhuma lei exigia teste de segurança"
+     },
+     {
+      "id": "ev-vazio",
+      "cue_index": 38,
+      "kind": "state_change",
+      "layer_ids": [
+       "anel-vazio"
+      ],
+      "start": 47.58,
+      "end": 48.08,
+      "before": "Caixa comum",
+      "after": "Caixa destacada por um anel vermelho, vazia",
+      "purpose": "O teste não era obrigatório"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "risco-lei",
+      "role": "emphasis"
+     }
+    ]
+   }
+  },
+  {
+   "start": 48.78,
+   "end": 54.48,
+   "layers": [
+    {
+     "type": "group",
+     "id": "frasco11",
+     "x": 200,
+     "y": 820,
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco11-corpo",
+       "x": 0,
+       "y": 168.0,
+       "w": 280.0,
+       "h": 420.0,
+       "radius": 47.599999999999994,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco11-liquido",
+       "x": 16.799999999999997,
+       "y": 242.76,
+       "w": 246.39999999999998,
+       "h": 328.44,
+       "radius": 33.599999999999994,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "frasco11-gargalo",
+       "x": 92.39999999999999,
+       "y": 70.0,
+       "w": 95.19999999999999,
+       "h": 112.0,
+       "radius": 14.0,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco11-rolha",
+       "x": 81.19999999999999,
+       "y": 14.0,
+       "w": 117.6,
+       "h": 67.19999999999999,
+       "radius": 16.799999999999997,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "frasco11-rotulo",
+       "x": 42.0,
+       "y": 294.0,
+       "w": 196.0,
+       "h": 154.0,
+       "radius": 11.2,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "text",
+       "id": "rotulo-elixir",
+       "text": "ELIXIR",
+       "x": 52,
+       "y": 330,
+       "w": 220,
+       "size": 50,
+       "bold": true,
+       "color": "#3a3d43"
+      }
+     ],
+     "motion": {
+      "role": "prop",
+      "reason": "O frasco chamado de elixir entra em cena"
+     },
+     "keys": [
+      {
+       "t": 0.05,
+       "x": 120,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.5,
+       "x": 200,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "carimbo",
+     "x": 620,
+     "y": 700,
+     "from": 0.619999999999996,
+     "motion": {
+      "role": "prop",
+      "reason": "O carimbo da punição desce"
+     },
+     "keys": [
+      {
+       "t": 0.619999999999996,
+       "y": 560
+      },
+      {
+       "t": 1.019999999999996,
+       "y": 700
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "carimbo-cabo",
+       "x": 60,
+       "y": 0,
+       "w": 60,
+       "h": 120,
+       "radius": 20,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "carimbo-base",
+       "x": 0,
+       "y": 110,
+       "w": 180,
+       "h": 60,
+       "radius": 10,
+       "fill": "#e0473e"
+      }
+     ]
+    },
+    {
+     "type": "ellipse",
+     "id": "moeda",
+     "x": 690,
+     "y": 1000,
+     "w": 70,
+     "h": 70,
+     "fill": "#b9bdc3",
+     "stroke": "#e7e9eb",
+     "lineWidth": 4,
+     "from": 1.219999999999996,
+     "motion": {
+      "role": "prop",
+      "reason": "Cai uma moedinha: a multa foi pequena"
+     },
+     "keys": [
+      {
+       "t": 1.219999999999996,
+       "y": 880
+      },
+      {
+       "t": 1.819999999999996,
+       "y": 1000
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "alcool",
+     "x": 820,
+     "y": 1150,
+     "from": 3.7200000000000015,
+     "motion": {
+      "role": "prop",
+      "reason": "O álcool que um elixir deveria ter"
+     },
+     "keys": [
+      {
+       "t": 3.7200000000000015,
+       "x": 860,
+       "alpha": 0.3
+      },
+      {
+       "t": 4.2200000000000015,
+       "x": 820,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "alcool-taca",
+       "commands": [
+        [
+         "M",
+         0,
+         0
+        ],
+        [
+         "L",
+         200,
+         0
+        ],
+        [
+         "L",
+         120,
+         160
+        ],
+        [
+         "L",
+         120,
+         260
+        ],
+        [
+         "L",
+         80,
+         260
+        ],
+        [
+         "L",
+         80,
+         160
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "none",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      },
+      {
+       "type": "text",
+       "id": "alcool-txt",
+       "text": "ÁLCOOL",
+       "x": -20,
+       "y": 290,
+       "w": 260,
+       "size": 50,
+       "bold": true
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "id": "seta-alcool",
+     "x": 820,
+     "y": 1200,
+     "w": 330.0,
+     "angle": 3.1416,
+     "from": 4.799999999999999,
+     "motion": {
+      "role": "information",
+      "reason": "O elixir deveria ter álcool"
+     },
+     "keys": [
+      {
+       "t": 4.799999999999999,
+       "progress": 0
+      },
+      {
+       "t": 5.299999999999999,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "xis-alcool",
+     "points": [
+      [
+       420,
+       1180
+      ],
+      [
+       540,
+       1320
+      ]
+     ],
+     "color": "#e0473e",
+     "lineWidth": 14,
+     "from": 5.249999999999998,
+     "motion": {
+      "role": "information",
+      "reason": "Mas este frasco não tinha álcool"
+     },
+     "keys": [
+      {
+       "t": 5.249999999999998,
+       "progress": 0
+      },
+      {
+       "t": 5.549999999999999,
+       "progress": 1
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Frasco escrito ELIXIR à esquerda; à direita o carimbo da punição, a moeda da multa e a taça de álcool que faltava.",
+    "regions": [
+     {
+      "id": "r-frasco11",
+      "role": "information",
+      "layer_ids": [
+       "frasco11",
+       "carimbo",
+       "moeda",
+       "alcool",
+       "seta-alcool",
+       "xis-alcool"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Frasco escrito ELIXIR à esquerda; à direita o carimbo da punição, a moeda da multa e a taça de álcool que faltava."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-elixir",
+      "cue_index": 39,
+      "kind": "state_change",
+      "layer_ids": [
+       "frasco11"
+      ],
+      "start": 48.83,
+      "end": 49.28,
+      "before": "Tela vazia",
+      "after": "Frasco grande com rótulo ELIXIR",
+      "purpose": "Mostrar o nome do produto"
+     },
+     {
+      "id": "ev-carimbo",
+      "cue_index": 40,
+      "kind": "action",
+      "layer_ids": [
+       "carimbo"
+      ],
+      "start": 49.4,
+      "end": 49.8,
+      "before": "Carimbo no alto",
+      "after": "Carimbo vermelho batido",
+      "purpose": "A empresa foi punida"
+     },
+     {
+      "id": "ev-moeda",
+      "cue_index": 40,
+      "kind": "action",
+      "layer_ids": [
+       "moeda"
+      ],
+      "start": 50.0,
+      "end": 50.6,
+      "before": "Mesa vazia",
+      "after": "Moedinha caída",
+      "purpose": "A punição foi uma multa"
+     },
+     {
+      "id": "ev-alcool",
+      "cue_index": 44,
+      "kind": "state_change",
+      "layer_ids": [
+       "alcool"
+      ],
+      "start": 52.5,
+      "end": 53.0,
+      "before": "Só o frasco",
+      "after": "Taça de álcool ao lado",
+      "purpose": "Elixir era nome de remédio com álcool"
+     },
+     {
+      "id": "ev-seta-alcool",
+      "cue_index": 45,
+      "kind": "relationship",
+      "layer_ids": [
+       "seta-alcool"
+      ],
+      "start": 53.58,
+      "end": 54.08,
+      "before": "Taça sem ligação",
+      "after": "Seta da taça para o frasco",
+      "purpose": "O elixir deveria conter álcool"
+     },
+     {
+      "id": "ev-xis",
+      "cue_index": 45,
+      "kind": "state_change",
+      "layer_ids": [
+       "xis-alcool"
+      ],
+      "start": 54.03,
+      "end": 54.33,
+      "before": "Rótulo ELIXIR sem marca",
+      "after": "Risco vermelho no frasco",
+      "purpose": "Este elixir não tinha álcool; por isso a punição"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "seta-alcool",
+      "role": "connector",
+      "event_id": "ev-seta-alcool",
+      "relation": "o álcool deveria estar no elixir",
+      "directed": true,
+      "source": {
+       "layer_id": "alcool",
+       "x": 0,
+       "y": 50
+      },
+      "target": {
+       "layer_id": "frasco11",
+       "x": 290,
+       "y": 380
+      }
+     },
+     {
+      "id": "xis-alcool",
+      "role": "emphasis"
+     },
+     {
+      "id": "alcool-taca",
+      "role": "artwork"
+     }
+    ]
+   }
+  },
+  {
+   "start": 54.48,
+   "end": 63.3,
+   "layers": [
+    {
+     "type": "text",
+     "id": "ano-1938",
+     "text": "1938",
+     "x": 160,
+     "y": 330,
+     "w": 600,
+     "size": 140,
+     "bold": true,
+     "from": 1.2600000000000051
+    },
+    {
+     "type": "group",
+     "id": "martelo",
+     "x": 820,
+     "y": 380,
+     "pivotX": 20,
+     "pivotY": 200,
+     "from": 0,
+     "motion": {
+      "role": "prop",
+      "reason": "O martelo bate: a lei foi aprovada em 1938"
+     },
+     "keys": [
+      {
+       "t": 1.0600000000000052,
+       "angle": -0.7
+      },
+      {
+       "t": 1.460000000000005,
+       "angle": 0.2
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "mart-cabo",
+       "x": 0,
+       "y": 40,
+       "w": 40,
+       "h": 200,
+       "radius": 14,
+       "fill": "#b9bdc3"
+      },
+      {
+       "type": "rect",
+       "id": "mart-cabeca",
+       "x": -60,
+       "y": 0,
+       "w": 160,
+       "h": 70,
+       "radius": 16,
+       "fill": "#e7e9eb"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "lei-1938",
+     "x": 160,
+     "y": 640,
+     "pivotX": 0,
+     "pivotY": 0,
+     "from": 3.0600000000000036,
+     "motion": {
+      "role": "prop",
+      "reason": "A nova lei se desenrola"
+     },
+     "keys": [
+      {
+       "t": 3.0600000000000036,
+       "scaleY": 0.1
+      },
+      {
+       "t": 3.6600000000000037,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "lei38-folha",
+       "x": 0,
+       "y": 0,
+       "w": 940,
+       "h": 300,
+       "radius": 16,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "lei38-l0",
+       "x": 60,
+       "y": 60,
+       "w": 840,
+       "h": 24,
+       "radius": 12,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "lei38-l1",
+       "x": 60,
+       "y": 130,
+       "w": 680,
+       "h": 24,
+       "radius": 12,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "lei38-l2",
+       "x": 60,
+       "y": 200,
+       "w": 520,
+       "h": 24,
+       "radius": 12,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "frasco12",
+     "x": 140,
+     "y": 1080,
+     "children": [
+      {
+       "type": "rect",
+       "id": "frasco12-corpo",
+       "x": 0,
+       "y": 102.0,
+       "w": 170.0,
+       "h": 255.0,
+       "radius": 28.9,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco12-liquido",
+       "x": 10.2,
+       "y": 147.39000000000001,
+       "w": 149.6,
+       "h": 199.41,
+       "radius": 20.4,
+       "fill": "#d98ea3"
+      },
+      {
+       "type": "rect",
+       "id": "frasco12-gargalo",
+       "x": 56.1,
+       "y": 42.5,
+       "w": 57.8,
+       "h": 68.0,
+       "radius": 8.5,
+       "fill": "#3a3d43",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "frasco12-rolha",
+       "x": 49.3,
+       "y": 8.5,
+       "w": 71.39999999999999,
+       "h": 40.8,
+       "radius": 10.2,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "frasco12-rotulo",
+       "x": 25.5,
+       "y": 178.5,
+       "w": 119.0,
+       "h": 93.5,
+       "radius": 6.8,
+       "fill": "#e7e9eb"
+      }
+     ],
+     "from": 4.760000000000007,
+     "motion": {
+      "role": "prop",
+      "reason": "Um remédio novo entra no caminho"
+     },
+     "keys": [
+      {
+       "t": 4.760000000000007,
+       "y": 1180,
+       "alpha": 0.3
+      },
+      {
+       "t": 5.160000000000006,
+       "y": 1080,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "id": "seta-teste",
+     "x": 310,
+     "y": 1270,
+     "w": 192.4,
+     "angle": -0.1566,
+     "from": 5.880000000000003,
+     "motion": {
+      "role": "information",
+      "reason": "O remédio novo passa pelo teste de segurança"
+     },
+     "keys": [
+      {
+       "t": 5.880000000000003,
+       "progress": 0
+      },
+      {
+       "t": 6.280000000000003,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "escudo",
+     "x": 500,
+     "y": 1110,
+     "pivotX": 90,
+     "pivotY": 100,
+     "from": 5.380000000000003,
+     "motion": {
+      "role": "information",
+      "reason": "O escudo do teste de segurança aparece"
+     },
+     "keys": [
+      {
+       "t": 5.380000000000003,
+       "scaleX": 0.3,
+       "scaleY": 0.3
+      },
+      {
+       "t": 5.780000000000003,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "escudo-forma",
+       "commands": [
+        [
+         "M",
+         0,
+         20
+        ],
+        [
+         "L",
+         90,
+         0
+        ],
+        [
+         "L",
+         180,
+         20
+        ],
+        [
+         "Q",
+         180,
+         160,
+         90,
+         220
+        ],
+        [
+         "Q",
+         0,
+         160,
+         0,
+         20
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      },
+      {
+       "type": "line",
+       "id": "escudo-visto",
+       "points": [
+        [
+         45,
+         105
+        ],
+        [
+         80,
+         145
+        ],
+        [
+         140,
+         65
+        ]
+       ],
+       "color": "#e7e9eb",
+       "lineWidth": 12
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "id": "seta-venda",
+     "x": 680,
+     "y": 1220,
+     "w": 160.3,
+     "angle": -0.0624,
+     "from": 7.7000000000000055,
+     "motion": {
+      "role": "information",
+      "reason": "Só depois do teste ele vai para a farmácia"
+     },
+     "keys": [
+      {
+       "t": 7.7000000000000055,
+       "progress": 0
+      },
+      {
+       "t": 8.200000000000006,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "loja",
+     "x": 840,
+     "y": 1090,
+     "pivotX": 110,
+     "pivotY": 120,
+     "from": 7.2000000000000055,
+     "motion": {
+      "role": "prop",
+      "reason": "A farmácia: só depois o remédio pode ser vendido"
+     },
+     "keys": [
+      {
+       "t": 7.2000000000000055,
+       "scaleX": 0.3,
+       "scaleY": 0.3
+      },
+      {
+       "t": 7.600000000000006,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "loja-toldo",
+       "x": 0,
+       "y": 0,
+       "w": 230,
+       "h": 60,
+       "radius": 12,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "loja-corpo",
+       "x": 10,
+       "y": 60,
+       "w": 210,
+       "h": 180,
+       "radius": 8,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 6
+      },
+      {
+       "type": "rect",
+       "id": "loja-cruz-v",
+       "x": 95,
+       "y": 100,
+       "w": 40,
+       "h": 100,
+       "radius": 6,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "rect",
+       "id": "loja-cruz-h",
+       "x": 65,
+       "y": 130,
+       "w": 100,
+       "h": 40,
+       "radius": 6,
+       "fill": "#e7e9eb"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Ano e martelo no alto, a lei desenrolada no meio e embaixo o caminho: remédio novo, teste de segurança, farmácia.",
+    "regions": [
+     {
+      "id": "r-ano-1938",
+      "role": "information",
+      "layer_ids": [
+       "ano-1938",
+       "martelo",
+       "lei-1938",
+       "frasco12",
+       "seta-teste",
+       "escudo",
+       "seta-venda",
+       "loja"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Ano e martelo no alto, a lei desenrolada no meio e embaixo o caminho: remédio novo, teste de segurança, farmácia."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-martelo",
+      "cue_index": 46,
+      "kind": "action",
+      "layer_ids": [
+       "martelo"
+      ],
+      "start": 55.54,
+      "end": 55.94,
+      "before": "Martelo erguido",
+      "after": "Martelo batido",
+      "purpose": "A lei foi aprovada em 1938"
+     },
+     {
+      "id": "ev-lei",
+      "cue_index": 47,
+      "kind": "state_change",
+      "layer_ids": [
+       "lei-1938"
+      ],
+      "start": 57.54,
+      "end": 58.14,
+      "before": "Sem documento",
+      "after": "Folha da nova lei aberta",
+      "purpose": "Saiu a nova lei"
+     },
+     {
+      "id": "ev-novo",
+      "cue_index": 49,
+      "kind": "state_change",
+      "layer_ids": [
+       "frasco12"
+      ],
+      "start": 59.24,
+      "end": 59.64,
+      "before": "Caminho vazio",
+      "after": "Frasco de remédio novo no início do caminho",
+      "purpose": "A lei vale para todo remédio novo"
+     },
+     {
+      "id": "ev-seta-teste",
+      "cue_index": 50,
+      "kind": "relationship",
+      "layer_ids": [
+       "seta-teste"
+      ],
+      "start": 60.36,
+      "end": 60.76,
+      "before": "Frasco parado",
+      "after": "Seta do frasco ao teste",
+      "purpose": "O remédio passa pelo teste"
+     },
+     {
+      "id": "ev-escudo",
+      "cue_index": 50,
+      "kind": "state_change",
+      "layer_ids": [
+       "escudo"
+      ],
+      "start": 59.86,
+      "end": 60.26,
+      "before": "Sem teste",
+      "after": "Escudo com visto",
+      "purpose": "Ele precisa provar que é seguro"
+     },
+     {
+      "id": "ev-seta-venda",
+      "cue_index": 51,
+      "kind": "relationship",
+      "layer_ids": [
+       "seta-venda"
+      ],
+      "start": 62.18,
+      "end": 62.68,
+      "before": "Escudo sem saída",
+      "after": "Seta do escudo à farmácia",
+      "purpose": "Só depois o remédio vai para a venda"
+     },
+     {
+      "id": "ev-loja",
+      "cue_index": 51,
+      "kind": "state_change",
+      "layer_ids": [
+       "loja"
+      ],
+      "start": 61.68,
+      "end": 62.08,
+      "before": "Fim do caminho vazio",
+      "after": "Farmácia com cruz",
+      "purpose": "Aí sim ele pode ser vendido"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "seta-teste",
+      "role": "connector",
+      "event_id": "ev-seta-teste",
+      "relation": "o remédio novo vai para o teste",
+      "directed": true,
+      "source": {
+       "layer_id": "frasco12",
+       "x": 170,
+       "y": 190
+      },
+      "target": {
+       "layer_id": "escudo",
+       "x": 0,
+       "y": 130
+      }
+     },
+     {
+      "id": "seta-venda",
+      "role": "connector",
+      "event_id": "ev-seta-venda",
+      "relation": "depois do teste vai para a farmácia",
+      "directed": true,
+      "source": {
+       "layer_id": "escudo",
+       "x": 180,
+       "y": 110
+      },
+      "target": {
+       "layer_id": "loja",
+       "x": 0,
+       "y": 120
+      }
+     },
+     {
+      "id": "escudo-forma",
+      "role": "artwork"
+     },
+     {
+      "id": "escudo-visto",
+      "role": "artwork"
+     }
+    ]
+   }
+  },
+  {
+   "start": 63.3,
+   "end": 65.88,
+   "layers": [
+    {
+     "type": "group",
+     "id": "celular",
+     "x": 430,
+     "y": 700,
+     "motion": {
+      "role": "prop",
+      "reason": "O celular sobe para compartilhar o vídeo"
+     },
+     "keys": [
+      {
+       "t": 0,
+       "y": 830,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.5,
+       "y": 700,
+       "alpha": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "cel-corpo",
+       "x": 0,
+       "y": 0,
+       "w": 420,
+       "h": 800,
+       "radius": 50,
+       "fill": "#25282d",
+       "stroke": "#e7e9eb",
+       "lineWidth": 8
+      },
+      {
+       "type": "rect",
+       "id": "cel-tela-1",
+       "x": 50,
+       "y": 120,
+       "w": 320,
+       "h": 40,
+       "radius": 20,
+       "fill": "#858990"
+      },
+      {
+       "type": "rect",
+       "id": "cel-tela-2",
+       "x": 50,
+       "y": 200,
+       "w": 240,
+       "h": 40,
+       "radius": 20,
+       "fill": "#858990"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "aviao",
+     "x": 560,
+     "y": 1150,
+     "from": 0.8,
+     "motion": {
+      "role": "prop",
+      "reason": "O aviãozinho de papel leva o vídeo para outra pessoa"
+     },
+     "keys": [
+      {
+       "t": 0.8,
+       "x": 560,
+       "y": 1150
+      },
+      {
+       "t": 2.040000000000009,
+       "x": 880,
+       "y": 520
+      }
+     ],
+     "children": [
+      {
+       "type": "path",
+       "id": "aviao-forma",
+       "commands": [
+        [
+         "M",
+         0,
+         60
+        ],
+        [
+         "L",
+         170,
+         0
+        ],
+        [
+         "L",
+         70,
+         110
+        ],
+        [
+         "Z"
+        ]
+       ],
+       "fill": "#e7e9eb"
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Celular no centro; um aviãozinho de papel sai dele em direção ao alto da tela.",
+    "regions": [
+     {
+      "id": "r-celular",
+      "role": "information",
+      "layer_ids": [
+       "celular",
+       "aviao"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Celular no centro; um aviãozinho de papel sai dele em direção ao alto da tela."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-celular",
+      "cue_index": 52,
+      "kind": "state_change",
+      "layer_ids": [
+       "celular"
+      ],
+      "start": 63.3,
+      "end": 63.8,
+      "before": "Tela vazia",
+      "after": "Celular no centro",
+      "purpose": "Convidar a compartilhar"
+     },
+     {
+      "id": "ev-aviao",
+      "cue_index": 54,
+      "kind": "action",
+      "layer_ids": [
+       "aviao"
+      ],
+      "start": 64.1,
+      "end": 65.34,
+      "before": "Aviãozinho na tela do celular",
+      "after": "Aviãozinho voou para fora",
+      "purpose": "Mandar o vídeo para alguém"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "aviao-forma",
+      "role": "artwork"
+     }
+    ]
+   }
+  },
+  {
+   "start": 65.88,
+   "end": 70.68,
+   "layers": [
+    {
+     "type": "image",
+     "id": "logo",
+     "path": "logo.jpg",
+     "x": 390,
+     "y": 560,
+     "w": 500,
+     "h": 500,
+     "motion": {
+      "role": "prop",
+      "reason": "O logo do canal desce para o Me siga"
+     },
+     "keys": [
+      {
+       "t": 0,
+       "y": 420,
+       "alpha": 0.3
+      },
+      {
+       "t": 0.5,
+       "y": 560,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "botao",
+     "x": 340,
+     "y": 1180,
+     "pivotX": 300,
+     "pivotY": 60,
+     "motion": {
+      "role": "prop",
+      "reason": "O botão SEGUIR aparece e é apertado"
+     },
+     "keys": [
+      {
+       "t": 0.6,
+       "scaleX": 0.3,
+       "scaleY": 0.3
+      },
+      {
+       "t": 1.0,
+       "scaleX": 1,
+       "scaleY": 1
+      },
+      {
+       "t": 2.2,
+       "scaleX": 1,
+       "scaleY": 1
+      },
+      {
+       "t": 2.4,
+       "scaleX": 0.9,
+       "scaleY": 0.9
+      },
+      {
+       "t": 2.6,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ],
+     "children": [
+      {
+       "type": "rect",
+       "id": "botao-fundo",
+       "x": 0,
+       "y": 0,
+       "w": 600,
+       "h": 120,
+       "radius": 60,
+       "fill": "#e7e9eb"
+      },
+      {
+       "type": "text",
+       "id": "botao-txt",
+       "text": "SEGUIR",
+       "x": 190,
+       "y": 22,
+       "w": 400,
+       "size": 72,
+       "bold": true,
+       "color": "#3a3d43"
+      }
+     ]
+    },
+    {
+     "type": "line",
+     "id": "visto-seguir",
+     "points": [
+      [
+       1000,
+       1230
+      ],
+      [
+       1035,
+       1270
+      ],
+      [
+       1100,
+       1180
+      ]
+     ],
+     "color": "#e7e9eb",
+     "lineWidth": 12,
+     "from": 2.6,
+     "motion": {
+      "role": "information",
+      "reason": "O visto confirma: seguindo"
+     },
+     "keys": [
+      {
+       "t": 2.6,
+       "progress": 0
+      },
+      {
+       "t": 3.0,
+       "progress": 1
+      }
+     ]
+    }
+   ],
+   "portrait": {
+    "intent": "Logo do canal no alto e o botão SEGUIR embaixo, apertado e confirmado com um visto.",
+    "regions": [
+     {
+      "id": "r-logo",
+      "role": "information",
+      "layer_ids": [
+       "logo",
+       "botao",
+       "visto-seguir"
+      ],
+      "region": {
+       "x": 80,
+       "y": 195,
+       "w": 1045,
+       "h": 1480
+      },
+      "intent": "Logo do canal no alto e o botão SEGUIR embaixo, apertado e confirmado com um visto."
+     }
+    ]
+   },
+   "b3_semantics": {
+    "events": [
+     {
+      "id": "ev-logo",
+      "cue_index": 55,
+      "kind": "state_change",
+      "layer_ids": [
+       "logo"
+      ],
+      "start": 65.88,
+      "end": 66.38,
+      "before": "Tela vazia",
+      "after": "Logo do canal no centro",
+      "purpose": "Mostrar o canal a seguir"
+     },
+     {
+      "id": "ev-botao",
+      "cue_index": 56,
+      "kind": "action",
+      "layer_ids": [
+       "botao"
+      ],
+      "start": 66.48,
+      "end": 68.48,
+      "before": "Sem botão",
+      "after": "Botão SEGUIR aparece e é apertado",
+      "purpose": "Convidar a seguir"
+     },
+     {
+      "id": "ev-visto",
+      "cue_index": 58,
+      "kind": "state_change",
+      "layer_ids": [
+       "visto-seguir"
+      ],
+      "start": 68.48,
+      "end": 68.88,
+      "before": "Botão sem marca",
+      "after": "Visto ao lado do botão",
+      "purpose": "Seguindo o canal"
+     }
+    ],
+    "graphics": [
+     {
+      "id": "visto-seguir",
+      "role": "emphasis"
+     }
+    ]
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "path": "sfx/writing-pen-tick.wav",
+   "time": 1.67,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/writing-pen-tick.wav",
+   "time": 2.67,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/writing-pen-tick.wav",
+   "time": 3.53,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/digital-denied.wav",
+   "time": 5.84,
+   "gain": 0.18
+  },
+  {
+   "kind": "file",
+   "path": "sfx/mechanical-switch-heavy.wav",
+   "time": 7.38,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/pop-small-in.wav",
+   "time": 11.8,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/transform-shrink.wav",
+   "time": 13.68,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/transform-fill.wav",
+   "time": 15.54,
+   "gain": 0.18
+  },
+  {
+   "kind": "file",
+   "path": "sfx/foley-glass-touch.wav",
+   "time": 17.5,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/props-splash.wav",
+   "time": 18.16,
+   "gain": 0.12
+  },
+  {
+   "kind": "file",
+   "path": "sfx/props-drip.wav",
+   "time": 20.04,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/props-drip.wav",
+   "time": 24.4,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/digital-denied.wav",
+   "time": 29.7,
+   "gain": 0.18
+  },
+  {
+   "kind": "file",
+   "path": "sfx/swish-medium.wav",
+   "time": 31.42,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/foley-glass-touch.wav",
+   "time": 35.22,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/boom-hit-soft.wav",
+   "time": 36.62,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/foley-wood-touch.wav",
+   "time": 41.46,
+   "gain": 0.3
+  },
+  {
+   "kind": "file",
+   "path": "sfx/foley-wood-touch.wav",
+   "time": 41.86,
+   "gain": 0.3
+  },
+  {
+   "kind": "file",
+   "path": "sfx/foley-glass-slide.wav",
+   "time": 42.76,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/writing-marker-draw.wav",
+   "time": 45.9,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/impact-light-firm.wav",
+   "time": 49.8,
+   "gain": 0.25
+  },
+  {
+   "kind": "file",
+   "path": "sfx/tone-ding-low.wav",
+   "time": 50.5,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/impact-deep-firm.wav",
+   "time": 55.74,
+   "gain": 0.25
+  },
+  {
+   "kind": "file",
+   "path": "sfx/tone-ding-high.wav",
+   "time": 60.96,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/pop-small-in.wav",
+   "time": 62.78,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/pop-small-out.wav",
+   "time": 65.04,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/pop-medium-in.wav",
+   "time": 66.68,
+   "gain": 0.15
+  },
+  {
+   "kind": "file",
+   "path": "sfx/tone-ding-mid.wav",
+   "time": 68.58,
+   "gain": 0.15
+  }
+ ],
+ "reference_review": {
+  "author_id": "claude-elixir-b3",
+  "capability": {
+   "mode": "sample_target",
+   "environment": "Claude Code no Windows, runtime B3 da skill, desenho em código, sem gerador de imagem",
+   "limitations": []
+  }
+ },
+ "television": {
+  "enabled": true,
+  "intensity": 0.45
+ },
+ "portrait": {
+  "safe_area": {
+   "left": 0.06,
+   "right": 0.12,
+   "top": 0.08,
+   "bottom": 0.18
+  }
+ },
+ "metadata": {
+  "working_note": "Elixir Sulfanilamida, prévia 0-21,5 s. Narração ElevenLabs eleven_v4, voz Larigou (oVY3FiCUfvvh9HMZGve9), sem trilha de fundo por escolha do canal (desde 23/11/2026)."
+ },
+ "ambience": [
+  {
+   "path": "sfx/ambiencia-noite.wav",
+   "start": 0,
+   "end": 70.6799,
+   "gain": 0.05,
+   "loop": false,
+   "fadeIn": 0.5,
+   "fadeOut": 1.0
+  }
+ ]
+}

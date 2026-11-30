@@ -82,45 +82,47 @@ const CHAVES = [
 // "e:" = gravações do Wikimedia Commons (sfx_openverse/elixir, créditos em creditos.txt), "k:" = SFX Kit CC0,
 // sem prefixo = Openverse já baixado (sfx_openverse/*.mp3), "W" = whoosh suave do kit
 const SFX: [number, string, number][] = [
+  // cada quadro = momento do gesto no desenho menos o ataque do som (tempos tirados de stickman/elixir_b3/project.json)
   [4, "W", 0.12],
   [10, "vidro_tilintar", 0.14],
   [46, "k:writing-and-drawing/writing-pencil-tick", 0.3],
   [76, "k:writing-and-drawing/writing-pencil-tick", 0.3],
   [101, "k:writing-and-drawing/writing-pencil-tick", 0.3],
   [175, "grave_curto", 0.22],
-  [212, "e:caminhao", 0.22],
-  [312, "W", 0.1],
-  [345, "e:comprimidos", 0.24],
-  [455, "e:despejar", 0.2],
-  [500, "W", 0.1],
-  [515, "k:foley/foley-paper-slide", 0.25],
-  [546, "e:despejar", 0.2],
-  [600, "gota", 0.18],
-  [613, "gota", 0.18],
+  [209, "e:caminhao", 0.22], // caminhão anda 209–257
+  [350, "e:comprimidos", 0.24], // comprimidos surgem 351
+  [410, "pop", 0.14], // micróbios encolhem
+  [460, "e:despejar", 0.2], // frasco enche 466
+  [535, "k:foley/foley-paper-slide", 0.28], // copo vira e o pó cai 537
+  [539, "e:despejar", 0.18], // solvente no balão 545
+  [609, "gota", 0.2], // gotas tocam o líquido 610, 618, 625
+  [617, "gota", 0.2],
+  [624, "gota", 0.2],
   [646, "W", 0.1],
-  [662, "e:bolhas", 0.16],
+  [656, "e:bolhas", 0.16],
   [733, "pop", 0.16],
   [851, "grave_curto", 0.24],
   [919, "W", 0.1],
-  [952, "vidro_tilintar", 0.18],
+  [943, "vidro_tilintar", 0.18], // frascos se espalham 940–980
   [998, "W", 0.1],
-  [1076, "e:tosse", 0.3],
-  [1098, "coracao", 0.3],
-  [1169, "W", 0.1],
-  [1182, "e:passo", 0.26],
-  [1196, "e:passo", 0.26],
-  [1210, "e:passo", 0.26],
-  [1224, "e:passo", 0.26],
-  [1286, "e:batida", 0.3],
-  [1321, "W", 0.1],
-  [1340, "papel", 0.2],
-  [1433, "carimbo", 0.26],
+  [1072, "e:tosse", 0.3], // anel na garganta 1057–1075
+  [1100, "coracao", 0.3],
+  [1169, "e:passo", 0.24], // fiscal anda 1169–1198
+  [1176, "e:passo", 0.24],
+  [1183, "e:passo", 0.24],
+  [1190, "e:passo", 0.24],
+  [1243, "e:toque", 0.34], // punho na porta 1244
+  [1255, "e:toque", 0.34], // punho na porta 1256
+  [1285, "vidro_tilintar", 0.16], // frasco entra na caixa 1289
+  [1318, "papel", 0.2], // folha da lei 1322
+  [1438, "carimbo", 0.26], // NÃO EXIGIA assenta 1441
   [1463, "W", 0.1],
-  [1494, "carimbo", 0.22],
-  [1522, "e:moedas", 0.26],
-  [1625, "vidro_tilintar", 0.16],
+  [1491, "carimbo", 0.24], // carimbo bate 1494
+  [1507, "e:moedas", 0.26], // moeda cai 1518
+  [1586, "vidro_tilintar", 0.14], // taça de álcool 1590
+  [1620, "tique", 0.2], // risco vermelho 1621
   [1648, "W", 0.1],
-  [1668, "e:martelo", 0.4],
+  [1668, "e:martelo", 0.4], // martelo bate 1670
   [1780, "tique", 0.18],
   [1811, "tique", 0.18],
   [1871, "ding", 0.18],

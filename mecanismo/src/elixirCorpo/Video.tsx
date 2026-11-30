@@ -1574,3 +1574,67 @@ export const VideoElixirCorpo: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// capa 1080×1920 — tudo importante entre y≈300 e y≈1620 (recorte 3:4 do TikTok/Instagram)
+export const CapaElixirCorpo: React.FC = () => (
+  <AbsoluteFill style={{ background: BG0 }}>
+    <Fundo10 f={40} grade={0.6} />
+    <svg width={W} height={1920} style={{ position: "absolute" }}>
+      <circle cx={540} cy={1080} r={330} fill={VERM} opacity={0.1} />
+      <Frasco x={540} y={1090} s={2.3} rotulo="ELIXIR" borda={VERM} brilho={1} />
+    </svg>
+    <div
+      style={{
+        position: "absolute",
+        left: 150,
+        top: 1200,
+        padding: "8px 28px",
+        border: `7px solid ${VERM}`,
+        borderRadius: 12,
+        fontFamily: SANS,
+        fontWeight: 900,
+        fontSize: 72,
+        color: VERM,
+        background: rgba(BG0, 0.7),
+        transform: "rotate(-9deg)",
+        textShadow: `0 0 20px ${rgba(VERM, 0.5)}`,
+      }}
+    >
+      VENENO
+    </div>
+    <div
+      style={{
+        position: "absolute",
+        top: 320,
+        left: 50,
+        right: 50,
+        textAlign: "center",
+        fontFamily: SANS,
+        fontWeight: 900,
+        color: INK,
+        lineHeight: 1.02,
+        letterSpacing: -2,
+      }}
+    >
+      <div style={{ fontSize: 96 }}>O XAROPE QUE</div>
+      <div style={{ fontSize: 118, color: VERM, textShadow: `0 0 30px ${rgba(VERM, 0.5)}` }}>MATOU +100</div>
+      <div style={{ fontSize: 96 }}>
+        E MUDOU A <span style={{ color: NEON, textShadow: `0 0 30px ${rgba(NEON, 0.5)}` }}>LEI</span>
+      </div>
+    </div>
+    <div
+      style={{
+        position: "absolute",
+        top: 1500,
+        width: W,
+        textAlign: "center",
+        fontFamily: MONO,
+        fontSize: 54,
+        color: LIMAO,
+        letterSpacing: 2,
+      }}
+    >
+      EUA · 1937
+    </div>
+  </AbsoluteFill>
+);

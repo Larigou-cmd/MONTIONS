@@ -1,7 +1,7 @@
 import { VideoAcatisia, VideoAcatisiaVids, VideoAcatisiaEleven, DURATION_ACATISIA } from "./acatisiaFlow/Video";
 import { CapaAcatisia } from "./acatisiaFlow/Capa";
 import { VideoMetforminaB12, CapaMetforminaB12, DURATION_METFORMINA_B12 } from "./metforminaB12/Video";
-import { VideoElixirCorpo, DURATION_ELIXIR_CORPO } from "./elixirCorpo/Video";
+import { VideoElixirCorpo, CapaElixirCorpo, DURATION_ELIXIR_CORPO } from "./elixirCorpo/Video";
 import { VideoCodeinaPrevia, VideoCodeina, CapaCodeina, DURATION_CODEINA_PREVIA } from "./codeinaMolecula/Video";
 import { CodeinaEstilo, DURATION_CODEINA_ESTILO } from "./codeinaMolecula/Estilo";
 import { VideoCanetaVoltou, DURATION_CANETA_VOLTOU, CapaCanetaVoltou } from "./canetaVoltou/Video";
@@ -319,6 +319,7 @@ import { VideoTrabuco, CapaTrabuco, DURACAO_TRABUCO } from "./trabucoFazenda/Vid
 import { VideoGarra, CapaGarra, DURACAO_GARRA } from "./maquinaGarra/Video";
 import { VideoFechadura, CapaFechadura, DURACAO_FECHADURA } from "./fechadura/Video";
 import { VideoElevador, CapaElevador, DURACAO_ELEVADOR } from "./elevador/Video";
+import { VideoMicroondas, CapaMicroondas, DURACAO_MICROONDAS } from "./microondas/Video";
 import { VideoEscada, CapaEscada, DURACAO_ESCADA } from "./escadaRolante/Video";
 import { VideoVarginha, CapaVarginha, DURACAO_VARGINHA } from "./voxVarginha/Video";
 import { VideoOuroPreto, CapaOuroPreto, DURACAO_OURO_PRETO } from "./voxOuroPreto/Video";
@@ -1100,6 +1101,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MetforminaB12" component={VideoMetforminaB12} durationInFrames={DURATION_METFORMINA_B12} fps={30} width={1080} height={1920} />
     <Composition id="CapaMetforminaB12" component={CapaMetforminaB12} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="ElixirCorpo" component={VideoElixirCorpo} durationInFrames={DURATION_ELIXIR_CORPO} fps={30} width={1080} height={1920} />
+    <Composition id="CapaElixirCorpo" component={CapaElixirCorpo} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="Acatisia" component={VideoAcatisia} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaVids" component={VideoAcatisiaVids} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaEleven" component={VideoAcatisiaEleven} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
@@ -1816,6 +1818,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaFechadura" component={CapaFechadura} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Elevador" component={VideoElevador} durationInFrames={DURACAO_ELEVADOR} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaElevador" component={CapaElevador} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Microondas" component={VideoMicroondas} durationInFrames={DURACAO_MICROONDAS} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+      <Composition id="CapaMicroondas" component={CapaMicroondas} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="EscadaRolante" component={VideoEscada} durationInFrames={DURACAO_ESCADA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaEscadaRolante" component={CapaEscada} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="DolarAtaque" component={VideoDolarAtaque} durationInFrames={DURACAO_DOLAR} fps={30} width={1080} height={1920} />

@@ -78,48 +78,63 @@ const CHAVES = [
 ];
 
 // efeitos: [quadro, nome, volume] — baixos sob a voz
+// efeitos reais: [quadro, nome, volume] — baixos sob a voz.
+// "e:" = gravações do Wikimedia Commons (sfx_openverse/elixir, créditos em creditos.txt), "k:" = SFX Kit CC0,
+// sem prefixo = Openverse já baixado (sfx_openverse/*.mp3), "W" = whoosh suave do kit
 const SFX: [number, string, number][] = [
   [4, "W", 0.12],
-  [46, "tique", 0.2],
-  [76, "tique", 0.2],
-  [101, "tique", 0.2],
+  [10, "vidro_tilintar", 0.14],
+  [46, "k:writing-and-drawing/writing-pencil-tick", 0.3],
+  [76, "k:writing-and-drawing/writing-pencil-tick", 0.3],
+  [101, "k:writing-and-drawing/writing-pencil-tick", 0.3],
   [175, "grave_curto", 0.22],
-  [209, "W", 0.12],
-  [246, "pop", 0.2],
-  [312, "W", 0.12],
-  [376, "zap", 0.12],
-  [414, "pop", 0.2],
-  [462, "gota", 0.2],
-  [500, "W", 0.12],
-  [545, "vidro_tilintar", 0.14],
+  [212, "e:caminhao", 0.22],
+  [312, "W", 0.1],
+  [345, "e:comprimidos", 0.24],
+  [455, "e:despejar", 0.2],
+  [500, "W", 0.1],
+  [515, "k:foley/foley-paper-slide", 0.25],
+  [546, "e:despejar", 0.2],
   [600, "gota", 0.18],
   [613, "gota", 0.18],
-  [733, "pop", 0.18],
-  [820, "tique", 0.18],
+  [646, "W", 0.1],
+  [662, "e:bolhas", 0.16],
+  [733, "pop", 0.16],
   [851, "grave_curto", 0.24],
-  [919, "W", 0.12],
-  [952, "pop", 0.18],
-  [998, "W", 0.12],
-  [1045, "gota", 0.16],
-  [1096, "grave_curto", 0.22],
-  [1169, "W", 0.12],
-  [1205, "tique", 0.18],
-  [1235, "tique", 0.18],
-  [1265, "tique", 0.18],
-  [1295, "tique", 0.18],
-  [1321, "W", 0.12],
+  [919, "W", 0.1],
+  [952, "vidro_tilintar", 0.18],
+  [998, "W", 0.1],
+  [1076, "e:tosse", 0.3],
+  [1098, "coracao", 0.3],
+  [1169, "W", 0.1],
+  [1182, "e:passo", 0.26],
+  [1196, "e:passo", 0.26],
+  [1210, "e:passo", 0.26],
+  [1224, "e:passo", 0.26],
+  [1286, "e:batida", 0.3],
+  [1321, "W", 0.1],
+  [1340, "papel", 0.2],
   [1433, "carimbo", 0.26],
-  [1463, "W", 0.12],
-  [1551, "ding", 0.16],
-  [1604, "tique", 0.2],
-  [1648, "W", 0.12],
-  [1670, "carimbo", 0.26],
+  [1463, "W", 0.1],
+  [1494, "carimbo", 0.22],
+  [1522, "e:moedas", 0.26],
+  [1625, "vidro_tilintar", 0.16],
+  [1648, "W", 0.1],
+  [1668, "e:martelo", 0.4],
   [1780, "tique", 0.18],
   [1811, "tique", 0.18],
   [1871, "ding", 0.18],
   [1899, "W", 0.12],
   [ME_SIGA, "W", 0.12],
 ];
+const sfxSrc = (nome: string) =>
+  nome === "W"
+    ? "sfxkit/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav"
+    : nome.startsWith("e:")
+      ? "sfx_openverse/elixir/c_" + nome.slice(2) + ".wav"
+      : nome.startsWith("k:")
+        ? "sfxkit/sfx-kit-main/sounds/" + nome.slice(2) + ".wav"
+        : "sfx_openverse/" + nome + ".mp3";
 
 // ---------- peças ----------
 const Svg: React.FC<{ op?: number; children: React.ReactNode }> = ({
@@ -1455,13 +1470,9 @@ export const VideoElixirCorpo: React.FC = () => {
         />
       </Sequence>
       {SFX.map(([x, nome, vol], i) => (
-        <Sequence key={i} from={x} durationInFrames={90}>
+        <Sequence key={i} from={x} durationInFrames={120}>
           <Audio
-            src={staticFile(
-              nome === "W"
-                ? "sfxkit/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav"
-                : "sfx_openverse/" + nome + ".mp3",
-            )}
+            src={staticFile(sfxSrc(nome))}
             volume={nome === "tique" ? vol * 0.7 : vol}
           />
         </Sequence>

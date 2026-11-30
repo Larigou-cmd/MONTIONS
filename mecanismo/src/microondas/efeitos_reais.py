@@ -1,5 +1,6 @@
 # Efeitos reais CC0 para o vídeo do micro-ondas. Sem trilha de fundo.
-# Fontes: Freesound (reaproveitados do elevador) e SFX Kit da Wyzowl (CC0). O Freesound bloqueou downloads em 30/11/2026.
+# Fontes: Wikimedia Commons via Openverse (micro-ondas Panasonic, radar, borbulhar, pingos), Freesound (reaproveitados
+# do elevador) e SFX Kit da Wyzowl (CC0). O Freesound bloqueou downloads em 30/11/2026.
 # Uso: python efeitos_reais.py <pasta audio>   (lê audio/sfx/*, grava audio/efeitos_reais.wav)
 # Mixagem: efeitos com volume -10 dB e sidechain pela voz (ratio 8), sem trilha; master -14 LUFS.
 import glob, subprocess, sys, numpy as np, wave
@@ -37,21 +38,21 @@ def poe(nome, t0, db, ini=0.0, dur=None, fade_in=0.01, fade_out=0.05):
 
 # laboratório de 1945: zumbido do tubo, radar apitando
 poe("elevador_cabine", 0.0, -20, ini=2, dur=16.2, fade_out=0.4)
-for t in (4.2, 5.7, 7.2, 8.7):
-    poe("digital-scan-subtle", t, -24)
+poe("radar_busca", 3.95, -4, ini=2.1, dur=9.0, fade_out=0.3)  # pings reais de radar a cada 3 s
 # chocolate derretendo
-poe("props-drip", 2.3, -16)
-poe("props-drip", 12.7, -12)
-poe("props-drip", 13.25, -14)
+poe("pingos_agua", 2.2, -8, ini=0.0, dur=1.6, fade_out=0.2)
+poe("pingos_agua", 12.6, -4, ini=1.8, dur=0.5, fade_out=0.1)
+poe("pingos_agua", 13.15, -6, ini=5.4, dur=0.5, fade_out=0.1)
 # "tubo ligado"
 poe("digital-power-up", 10.6, -20)
 
 # micro-ondas de hoje: paredes voando e porta abrindo
-poe("mechanical-latch-light", 16.9, -12)
+poe("micro_panasonic", 16.85, -6, ini=1.1, dur=0.7, fade_out=0.15)  # trinco real da porta
 for k, t in enumerate((17.0, 17.15, 17.3, 17.45)):
     poe("whoosh", t, -20 - k)
 # micro-ondas ligado: zumbido + prato girando
-poe("elevador_cabine", 18.2, -18, ini=10, dur=14.2, fade_in=0.4, fade_out=0.3)
+poe("micro_panasonic", 17.95, 0, ini=5.15, dur=0.4, fade_out=0.1)  # bipe real do botão
+poe("micro_panasonic", 18.3, 0, ini=11.0, dur=14.08, fade_in=0.3, fade_out=0.3)  # zumbido real ligado
 poe("engrenagem", 18.4, -34, dur=13.9, fade_in=0.5, fade_out=0.3)
 # ondas saindo do magnetron
 for t in (19.2, 19.62, 20.04, 20.46):
@@ -68,8 +69,7 @@ for t in (3.98, 7.86, 10.7, 12.62, 16.68, 19.66, 21.06, 22.8, 25.82, 27.62, 29.7
 
 # lasanha: corta ao meio, depois borbulha na borda
 poe("mechanical-slider-light", 43.5, -14)
-for k, t in enumerate(np.arange(53.0, 56.2, 0.32)):
-    poe("notification-success-bubble" if k % 3 == 0 else "props-drip", t, -24 if k % 3 == 0 else -22, dur=0.5, fade_out=0.15)
+poe("borbulha_agua", 52.95, 0, ini=2.0, dur=3.3, fade_in=0.15, fade_out=0.3)
 
 # prato girando visto de cima
 poe("engrenagem", 60.84, -30, ini=2, dur=2.6, fade_in=0.3, fade_out=0.4)
@@ -79,9 +79,8 @@ poe("impact-heavy-firm", 67.64, -8)
 poe("impacto_metal", 67.66, -20, dur=0.8, fade_out=0.3)
 
 # final: micro-ondas funcionando e apitando
-poe("elevador_cabine", 69.96, -20, ini=30, dur=4.4, fade_in=0.3, fade_out=0.3)
-for t in (74.5, 75.05, 75.6):
-    poe("tone-ding-high", t, -16, dur=0.35, fade_out=0.1)
+poe("micro_panasonic", 69.96, -2, ini=14.0, dur=4.3, fade_in=0.3, fade_out=0.2)
+poe("micro_panasonic", 74.2, -2, ini=30.7, dur=2.95, fade_out=0.1)  # bipes reais de fim
 
 pk = np.abs(buf).max()
 if pk > 0.95:

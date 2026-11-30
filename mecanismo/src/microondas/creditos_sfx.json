@@ -1,13 +1,68 @@
 {
-  "micro_funcionando": {"url": "https://cdn.freesound.org/previews/586/586308_10111762-hq.mp3", "title": "Microwave oven", "creator": "Logan_T_547", "landing": "https://freesound.org/people/Logan_T_547/sounds/586308", "license": "CC0 1.0"},
-  "bipes": {"url": "https://cdn.freesound.org/previews/572/572534_97550-hq.mp3", "title": "Microwave oven beeps.flac", "creator": "TRP", "landing": "https://freesound.org/people/TRP/sounds/572534", "license": "CC0 1.0"},
-  "porta": {"url": "https://cdn.freesound.org/previews/577/577289_97550-hq.mp3", "title": "Microwave oven door, opening closing, 2011.wav", "creator": "TRP", "landing": "https://freesound.org/people/TRP/sounds/577289", "license": "CC0 1.0"},
-  "radar": {"url": "https://cdn.freesound.org/previews/371/371178_5487341-hq.mp3", "title": "Sonar sweep beep", "creator": "SamsterBirdies", "landing": "https://freesound.org/people/SamsterBirdies/sounds/371178", "license": "CC0 1.0"},
-  "zumbido": {"url": "https://cdn.freesound.org/previews/349/349696_5632532-hq.mp3", "title": "electric humming heavy.mp3", "creator": "Mikes-MultiMedia", "landing": "https://freesound.org/people/Mikes-MultiMedia/sounds/349696", "license": "CC0 1.0"},
-  "borbulha": {"url": "https://cdn.freesound.org/previews/539/539820_6205597-hq.mp3", "title": "Bubbles 003.wav", "creator": "ristooooo1", "landing": "https://freesound.org/people/ristooooo1/sounds/539820", "license": "CC0 1.0"},
-  "chiado": {"url": "https://cdn.freesound.org/previews/353/353124_1196020-hq.mp3", "title": "Frying Pan Sizzle", "creator": "BenjaminNelan", "landing": "https://freesound.org/people/BenjaminNelan/sounds/353124", "license": "CC0 1.0"},
-  "baque": {"url": "https://cdn.freesound.org/previews/732/732783_5610899-hq.mp3", "title": "One Heavy Thud", "creator": "AVstudent", "landing": "https://freesound.org/people/AVstudent/sounds/732783", "license": "CC0 1.0"},
-  "whoosh": {"title": "whoosh", "creator": "qubodup", "landing": "https://freesound.org/people/qubodup/sounds/60007", "license": "CC0 1.0", "nota": "reaproveitado do elevador"},
-  "pop": {"title": "pop", "creator": "GameAudio", "landing": "https://freesound.org/people/GameAudio/sounds/220175", "license": "CC0 1.0", "nota": "reaproveitado do elevador"},
-  "ding_elevador": {"title": "ding", "creator": "collierhs_colinlib", "landing": "https://freesound.org/people/collierhs_colinlib/sounds/588718", "license": "CC0 1.0", "nota": "reaproveitado do elevador"}
+  "whoosh": {
+    "title": "whoosh",
+    "creator": "qubodup",
+    "landing": "https://freesound.org/people/qubodup/sounds/60007",
+    "license": "CC0 1.0",
+    "nota": "reaproveitado do elevador"
+  },
+  "pop": {
+    "title": "pop",
+    "creator": "GameAudio",
+    "landing": "https://freesound.org/people/GameAudio/sounds/220175",
+    "license": "CC0 1.0",
+    "nota": "reaproveitado do elevador"
+  },
+  "micro_panasonic": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Panasonic_NN-E225M_microwave.flac",
+    "title": "Panasonic NN-E225M microwave",
+    "creator": "Andy Mabbett",
+    "landing": "https://commons.wikimedia.org/w/index.php?curid=30414894",
+    "license": "CC BY-SA 3.0"
+  },
+  "borbulha_agua": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Toberbreedia_water_bubbling.opus",
+    "title": "Toberbreedia water bubbling",
+    "creator": "A.-K. D.",
+    "landing": "https://commons.wikimedia.org/w/index.php?curid=152439105",
+    "license": "CC0 1.0"
+  },
+  "radar_busca": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Search_Radar_Detection_Sound.ogg",
+    "title": "Search Radar Detection Sound",
+    "creator": "Japan Ministry of Defense",
+    "landing": "https://commons.wikimedia.org/w/index.php?curid=76042808",
+    "license": "CC BY 4.0"
+  },
+  "pingos_agua": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Water_drops_dripping.ogg",
+    "title": "Water drops dripping",
+    "creator": "ZooFari",
+    "landing": "https://commons.wikimedia.org/w/index.php?curid=9064155",
+    "license": "CC BY-SA 3.0"
+  },
+  "elevador_cabine": {
+    "title": "elevator",
+    "creator": "mario1298",
+    "landing": "https://freesound.org/people/mario1298/sounds/155800",
+    "license": "CC0 1.0",
+    "nota": "reaproveitado do elevador"
+  },
+  "engrenagem": {
+    "creator": "newagesoup",
+    "landing": "https://freesound.org/people/newagesoup/sounds/336328",
+    "license": "CC0 1.0",
+    "nota": "reaproveitado do elevador"
+  },
+  "impacto_metal": {
+    "creator": "magnuswaker",
+    "landing": "https://freesound.org/people/magnuswaker/sounds/614063",
+    "license": "CC0 1.0",
+    "nota": "reaproveitado do elevador"
+  },
+  "sfx_kit": {
+    "title": "SFX Kit (digital-blip-subtle, digital-power-up, mechanical-slider-light, impact-heavy-firm)",
+    "creator": "Wyzowl",
+    "license": "CC0 1.0"
+  }
 }

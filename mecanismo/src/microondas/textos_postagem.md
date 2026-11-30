@@ -9,7 +9,7 @@ E você, mexe a comida no meio do tempo? Comenta aí 👇
 
 #microondas #comofunciona #curiosidades #ciencia #historicodebusca
 
-Animação 3D original. Efeitos sonoros CC0 (Freesound e SFX Kit Wyzowl).
+Animação 3D original. Efeitos sonoros reais: Freesound e SFX Kit Wyzowl (CC0). Sons do Wikimedia Commons: micro-ondas por Andy Mabbett (CC BY-SA 3.0), radar por Japan Ministry of Defense (CC BY 4.0), pingos por ZooFari (CC BY-SA 3.0), borbulhar por A.-K. D. (CC0).
 
 ## YouTube Shorts
 Título: Como o micro-ondas funciona? Ele nasceu de um chocolate derretido #shorts
@@ -19,4 +19,4 @@ Como funciona o micro-ondas por dentro: o magnetron fabrica micro-ondas de 2,45 
 
 #microondas #comofunciona #curiosidades #ciencia #historicodebusca
 
-Animação 3D (Blender) original. Efeitos sonoros CC0 (Freesound e SFX Kit Wyzowl).
+Animação 3D (Blender) original. Efeitos sonoros reais: Freesound e SFX Kit Wyzowl (CC0). Sons do Wikimedia Commons: micro-ondas por Andy Mabbett (CC BY-SA 3.0), radar por Japan Ministry of Defense (CC BY 4.0), pingos por ZooFari (CC BY-SA 3.0), borbulhar por A.-K. D. (CC0).

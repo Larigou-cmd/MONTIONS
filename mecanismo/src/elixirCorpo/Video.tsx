@@ -12,7 +12,6 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import { CartoesFinais } from "../estiloEtiquetas/kit";
 import { SANS, SERIF } from "../fonts";
 import { IN, OUT, P, W, it, mix, rgba, tri } from "../lib";
 import {
@@ -114,7 +113,7 @@ const SFX: [number, string, number][] = [
   [1551, "ding", 0.16],
   [1604, "tique", 0.2],
   [1648, "W", 0.12],
-  [1672, "pop", 0.2],
+  [1670, "carimbo", 0.26],
   [1780, "tique", 0.18],
   [1811, "tique", 0.18],
   [1871, "ding", 0.18],
@@ -1057,7 +1056,7 @@ const TRECHOS_BONECO: [number, number][] = [
   [209, 646],
   [998, 1095],
   [1169, 1321],
-  [1463, 1745],
+  [1463, 1650],
 ];
 const Boneco: React.FC<{ f: number }> = ({ f }) => (
   <>
@@ -1082,6 +1081,84 @@ const Boneco: React.FC<{ f: number }> = ({ f }) => (
     ))}
   </>
 );
+
+// 12 · 1938: o martelo bate e o ano acende
+const Martelo: React.FC<{ f: number }> = ({ f }) => {
+  const op = Math.min(P(f, 1650, 1662), 1 - P(f, 1730, 1742));
+  if (op <= 0) return null;
+  const bate = it(f, 1660, 1670, 0, 1, IN);
+  const volta = it(f, 1672, 1690, 0, 1, OUT);
+  const ang = 22 - 62 * bate + 12 * volta * (1 - P(f, 1690, 1702));
+  const imp = P(f, 1670, 1700);
+  const ano = it(f, 1670, 1682, 0, 1, OUT);
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          top: 600,
+          width: W,
+          textAlign: "center",
+          fontFamily: SANS,
+          fontWeight: 900,
+          fontSize: 240,
+          lineHeight: 1,
+          color: LIMAO,
+          opacity: op * ano,
+          transform: `scale(${0.7 + 0.3 * ano})`,
+          textShadow: `0 0 60px ${rgba(LIMAO, 0.45)}`,
+        }}
+      >
+        1938
+      </div>
+      <Svg op={op}>
+        {imp > 0 && imp < 1 &&
+          [0, 1].map((i) => (
+            <ellipse key={i} cx={540} cy={1235} rx={90 + 260 * imp + i * 50} ry={22 + 60 * imp + i * 12} fill="none" stroke={NEON} strokeWidth={5} opacity={(1 - imp) * (1 - 0.4 * i)} />
+          ))}
+        <rect x={400} y={1235} width={280} height={60} rx={10} fill={rgba(BG0, 0.9)} stroke={NEON} strokeWidth={5} />
+        <g transform={`translate(760 1000) rotate(${ang})`}>
+          <rect x={-260} y={-14} width={250} height={28} rx={12} fill={INK} />
+          <rect x={-330} y={-60} width={110} height={120} rx={14} fill={INK} stroke={NEON} strokeWidth={5} style={{ filter: `drop-shadow(0 0 14px ${rgba(NEON, 0.6)})` }} />
+        </g>
+      </Svg>
+    </>
+  );
+};
+
+// 13 · cartão "Manda" com altura que cabe o texto
+const Manda: React.FC<{ f: number }> = ({ f }) => {
+  const k = Math.min(it(f, 1899, 1911, 0, 1, OUT), 1 - P(f, ME_SIGA - 8, ME_SIGA));
+  if (k <= 0 || f < 1899) return null;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 100,
+        width: 880,
+        top: 800,
+        boxSizing: "border-box",
+        padding: "36px 44px",
+        display: "flex",
+        alignItems: "center",
+        gap: 34,
+        borderRadius: 26,
+        border: `3px solid ${NEON}`,
+        background: rgba(BG0, 0.9),
+        boxShadow: `0 0 40px ${rgba(NEON, 0.25)}`,
+        opacity: k,
+        transform: `translateY(${(1 - k) * 30}px)`,
+      }}
+    >
+      <svg width={90} height={90} viewBox="0 0 24 24" style={{ flexShrink: 0, transform: `translate(${4 * Math.sin(f / 8)}px, ${-4 * Math.sin(f / 8)}px)` }}>
+        <path d="M22 2 L11 13 M22 2 L15 22 L11 13 L2 9 Z" fill="none" stroke={NEON} strokeWidth={1.8} strokeLinejoin="round" strokeLinecap="round" />
+      </svg>
+      <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 56, lineHeight: 1.15, color: INK }}>
+        Manda <span style={{ color: NEON }}>pra quem acha que remédio nasce pronto</span>
+      </div>
+    </div>
+  );
+};
 
 export const VideoElixirCorpo: React.FC = () => {
   const f = useCurrentFrame();
@@ -1261,21 +1338,13 @@ export const VideoElixirCorpo: React.FC = () => {
         partes={[["A LEI "], ["NOVA", NEON]]}
         sub="a regra até hoje"
       />
+      <Martelo f={f} />
       <CaminhoLei f={f} />
 
       {/* 13 · manda (1899–1972) */}
-      {f >= 1897 && f < ME_SIGA && (
-        <CartoesFinais
-          f={f}
-          at={1899}
-          itens={[
-            ["enviar", "Manda ", "pra quem acha que remédio nasce pronto"],
-          ]}
-          y={880}
-        />
-      )}
+      <Manda f={f} />
 
-      {naNarracao && <Legenda10 f={f} frases={FRASES} chaves={CHAVES} />}
+      {naNarracao && f < 1899 && <Legenda10 f={f} frases={FRASES} chaves={CHAVES} />}
 
       {/* 14 · me siga com o logo */}
       {f >= ME_SIGA - 4 && f < FINAL && (

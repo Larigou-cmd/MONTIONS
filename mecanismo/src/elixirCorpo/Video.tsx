@@ -117,10 +117,11 @@ const SFX: [number, string, number][] = [
   [1318, "papel", 0.2], // folha da lei 1322
   [1438, "carimbo", 0.26], // NÃO EXIGIA assenta 1441
   [1463, "W", 0.1],
-  [1491, "carimbo", 0.24], // carimbo bate 1494
-  [1507, "e:moedas", 0.26], // moeda cai 1518
-  [1586, "vidro_tilintar", 0.14], // taça de álcool 1590
-  [1620, "tique", 0.2], // risco vermelho 1621
+  [1491, "carimbo", 0.26], // MULTA assenta 1494
+  [1507, "e:moedas", 0.26], // moeda toca o chão 1518
+  [1587, "pop", 0.16], // cartão da regra 1589
+  [1547, "pop", 0.16], // cartão do nome 1549
+  [1617, "grave_curto", 0.2], // 0% álcool 1618
   [1648, "W", 0.1],
   [1668, "e:martelo", 0.4], // martelo bate 1670
   [1780, "tique", 0.18],
@@ -1073,7 +1074,6 @@ const TRECHOS_BONECO: [number, number][] = [
   [209, 646],
   [998, 1095],
   [1169, 1321],
-  [1463, 1650],
 ];
 const Boneco: React.FC<{ f: number }> = ({ f }) => (
   <>
@@ -1139,6 +1139,97 @@ const Martelo: React.FC<{ f: number }> = ({ f }) => {
           <rect x={-330} y={-60} width={110} height={120} rx={14} fill={INK} stroke={NEON} strokeWidth={5} style={{ filter: `drop-shadow(0 0 14px ${rgba(NEON, 0.6)})` }} />
         </g>
       </Svg>
+    </>
+  );
+};
+
+// 11 · punida só pelo nome: o carimbo de multa, o nome no rótulo, a regra do elixir e o 0% de álcool
+const ElixirNome: React.FC<{ f: number }> = ({ f }) => {
+  const op = Math.min(P(f, 1466, 1478), 1 - P(f, 1638, 1650));
+  if (op <= 0) return null;
+  const carimbo = it(f, 1486, 1494, 0, 1, IN);
+  const moeda = it(f, 1505, 1518, 0, 1, IN);
+  const pulo = f > 1518 ? Math.abs(Math.sin((f - 1518) / 4)) * 18 * Math.max(0, 1 - (f - 1518) / 16) : 0;
+  const nome = P(f, 1549, 1561);
+  const errado = P(f, 1618, 1628);
+  const card = (at: number, cor: string, top: number, children: React.ReactNode) => {
+    const k = it(f, at, at + 10, 0, 1, OUT);
+    return (
+      <div
+        style={{
+          position: "absolute",
+          left: 540,
+          width: 470,
+          top,
+          boxSizing: "border-box",
+          padding: "18px 24px",
+          borderRadius: 18,
+          border: `3px solid ${cor}`,
+          background: rgba(BG0, 0.92),
+          boxShadow: `0 0 30px ${rgba(cor, 0.25)}`,
+          opacity: op * k,
+          transform: `translateX(${(1 - k) * 40}px)`,
+        }}
+      >
+        {children}
+      </div>
+    );
+  };
+  const rot: React.CSSProperties = { fontFamily: MONO, fontSize: 30, color: MINT, letterSpacing: 1 };
+  const big: React.CSSProperties = { fontFamily: SANS, fontWeight: 900, fontSize: 52, lineHeight: 1.1, color: INK };
+  return (
+    <>
+      <Svg op={op}>
+        <Frasco x={290} y={990} s={1.75} rotulo="ELIXIR" brilho={nome} borda={errado > 0 ? mix(NEON, VERM, errado) : NEON} />
+        {moeda > 0 && (
+          <g transform={`translate(${430} ${760 + 470 * moeda - pulo})`}>
+            <circle r={34} fill={LIMAO} stroke="#b9a414" strokeWidth={5} />
+            <text y={13} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={38} fill={BG0}>$</text>
+          </g>
+        )}
+      </Svg>
+      {carimbo > 0 && (
+        <div
+          style={{
+            position: "absolute",
+            left: 120,
+            top: 1060,
+            padding: "6px 22px",
+            border: `6px solid ${VERM}`,
+            borderRadius: 10,
+            fontFamily: SANS,
+            fontWeight: 900,
+            fontSize: 62,
+            color: VERM,
+            background: rgba(BG0, 0.6),
+            opacity: op * Math.min(1, carimbo * 2),
+            transform: `rotate(-10deg) scale(${2.2 - 1.2 * carimbo})`,
+            textShadow: `0 0 18px ${rgba(VERM, 0.5)}`,
+          }}
+        >
+          MULTA
+        </div>
+      )}
+      {card(1549, NEON, 700, (
+        <>
+          <div style={rot}>NOME NO RÓTULO</div>
+          <div style={{ ...big, fontFamily: SERIF, color: NEON }}>“ELIXIR”</div>
+        </>
+      ))}
+      {card(1589, LIMAO, 880, (
+        <>
+          <div style={rot}>A REGRA DA ÉPOCA</div>
+          <div style={big}>
+            elixir tem que ter <span style={{ color: LIMAO }}>álcool</span>
+          </div>
+        </>
+      ))}
+      {card(1618, VERM, 1110, (
+        <>
+          <div style={rot}>NESSE XAROPE</div>
+          <div style={{ ...big, color: VERM }}>0% álcool ✗</div>
+        </>
+      ))}
     </>
   );
 };
@@ -1355,6 +1446,7 @@ export const VideoElixirCorpo: React.FC = () => {
         partes={[["A LEI "], ["NOVA", NEON]]}
         sub="a regra até hoje"
       />
+      <ElixirNome f={f} />
       <Martelo f={f} />
       <CaminhoLei f={f} />
 

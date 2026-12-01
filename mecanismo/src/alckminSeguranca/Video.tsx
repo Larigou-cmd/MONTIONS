@@ -239,14 +239,7 @@ const GraficoQueda: React.FC<{ ini: number; dur: number }> = ({ ini, dur }) => {
         viewBox="0 0 900 520"
         style={{ overflow: "visible" }}
       >
-        <line
-          x1={0}
-          y1={500}
-          x2={900}
-          y2={500}
-          stroke={TINTA}
-          strokeWidth={6}
-        />
+        
         <polyline
           points={pts}
           fill="none"
@@ -417,7 +410,7 @@ const C1Gancho: React.FC = () => {
       <Foto
         src="alckmin/lula.jpg"
         w={400}
-        h={520}
+        h={470}
         x={70}
         y={680}
         ini={o(0.0)}
@@ -427,7 +420,7 @@ const C1Gancho: React.FC = () => {
       <Foto
         src="alckmin/alckmin.jpg"
         w={460}
-        h={560}
+        h={500}
         x={540}
         y={640}
         ini={o(1.18)}
@@ -438,8 +431,8 @@ const C1Gancho: React.FC = () => {
       />
       <Etiqueta
         texto="VICE"
-        x={640}
-        y={1150}
+        x={790}
+        y={1165}
         ini={o(1.18)}
         fundo={AZUL}
         tam={52}
@@ -447,8 +440,8 @@ const C1Gancho: React.FC = () => {
       />
       <Etiqueta
         texto="SEGURANÇA PÚBLICA"
-        x={120}
-        y={1260}
+        x={110}
+        y={1290}
         ini={o(4.3)}
         fundo={VERMELHO}
         cor={PAPEL}
@@ -483,7 +476,7 @@ const M1CidadeAlerta: React.FC = () => (
   <TelaMeme
     src="alckmin/meme_cidade_alerta.mp4"
     selo="ENQUANTO ISSO, NA TV…"
-    fala="“Que foco! Pode soltar balaço!”"
+    fala="“Pipoco, pipoco, pipoco! Pode soltar balaço!”"
     credito="Trecho: Cidade Alerta Bahia (Record TV) · uso como reação"
   />
 );
@@ -502,7 +495,7 @@ const C2Anuncio: React.FC = () => {
       <Foto
         src="alckmin/planalto.jpg"
         w={600}
-        h={380}
+        h={360}
         x={420}
         y={620}
         ini={0}
@@ -512,8 +505,8 @@ const C2Anuncio: React.FC = () => {
       />
       <Carimbo
         texto="CONFIRMADO"
-        x={520}
-        y={900}
+        x={540}
+        y={1035}
         ini={o(7.62)}
         rot={-10}
         tam={64}
@@ -521,10 +514,10 @@ const C2Anuncio: React.FC = () => {
       />
       <Foto
         src="alckmin/alckmin2.jpg"
-        w={420}
-        h={520}
+        w={400}
+        h={430}
         x={70}
-        y={760}
+        y={640}
         ini={o(8.64)}
         rot={-4}
         cor={AMARELO}
@@ -532,16 +525,16 @@ const C2Anuncio: React.FC = () => {
       />
       <TiraRasgada
         texto="MINISTÉRIO DA"
-        x={430}
-        y={1080}
+        x={90}
+        y={1160}
         ini={o(10.84)}
         rot={-3}
         tam={50}
       />
       <TiraRasgada
         texto="SEGURANÇA PÚBLICA"
-        x={130}
-        y={1190}
+        x={90}
+        y={1265}
         ini={o(11.58)}
         rot={2}
         tam={56}
@@ -606,7 +599,7 @@ const C3Pasta: React.FC = () => {
       <Etiqueta
         texto="✓ PEC DA SEGURANÇA APROVADA"
         x={130}
-        y={1270}
+        y={1295}
         ini={o(19.02)}
         fundo={AMARELO}
         tam={40}
@@ -622,13 +615,8 @@ const C3Pasta: React.FC = () => {
             k: "Ministério da Justiça",
             b: ",",
           },
-          {
-            de: o(17.46),
-            ate: 300,
-            a: "depois que o Congresso aprovou a ",
-            k: "PEC da Segurança",
-            b: ".",
-          },
+          { de: o(17.46), ate: o(18.84), a: "depois que o ", k: "Congresso aprovou", b: "" },
+          { de: o(18.84), ate: 300, a: "a ", k: "PEC da Segurança", b: "." },
         ]}
       />
       <Rodape credito="Foto: Senado Federal (CC BY 2.0) · Wikimedia Commons" />
@@ -645,7 +633,7 @@ const C4PorQue: React.FC = () => {
       <Foto
         src="alckmin/alckmin.jpg"
         w={430}
-        h={560}
+        h={520}
         x={590}
         y={620}
         ini={0}
@@ -666,7 +654,7 @@ const C4PorQue: React.FC = () => {
       <Etiqueta
         texto="🩺 MÉDICO ANESTESISTA"
         x={70}
-        y={1000}
+        y={1205}
         ini={o(24.48)}
         fundo={PAPEL}
         tam={44}
@@ -675,7 +663,7 @@ const C4PorQue: React.FC = () => {
       <Etiqueta
         texto="GOVERNOU SP +12 ANOS"
         x={90}
-        y={1140}
+        y={1310}
         ini={o(25.9)}
         fundo={AZUL}
         tam={46}
@@ -721,21 +709,21 @@ const C5Homicidios: React.FC = () => {
         antes="Homicídios em "
         marca="queda"
         marcaIni={o(31.34)}
-        tam={96}
+        tam={80}
       />
       <GraficoQueda ini={o(31.34)} dur={o(33.64) - o(31.34)} />
       <Numerao
         texto="35"
-        x={90}
-        y={640}
+        x={110}
+        y={600}
         ini={o(32.36)}
         cor={VERMELHO}
         tam={200}
       />
       <Numerao
         texto="11"
-        x={760}
-        y={1010}
+        x={690}
+        y={1235}
         ini={o(33.64)}
         cor={VERDE}
         tam={200}
@@ -743,7 +731,7 @@ const C5Homicidios: React.FC = () => {
       <Etiqueta
         texto="POR 100 MIL HABITANTES"
         x={90}
-        y={1290}
+        y={1300}
         ini={o(34.44)}
         fundo={PAPEL}
         tam={40}
@@ -751,11 +739,11 @@ const C5Homicidios: React.FC = () => {
       />
       <Carimbo
         texto="MENOR DO PAÍS"
-        x={400}
-        y={820}
+        x={420}
+        y={640}
         ini={o(35.92)}
         rot={-8}
-        tam={62}
+        tam={56}
         cor={VERDE}
       />
       <Legenda
@@ -792,7 +780,7 @@ const C6OutroLado: React.FC = () => {
         antes="Só que tem o "
         marca="outro lado"
         marcaIni={o(38.36)}
-        tam={88}
+        tam={74}
       />
       <Foto
         src="alckmin/pmsp.jpg"
@@ -808,7 +796,7 @@ const C6OutroLado: React.FC = () => {
       <Etiqueta
         texto="MORTES PELA POLÍCIA: RECORDE"
         x={80}
-        y={1000}
+        y={1085}
         ini={o(41.84)}
         fundo={VERMELHO}
         cor={PAPEL}
@@ -818,7 +806,7 @@ const C6OutroLado: React.FC = () => {
       <TiraRasgada
         texto="PCC · 1993 · PRESÍDIO DE SP"
         x={90}
-        y={1120}
+        y={1185}
         ini={o(44.04)}
         rot={2}
         tam={44}
@@ -826,7 +814,7 @@ const C6OutroLado: React.FC = () => {
       <Etiqueta
         texto="→ BRASIL"
         x={160}
-        y={1250}
+        y={1295}
         ini={o(47.46)}
         fundo={AMARELO}
         tam={44}
@@ -835,7 +823,7 @@ const C6OutroLado: React.FC = () => {
       <Etiqueta
         texto="→ MUNDO"
         x={560}
-        y={1250}
+        y={1295}
         ini={o(48.28)}
         fundo={AMARELO}
         tam={44}
@@ -844,13 +832,8 @@ const C6OutroLado: React.FC = () => {
       <Legenda
         falas={[
           { de: 0, ate: o(39.48), a: "Só que tem o ", k: "outro lado", b: "." },
-          {
-            de: o(39.48),
-            ate: o(43.76),
-            a: "As mortes causadas pela polícia ",
-            k: "bateram recorde",
-            b: " nas gestões dele.",
-          },
+          { de: o(39.48), ate: o(41.24), a: "As ", k: "mortes causadas pela polícia", b: "" },
+          { de: o(41.24), ate: o(43.76), a: "", k: "bateram recorde", b: " nas gestões dele." },
           {
             de: o(43.76),
             ate: o(46.76),
@@ -891,7 +874,7 @@ const C7Esperar: React.FC = () => {
       <Foto
         src="alckmin/pf.jpg"
         w={440}
-        h={480}
+        h={440}
         x={70}
         y={680}
         ini={o(52.5)}
@@ -902,7 +885,7 @@ const C7Esperar: React.FC = () => {
       <Foto
         src="alckmin/prf.jpg"
         w={440}
-        h={480}
+        h={440}
         x={570}
         y={700}
         ini={o(54.0)}
@@ -914,8 +897,8 @@ const C7Esperar: React.FC = () => {
       />
       <Etiqueta
         texto="PF"
-        x={120}
-        y={1120}
+        x={100}
+        y={1175}
         ini={o(55.74)}
         fundo={TINTA}
         cor={PAPEL}
@@ -924,8 +907,8 @@ const C7Esperar: React.FC = () => {
       />
       <Etiqueta
         texto="PRF"
-        x={760}
-        y={1140}
+        x={800}
+        y={1175}
         ini={o(56.9)}
         fundo={AMARELO}
         tam={60}
@@ -934,7 +917,7 @@ const C7Esperar: React.FC = () => {
       <Etiqueta
         texto="PROPOSTA EM ESTUDO"
         x={250}
-        y={1270}
+        y={1295}
         ini={o(54.0)}
         fundo={PAPEL}
         tam={42}
@@ -957,13 +940,9 @@ const C7Esperar: React.FC = () => {
             k: "junta",
             b: "",
           },
-          {
-            de: o(55.66),
-            ate: 400,
-            a: "a ",
-            k: "Polícia Federal e a Rodoviária Federal",
-            b: " na mesma pasta.",
-          },
+          { de: o(55.66), ate: o(56.56), a: "a ", k: "Polícia Federal", b: "" },
+          { de: o(56.56), ate: o(57.94), a: "e a ", k: "Rodoviária Federal", b: "" },
+          { de: o(57.94), ate: 400, a: "na ", k: "mesma pasta", b: "." },
         ]}
       />
       <Rodape credito="Fonte: Folhapress · Fotos: Planalto (CC BY 2.0) · Fabio Pozzebom/ABr (CC BY 3.0 BR)" />
@@ -994,7 +973,7 @@ const C8Final: React.FC = () => {
       <Foto
         src="alckmin/alckmin2.jpg"
         w={420}
-        h={520}
+        h={420}
         x={330}
         y={620}
         ini={0}
@@ -1004,8 +983,8 @@ const C8Final: React.FC = () => {
       />
       <Etiqueta
         texto="DÁ CONTA"
-        x={70}
-        y={1060}
+        x={90}
+        y={1085}
         ini={o(61.62)}
         fundo={VERDE}
         cor={PAPEL}
@@ -1014,21 +993,21 @@ const C8Final: React.FC = () => {
       />
       <Etiqueta
         texto="NÃO DÁ"
-        x={700}
-        y={1060}
+        x={680}
+        y={1085}
         ini={o(61.8)}
         fundo={VERMELHO}
         cor={PAPEL}
         tam={50}
         rot={5}
       />
-      <NotaMao x={360} y={1170} ini={o(62.58)} tam={62} rot={-4}>
+      <NotaMao x={360} y={1195} ini={o(62.58)} tam={62} rot={-4}>
         comenta aí ↓
       </NotaMao>
       <TiraRasgada
         texto="SIGA @HISTORICODEBUSCA"
         x={90}
-        y={1290}
+        y={1295}
         ini={o(63.54)}
         rot={-3}
         tam={46}
@@ -1131,10 +1110,10 @@ export const CapaAlckmin: React.FC = () => (
     />
     <Foto
       src="alckmin/pmsp.jpg"
-      w={440}
-      h={320}
-      x={590}
-      y={700}
+      w={420}
+      h={300}
+      x={600}
+      y={680}
       ini={-20}
       rot={5}
       semente={7}
@@ -1142,11 +1121,11 @@ export const CapaAlckmin: React.FC = () => (
     />
     <Carimbo
       texto="O QUE ESPERAR?"
-      x={440}
-      y={1080}
+      x={610}
+      y={1030}
       ini={-20}
-      rot={-8}
-      tam={58}
+      rot={-4}
+      tam={34}
     />
     <TiraRasgada
       texto="NOVO MINISTRO DA SEGURANÇA PÚBLICA"

@@ -320,6 +320,7 @@ import { VideoGarra, CapaGarra, DURACAO_GARRA } from "./maquinaGarra/Video";
 import { VideoFechadura, CapaFechadura, DURACAO_FECHADURA } from "./fechadura/Video";
 import { VideoElevador, CapaElevador, DURACAO_ELEVADOR } from "./elevador/Video";
 import { VideoMicroondas, CapaMicroondas, DURACAO_MICROONDAS } from "./microondas/Video";
+import { VideoAlckmin, CapaAlckmin, DURACAO_ALCKMIN } from "./alckminSeguranca/Video";
 import { VideoEscada, CapaEscada, DURACAO_ESCADA } from "./escadaRolante/Video";
 import { VideoVarginha, CapaVarginha, DURACAO_VARGINHA } from "./voxVarginha/Video";
 import { VideoOuroPreto, CapaOuroPreto, DURACAO_OURO_PRETO } from "./voxOuroPreto/Video";
@@ -1820,6 +1821,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaElevador" component={CapaElevador} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Microondas" component={VideoMicroondas} durationInFrames={DURACAO_MICROONDAS} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaMicroondas" component={CapaMicroondas} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Alckmin" component={VideoAlckmin} durationInFrames={DURACAO_ALCKMIN} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+      <Composition id="CapaAlckmin" component={CapaAlckmin} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="EscadaRolante" component={VideoEscada} durationInFrames={DURACAO_ESCADA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaEscadaRolante" component={CapaEscada} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="DolarAtaque" component={VideoDolarAtaque} durationInFrames={DURACAO_DOLAR} fps={30} width={1080} height={1920} />

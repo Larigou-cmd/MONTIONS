@@ -1,0 +1,8 @@
+alckmin.jpg / alckmin2.jpg: 13-09-2023 Vice Presidente da República Geraldo Alckmin (53185178537 / 53186260378) | Vice-Presidência da República | CC BY 2.0 | Wikimedia Commons
+lula.jpg: Foto oficial de Luiz Inácio Lula da Silva | Ricardo Stuckert/PR | CC BY 2.0 | Wikimedia Commons
+planalto.jpg: Palácio do Planalto em 2020 | Senado Federal | CC BY 2.0 | Wikimedia Commons
+justica.jpg: Ministério da Justiça.jpg | Senado Federal | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Minist%C3%A9rio_da_Justi%C3%A7a.jpg
+prf.jpg: Brazilian Federal Highway Police.jpg | Fabio Pozzebom/ABr | CC BY 3.0 BR | https://commons.wikimedia.org/wiki/File:Brazilian_Federal_Highway_Police.jpg
+pmsp.jpg: Viaturas da Polícia Militar de São Paulo.jpg | Alexandre Carvalho/A2img | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Viaturas_da_Pol%C3%ADcia_Militar_de_S%C3%A3o_Paulo.jpg
+pf.jpg: 08 10 2020 Solenidade de Encerramento dos Cursos de Formação ... Polícia Federal (50437054626) | Palácio do Planalto | CC BY 2.0 | Wikimedia Commons
+meme_cidade_alerta.mp4 / meme_trompete.mp4: trechos curtos enviados pela usuária (Twitter), usados como reação; fora do Git

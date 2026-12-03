@@ -1,0 +1,183 @@
+{
+ "capa": {
+  "campeao": "Flamengo",
+  "titulo": [
+   "Acabou o",
+   "Brasileirão"
+  ]
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "kicker": "HISTÓRICO DE BUSCA · BRASILEIRÃO 2026",
+   "antes": "Acabou o ",
+   "marca": "Brasileirão",
+   "fala": "Acabou o Brasileirão",
+   "times": [],
+   "destaques": [
+    "Libertadores"
+   ]
+  },
+  {
+   "tipo": "campeao",
+   "kicker": "O CAMPEÃO",
+   "antes": "Deu ",
+   "marca": "Flamengo",
+   "fala": "O campeão você já sabia",
+   "times": [
+    "Flamengo"
+   ],
+   "carimbo": "CAMPEÃO",
+   "carimboPalavra": "taça",
+   "carimboCor": "#2f9e57",
+   "numero": "2",
+   "numeroSub": "RODADAS DE FOLGA",
+   "numeroPalavra": "duas",
+   "destaques": [
+    "duas rodadas"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "A ÚLTIMA NOITE",
+   "antes": "Noite de ",
+   "marca": "drama",
+   "fala": "Mas a última noite",
+   "times": [
+    "Botafogo|SANTOS 4 x 0 BOTAFOGO"
+   ],
+   "destaques": [
+    "Cebolinha",
+    "caiu"
+   ],
+   "credito": "Fonte: O Povo"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "A ÚLTIMA NOITE",
+   "antes": "Inter: ",
+   "marca": "virada no fim",
+   "fala": "E o Inter",
+   "times": [
+    "Cruzeiro|CRUZEIRO 3 x 2 INTER",
+    "aos|GOL AOS 47' DO 2º TEMPO",
+    "Grêmio|GRÊMIO 1 x 0 MIRASSOL"
+   ],
+   "destaques": [
+    "segunda queda",
+    "escapou"
+   ],
+   "credito": "Fontes: O Povo, Metrópoles, Berlinda"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "SÉRIE B EM 2027",
+   "antes": "Quem ",
+   "marca": "caiu",
+   "fala": "Remo e Chapecoense",
+   "times": [
+    "Remo",
+    "Chapecoense",
+    "rebaixados|Botafogo",
+    "rebaixados|Internacional"
+   ],
+   "carimbo": "CAIU",
+   "carimboCor": "#d62828"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "SÉRIE A EM 2027",
+   "antes": "Quem ",
+   "marca": "sobe",
+   "fala": "E quem sobe",
+   "times": [
+    "Novorizontino",
+    "Juventude",
+    "Fortaleza",
+    "Vila|Vila Nova"
+   ],
+   "notas": {
+    "Novorizontino": "CAMPEÃO DA SÉRIE B"
+   },
+   "carimbo": "SOBE",
+   "carimboCor": "#2f9e57",
+   "destaques": [
+    "campeão inédito"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "LIBERTADORES 2027",
+   "antes": "Rumo à ",
+   "marca": "Libertadores",
+   "fala": "Direto na fase",
+   "times": [
+    "Flamengo",
+    "Palmeiras",
+    "Cruzeiro",
+    "Fluminense",
+    "Bahia",
+    "Grêmio",
+    "Athletico|Athletico-PR",
+    "Santos"
+   ],
+   "notas": {
+    "Grêmio": "PELA COPA DO BRASIL",
+    "Athletico-PR": "PRÉ-LIBERTADORES",
+    "Santos": "PRÉ-LIBERTADORES"
+   },
+   "destaques": [
+    "fase de grupos",
+    "fase preliminar",
+    "Copa do Brasil"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "SUL-AMERICANA 2027",
+   "antes": "Vaga na ",
+   "marca": "Sul-Americana",
+   "fala": "E na Sul-Americana",
+   "times": [
+    "Bragantino|RB Bragantino",
+    "Vasco",
+    "Atlético|Atlético-MG",
+    "São|São Paulo",
+    "Corinthians",
+    "Coritiba"
+   ],
+   "destaques": []
+  },
+  {
+   "tipo": "lista",
+   "kicker": "DOMINGO, 6/12 · MANÉ GARRINCHA",
+   "antes": "Final da ",
+   "marca": "Copa do Brasil",
+   "fala": "E ainda não acabou",
+   "times": [
+    "Palmeiras",
+    "Grêmio"
+   ],
+   "notas": {
+    "Palmeiras": "x",
+    "Grêmio": "JOGO ÚNICO"
+   },
+   "destaques": [
+    "Copa do Brasil",
+    "jogo único"
+   ]
+  },
+  {
+   "tipo": "final",
+   "kicker": "E VOCÊ?",
+   "antes": "Sorrindo ou ",
+   "marca": "chorando?",
+   "fala": "E o seu time",
+   "times": [],
+   "destaques": [
+    "Comenta aí",
+    "buscas aleatórias"
+   ]
+  }
+ ]
+}

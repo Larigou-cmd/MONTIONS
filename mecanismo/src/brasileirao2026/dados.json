@@ -1,1 +1,674 @@
-{"dur": 3, "capa": {"campeao": "Flamengo", "titulo": ["Acabou o", "Brasileirão"]}, "cenas": [{"tipo": "gancho", "ini": 0, "fim": 3, "kicker": "TESTE", "antes": "Acabou o ", "marca": "Brasileirão", "marcaT": 0.5, "times": [], "falas": []}]}
+{
+ "dur": 83.14,
+ "capa": {
+  "campeao": "Flamengo",
+  "titulo": [
+   "Acabou o",
+   "Brasileirão"
+  ]
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "ini": 0.0,
+   "fim": 5.67,
+   "kicker": "HISTÓRICO DE BUSCA · BRASILEIRÃO 2026",
+   "antes": "Acabou o ",
+   "marca": "Brasileirão",
+   "marcaT": 1.04,
+   "times": [],
+   "falas": [
+    {
+     "de": 0.0,
+     "ate": 1.94,
+     "a": "Acabou o Brasileirão:",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 1.94,
+     "ate": 2.9,
+     "a": "quem ganhou,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 2.9,
+     "ate": 4.46,
+     "a": "quem caiu e quem vai",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 4.46,
+     "ate": 999,
+     "a": "para a ",
+     "k": "Libertadores",
+     "b": "."
+    }
+   ],
+   "credito": ""
+  },
+  {
+   "tipo": "campeao",
+   "ini": 5.67,
+   "fim": 11.43,
+   "kicker": "O CAMPEÃO",
+   "antes": "Deu ",
+   "marca": "Flamengo",
+   "marcaT": 7.72,
+   "times": [
+    {
+     "nome": "Flamengo",
+     "t": 7.72
+    }
+   ],
+   "falas": [
+    {
+     "de": 5.67,
+     "ate": 7.64,
+     "a": "O campeão você já sabia,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 7.64,
+     "ate": 9.04,
+     "a": "o ",
+     "k": "Flamengo",
+     "b": " levantou a taça"
+    },
+    {
+     "de": 9.04,
+     "ate": 999,
+     "a": "com ",
+     "k": "duas rodadas",
+     "b": " de antecedência."
+    }
+   ],
+   "credito": "",
+   "carimbo": "CAMPEÃO",
+   "carimboCor": "#2f9e57",
+   "numero": "2",
+   "numeroSub": "RODADAS DE FOLGA",
+   "numeroT": 9.26,
+   "carimboT": 8.74
+  },
+  {
+   "tipo": "lista",
+   "ini": 11.43,
+   "fim": 19.79,
+   "kicker": "A ÚLTIMA NOITE",
+   "antes": "Noite de ",
+   "marca": "drama",
+   "marcaT": 13.14,
+   "times": [
+    {
+     "nome": "SANTOS 4 x 0 BOTAFOGO",
+     "t": 14.24
+    }
+   ],
+   "falas": [
+    {
+     "de": 11.43,
+     "ate": 12.98,
+     "a": "Mas a última noite foi",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 12.98,
+     "ate": 14.12,
+     "a": "de drama.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 14.12,
+     "ate": 15.73,
+     "a": "O ",
+     "k": "Botafogo",
+     "b": " levou quatro a"
+    },
+    {
+     "de": 15.73,
+     "ate": 17.42,
+     "a": "zero do Santos com três",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 17.42,
+     "ate": 999,
+     "a": "gols do ",
+     "k": "Cebolinha",
+     "b": " e caiu."
+    }
+   ],
+   "credito": "Fonte: O Povo"
+  },
+  {
+   "tipo": "lista",
+   "ini": 19.79,
+   "fim": 34.25,
+   "kicker": "A ÚLTIMA NOITE",
+   "antes": "Inter: ",
+   "marca": "virada no fim",
+   "marcaT": 22.78,
+   "times": [
+    {
+     "nome": "CRUZEIRO 3 x 2 INTER",
+     "t": 21.48
+    },
+    {
+     "nome": "GOL AOS 47' DO 2º TEMPO",
+     "t": 25.98
+    },
+    {
+     "nome": "GRÊMIO 1 x 0 MIRASSOL",
+     "t": 31.88
+    }
+   ],
+   "falas": [
+    {
+     "de": 19.79,
+     "ate": 20.96,
+     "a": "E o Inter saiu na",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 20.96,
+     "ate": 22.26,
+     "a": "frente do ",
+     "k": "Cruzeiro",
+     "b": ","
+    },
+    {
+     "de": 22.26,
+     "ate": 23.58,
+     "a": "sofreu a virada,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 23.58,
+     "ate": 25.44,
+     "a": "empatou e levou o gol",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 25.44,
+     "ate": 27.34,
+     "a": "da derrota ",
+     "k": "aos",
+     "b": " 47 do"
+    },
+    {
+     "de": 27.34,
+     "ate": 28.04,
+     "a": "segundo tempo.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 28.04,
+     "ate": 29.88,
+     "a": "É a ",
+     "k": "segunda queda",
+     "b": " da"
+    },
+    {
+     "de": 29.88,
+     "ate": 31.46,
+     "a": "história do Inter.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 31.46,
+     "ate": 32.8,
+     "a": "Já o ",
+     "k": "Grêmio",
+     "b": " venceu o"
+    },
+    {
+     "de": 32.8,
+     "ate": 999,
+     "a": "Mirassol e ",
+     "k": "escapou",
+     "b": "."
+    }
+   ],
+   "credito": "Fontes: O Povo, Metrópoles, Berlinda"
+  },
+  {
+   "tipo": "lista",
+   "ini": 34.25,
+   "fim": 37.27,
+   "kicker": "SÉRIE B EM 2027",
+   "antes": "Quem ",
+   "marca": "caiu",
+   "marcaT": 34.45,
+   "times": [
+    {
+     "nome": "Remo",
+     "t": 34.4
+    },
+    {
+     "nome": "Chapecoense",
+     "t": 34.94
+    },
+    {
+     "nome": "Botafogo",
+     "t": 36.199999999999996
+    },
+    {
+     "nome": "Internacional",
+     "t": 36.199999999999996
+    }
+   ],
+   "falas": [
+    {
+     "de": 34.25,
+     "ate": 36.2,
+     "a": "Remo e ",
+     "k": "Chapecoense",
+     "b": " já estavam"
+    },
+    {
+     "de": 36.2,
+     "ate": 999,
+     "a": "",
+     "k": "rebaixados",
+     "b": "."
+    }
+   ],
+   "credito": "",
+   "carimbo": "CAIU",
+   "carimboCor": "#d62828"
+  },
+  {
+   "tipo": "lista",
+   "ini": 37.27,
+   "fim": 44.4,
+   "kicker": "SÉRIE A EM 2027",
+   "antes": "Quem ",
+   "marca": "sobe",
+   "marcaT": 37.66,
+   "times": [
+    {
+     "nome": "Novorizontino",
+     "t": 38.5,
+     "nota": "CAMPEÃO DA SÉRIE B"
+    },
+    {
+     "nome": "Juventude",
+     "t": 41.48
+    },
+    {
+     "nome": "Fortaleza",
+     "t": 42.48
+    },
+    {
+     "nome": "Vila Nova",
+     "t": 43.54
+    }
+   ],
+   "falas": [
+    {
+     "de": 37.27,
+     "ate": 38.5,
+     "a": "E quem sobe?",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 38.5,
+     "ate": 39.64,
+     "a": "",
+     "k": "Novorizontino",
+     "b": ","
+    },
+    {
+     "de": 39.64,
+     "ate": 41.48,
+     "a": "",
+     "k": "campeão inédito",
+     "b": " da série B,"
+    },
+    {
+     "de": 41.48,
+     "ate": 42.48,
+     "a": "",
+     "k": "Juventude",
+     "b": ","
+    },
+    {
+     "de": 42.48,
+     "ate": 999,
+     "a": "",
+     "k": "Fortaleza",
+     "b": " e Vila Nova."
+    }
+   ],
+   "credito": "",
+   "carimbo": "SOBE",
+   "carimboCor": "#2f9e57"
+  },
+  {
+   "tipo": "lista",
+   "ini": 44.4,
+   "fim": 58.88,
+   "kicker": "LIBERTADORES 2027",
+   "antes": "Rumo à ",
+   "marca": "Libertadores",
+   "marcaT": 46.31,
+   "times": [
+    {
+     "nome": "Flamengo",
+     "t": 47.51
+    },
+    {
+     "nome": "Palmeiras",
+     "t": 48.309999999999995
+    },
+    {
+     "nome": "Cruzeiro",
+     "t": 49.11
+    },
+    {
+     "nome": "Fluminense",
+     "t": 49.91
+    },
+    {
+     "nome": "Bahia",
+     "t": 50.91
+    },
+    {
+     "nome": "Grêmio",
+     "t": 51.589999999999996,
+     "nota": "PELA COPA DO BRASIL"
+    },
+    {
+     "nome": "Athletico-PR",
+     "t": 55.91,
+     "nota": "PRÉ-LIBERTADORES"
+    },
+    {
+     "nome": "Santos",
+     "t": 56.629999999999995,
+     "nota": "PRÉ-LIBERTADORES"
+    }
+   ],
+   "falas": [
+    {
+     "de": 44.4,
+     "ate": 46.19,
+     "a": "Direto na ",
+     "k": "fase de grupos",
+     "b": ""
+    },
+    {
+     "de": 46.19,
+     "ate": 47.51,
+     "a": "da Libertadores:",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 47.51,
+     "ate": 48.31,
+     "a": "",
+     "k": "Flamengo",
+     "b": ","
+    },
+    {
+     "de": 48.31,
+     "ate": 49.11,
+     "a": "",
+     "k": "Palmeiras",
+     "b": ","
+    },
+    {
+     "de": 49.11,
+     "ate": 49.91,
+     "a": "",
+     "k": "Cruzeiro",
+     "b": ","
+    },
+    {
+     "de": 49.91,
+     "ate": 50.91,
+     "a": "",
+     "k": "Fluminense",
+     "b": ","
+    },
+    {
+     "de": 50.91,
+     "ate": 52.27,
+     "a": "Bahia e ",
+     "k": "Grêmio",
+     "b": ","
+    },
+    {
+     "de": 52.27,
+     "ate": 53.59,
+     "a": "que garantiu a vaga só",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 53.59,
+     "ate": 54.63,
+     "a": "por chegar à final da",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 54.63,
+     "ate": 55.91,
+     "a": "",
+     "k": "Copa do Brasil",
+     "b": "."
+    },
+    {
+     "de": 55.91,
+     "ate": 57.47,
+     "a": "",
+     "k": "Athletico",
+     "b": " e Santos vão para"
+    },
+    {
+     "de": 57.47,
+     "ate": 999,
+     "a": "a ",
+     "k": "fase preliminar",
+     "b": "."
+    }
+   ],
+   "credito": ""
+  },
+  {
+   "tipo": "lista",
+   "ini": 58.88,
+   "fim": 66.63,
+   "kicker": "SUL-AMERICANA 2027",
+   "antes": "Vaga na ",
+   "marca": "Sul-Americana",
+   "marcaT": 59.35,
+   "times": [
+    {
+     "nome": "RB Bragantino",
+     "t": 60.55
+    },
+    {
+     "nome": "Vasco",
+     "t": 61.589999999999996
+    },
+    {
+     "nome": "Atlético-MG",
+     "t": 62.309999999999995
+    },
+    {
+     "nome": "São Paulo",
+     "t": 63.43
+    },
+    {
+     "nome": "Corinthians",
+     "t": 64.35
+    },
+    {
+     "nome": "Coritiba",
+     "t": 65.19
+    }
+   ],
+   "falas": [
+    {
+     "de": 58.88,
+     "ate": 60.55,
+     "a": "E na Sul-Americana:",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 60.55,
+     "ate": 61.59,
+     "a": "",
+     "k": "Bragantino",
+     "b": ","
+    },
+    {
+     "de": 61.59,
+     "ate": 62.31,
+     "a": "",
+     "k": "Vasco",
+     "b": ","
+    },
+    {
+     "de": 62.31,
+     "ate": 63.43,
+     "a": "",
+     "k": "Atlético",
+     "b": " Mineiro,"
+    },
+    {
+     "de": 63.43,
+     "ate": 64.35,
+     "a": "",
+     "k": "São",
+     "b": " Paulo,"
+    },
+    {
+     "de": 64.35,
+     "ate": 999,
+     "a": "",
+     "k": "Corinthians",
+     "b": " e Coritiba."
+    }
+   ],
+   "credito": ""
+  },
+  {
+   "tipo": "lista",
+   "ini": 66.63,
+   "fim": 74.63,
+   "kicker": "DOMINGO, 6/12 · MANÉ GARRINCHA",
+   "antes": "Final da ",
+   "marca": "Copa do Brasil",
+   "marcaT": 70.04,
+   "times": [
+    {
+     "nome": "Palmeiras",
+     "t": 71.17999999999999,
+     "nota": "x"
+    },
+    {
+     "nome": "Grêmio",
+     "t": 72.03999999999999,
+     "nota": "JOGO ÚNICO"
+    }
+   ],
+   "falas": [
+    {
+     "de": 66.63,
+     "ate": 68.62,
+     "a": "E ainda não acabou.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 68.62,
+     "ate": 70.04,
+     "a": "Domingo tem a final da",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 70.04,
+     "ate": 71.18,
+     "a": "",
+     "k": "Copa do Brasil",
+     "b": ","
+    },
+    {
+     "de": 71.18,
+     "ate": 72.98,
+     "a": "",
+     "k": "Palmeiras",
+     "b": " contra Grêmio em jogo"
+    },
+    {
+     "de": 72.98,
+     "ate": 999,
+     "a": "único em Brasília.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": ""
+  },
+  {
+   "tipo": "final",
+   "ini": 74.63,
+   "fim": 82.84,
+   "kicker": "E VOCÊ?",
+   "antes": "Sorrindo ou ",
+   "marca": "chorando?",
+   "marcaT": 77.46,
+   "times": [],
+   "falas": [
+    {
+     "de": 74.63,
+     "ate": 76.48,
+     "a": "E o seu time terminou",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 76.48,
+     "ate": 78.36,
+     "a": "sorrindo ou chorando?",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 78.36,
+     "ate": 79.94,
+     "a": "",
+     "k": "Comenta aí",
+     "b": " e me siga"
+    },
+    {
+     "de": 79.94,
+     "ate": 999,
+     "a": "para mais ",
+     "k": "buscas aleatórias",
+     "b": "."
+    }
+   ],
+   "credito": ""
+  }
+ ]
+}

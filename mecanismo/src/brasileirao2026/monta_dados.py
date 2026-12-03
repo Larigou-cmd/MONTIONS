@@ -45,15 +45,19 @@ for n, c in enumerate(rot["cenas"]):
     times = []
     j = i0
     for t in c.get("times", []):
+        busca, nomeT = (t.split("|", 1) + [None])[:2] if "|" in t else (t, t)
         try:
-            j2 = acha(t, j)
+            j2 = acha(busca, j)
             if j2 >= i1:
                 raise SystemExit
-            times.append({"nome": t, "t": W[j2][2], **({"nota": c["notas"][t]} if t in c.get("notas", {}) else {})})
+            times.append({"nome": nomeT, "t": W[j2][2], **({"nota": c["notas"][nomeT]} if nomeT in c.get("notas", {}) else {})})
             j = j2 + 1
         except SystemExit:
-            times.append({"nome": t, "t": W[min(j, i1 - 1)][2]})
-    marcaT = W[acha(c["marca"], i0)][2] if c.get("marca") else ini
+            times.append({"nome": nomeT, "t": W[min(j, i1 - 1)][2]})
+    try:
+        marcaT = W[acha(c["marca"], i0)][2] if c.get("marca") else ini
+    except SystemExit:
+        marcaT = ini + 0.2
     # legendas: blocos de até 5 palavras, quebrando em pontuação
     falas, bloco = [], []
     for q in range(i0, i1):
@@ -63,7 +67,7 @@ for n, c in enumerate(rot["cenas"]):
     if bloco:
         falas.append(bloco)
     F = []
-    nomes = sorted(c.get("times", []) + c.get("destaques", []), key=len, reverse=True)
+    nomes = sorted([t.split("|")[0] for t in c.get("times", [])] + c.get("destaques", []), key=len, reverse=True)
     for m, b in enumerate(falas):
         txt = " ".join(x[1] for x in b)
         de = b[0][2] if m else ini

@@ -1,6 +1,7 @@
 import React from "react";
 import {
   AbsoluteFill,
+  Img,
   Audio,
   Sequence,
   interpolate,
@@ -28,7 +29,7 @@ import {
 import dados from "./dados.json";
 
 // "Fim do Brasileirão 2026" — @historicodebusca. Colagem de papel (estilo Trabuco/Alckmin).
-// Sem escudos (marcas dos clubes): cada time é um cartão com as cores do clube.
+// Cada time é um cartão com as cores do clube e o escudo (Wikimedia Commons; Bragantino e Mirassol sem escudo livre).
 // Tudo vem de dados.json: cenas, tempos (segundos do vídeo) e times, gerado por monta_dados.py.
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -85,6 +86,39 @@ const CORES: Record<string, [string, string, string]> = {
   "Vila Nova": ["#c8102e", "#ffffff", "#ffffff"],
 };
 
+// escudos baixados do Wikimedia Commons (public/brasileirao2026/escudos, créditos em creditos.txt)
+const ESCUDO: Record<string, string> = {
+  FLAMENGO: "flamengo",
+  PALMEIRAS: "palmeiras",
+  CRUZEIRO: "cruzeiro",
+  FLUMINENSE: "fluminense",
+  "ATHLETICO-PR": "athletico",
+  BAHIA: "bahia",
+  SANTOS: "santos",
+  "ATLÉTICO-MG": "atleticomg",
+  VASCO: "vasco",
+  "SÃO PAULO": "saopaulo",
+  CORITIBA: "coritiba",
+  CORINTHIANS: "corinthians",
+  BOTAFOGO: "botafogo",
+  INTERNACIONAL: "internacional",
+  INTER: "internacional",
+  GRÊMIO: "gremio",
+  REMO: "remo",
+  CHAPECOENSE: "chapecoense",
+  NOVORIZONTINO: "novorizontino",
+  JUVENTUDE: "juventude",
+  FORTALEZA: "fortaleza",
+  "VILA NOVA": "vilanova",
+};
+// time simples -> [escudo, null]; placar "A n x n B" -> [escudo A, escudo B]
+const escudosDe = (nome: string): [string | null, string | null] => {
+  const N = nome.toUpperCase();
+  const m = N.match(/^(.+?) \d+ X \d+ (.+)$/);
+  if (m) return [ESCUDO[m[1]] ?? null, ESCUDO[m[2]] ?? null];
+  return [ESCUDO[N] ?? null, null];
+};
+
 const CartaoTime: React.FC<{
   time: Time;
   x: number;
@@ -110,6 +144,8 @@ const CartaoTime: React.FC<{
   const v = estalo(frame, ini, 9);
   if (frame < ini) return null;
   const [fundo, cor, faixa] = CORES[time.nome] ?? [PAPEL, TINTA, TINTA];
+  const nEsc = escudosDe(time.nome).filter(Boolean).length;
+  tam = Math.min(tam, (w - 50) / (time.nome.length * 0.66 + nEsc * 1.55));
   return (
     <div
       style={{
@@ -148,7 +184,42 @@ const CartaoTime: React.FC<{
             background: faixa,
           }}
         />
-        {time.nome.toUpperCase()}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: tam * 0.3,
+          }}
+        >
+          {escudosDe(time.nome)[0] ? (
+            <Img
+              src={staticFile(
+                `brasileirao2026/escudos/${escudosDe(time.nome)[0]}.svg`,
+              )}
+              style={{
+                height: tam * 1.25,
+                width: tam * 1.25,
+                objectFit: "contain",
+                filter: "drop-shadow(0 0 3px rgba(255,255,255,0.9))",
+              }}
+            />
+          ) : null}
+          <span>{time.nome.toUpperCase()}</span>
+          {escudosDe(time.nome)[1] ? (
+            <Img
+              src={staticFile(
+                `brasileirao2026/escudos/${escudosDe(time.nome)[1]}.svg`,
+              )}
+              style={{
+                height: tam * 1.25,
+                width: tam * 1.25,
+                objectFit: "contain",
+                filter: "drop-shadow(0 0 3px rgba(255,255,255,0.9))",
+              }}
+            />
+          ) : null}
+        </div>
         {time.nota ? (
           <div
             style={{

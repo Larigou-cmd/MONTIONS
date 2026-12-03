@@ -1831,7 +1831,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaMicroondas" component={CapaMicroondas} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Alckmin" component={VideoAlckmin} durationInFrames={DURACAO_ALCKMIN} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaAlckmin" component={CapaAlckmin} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Brasileirao2026" component={VideoBrasileirao} durationInFrames={DURACAO_BRASILEIRAO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
+      <Composition id="Brasileirao2026" component={VideoBrasileirao} durationInFrames={DURACAO_BRASILEIRAO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaBrasileirao2026" component={CapaBrasileirao} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="PanemShort" component={VideoPanemShort} durationInFrames={DURACAO_PANEM_SHORT} fps={30} width={1080} height={1920} />
       <Composition id="CapaPanemShort" component={CapaPanemShort} durationInFrames={1} fps={30} width={1080} height={1920} />

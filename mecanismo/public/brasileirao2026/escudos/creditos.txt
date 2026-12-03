@@ -1,0 +1,9 @@
+Escudos baixados do Wikimedia Commons (arquivos SVG). Licenças na página de cada arquivo; a maioria "Public domain" (escudo simples/marca), Vasco em CC BY-SA 3.0. São marcas registradas dos clubes, usadas aqui só para identificar os times numa notícia.
+flamengo: Clube_de_Regatas_do_Flamengo_logo.svg | palmeiras: Palmeiras_logo.svg | cruzeiro: Cruzeiro_Esporte_Clube_(logo).svg
+fluminense: Fluminense_Football_Club.svg | athletico: Athletico_Paranaense_(Logo_2019).svg | bahia: Esporte_Clube_Bahia_logo.svg
+santos: Santos_logo.svg | atleticomg: Clube_Atlético_Mineiro_logo.svg | vasco: CR_Vasco_da_Gama.svg (CC BY-SA 3.0)
+saopaulo: Brasao_do_Sao_Paulo_Futebol_Clube.svg | coritiba: Coritiba_Foot_Ball_Club_logo.svg | corinthians: SC_Corinthians.svg
+botafogo: Botafogo_de_Futebol_e_Regatas_logo.svg | internacional: Escudo_do_Sport_Club_Internacional.svg | gremio: Gremio_logo.svg
+remo: Clube_do_Remo.svg | chapecoense: Logo_Associação_Chapecoense_de_Futebol.svg | novorizontino: Grêmio_Novorizontino.svg
+juventude: Esporte_Clube_Juventude_logo.svg | fortaleza: Fortaleza_Esporte_Clube_logo.svg | vilanova: Vila_Nova_Logo_Oficial.svg
+Sem escudo livre no Commons: RB Bragantino e Mirassol (ficam só com o cartão de cores).

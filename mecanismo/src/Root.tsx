@@ -324,7 +324,7 @@ import { VideoElevador, CapaElevador, DURACAO_ELEVADOR } from "./elevador/Video"
 import { VideoMicroondas, CapaMicroondas, DURACAO_MICROONDAS } from "./microondas/Video";
 import { VideoAlckmin, CapaAlckmin, DURACAO_ALCKMIN } from "./alckminSeguranca/Video";
 import { VideoBrasileirao, CapaBrasileirao, DURACAO_BRASILEIRAO } from "./brasileirao2026/Video";
-import { VideoPanemShort, DURACAO_PANEM_SHORT } from "./panemShort/Video";
+import { VideoPanemShort, CapaPanemShort, DURACAO_PANEM_SHORT } from "./panemShort/Video";
 import { VideoEscada, CapaEscada, DURACAO_ESCADA } from "./escadaRolante/Video";
 import { VideoVarginha, CapaVarginha, DURACAO_VARGINHA } from "./voxVarginha/Video";
 import { VideoOuroPreto, CapaOuroPreto, DURACAO_OURO_PRETO } from "./voxOuroPreto/Video";
@@ -1834,6 +1834,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Brasileirao2026" component={VideoBrasileirao} durationInFrames={DURACAO_BRASILEIRAO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
       <Composition id="CapaBrasileirao2026" component={CapaBrasileirao} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="PanemShort" component={VideoPanemShort} durationInFrames={DURACAO_PANEM_SHORT} fps={30} width={1080} height={1920} />
+      <Composition id="CapaPanemShort" component={CapaPanemShort} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="EscadaRolante" component={VideoEscada} durationInFrames={DURACAO_ESCADA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaEscadaRolante" component={CapaEscada} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="DolarAtaque" component={VideoDolarAtaque} durationInFrames={DURACAO_DOLAR} fps={30} width={1080} height={1920} />

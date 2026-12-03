@@ -259,3 +259,49 @@ export const VideoPanemShort: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// ---------- capa do short ----------
+const Painel: React.FC<{ src: string; y: number; h: number; pos: string; rot: number }> = ({ src, y, h, pos, rot }) => (
+  <div
+    style={{
+      position: "absolute",
+      left: 40,
+      top: y,
+      width: 1000,
+      height: h,
+      transform: `rotate(${rot}deg)`,
+      border: "10px solid #111",
+      borderRadius: 26,
+      overflow: "hidden",
+      boxShadow: "14px 14px 0 #111",
+    }}
+  >
+    <img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos }} />
+  </div>
+);
+
+export const CapaPanemShort: React.FC = () => (
+  <AbsoluteFill style={{ backgroundColor: "#1a1410" }}>
+    <AbsoluteFill style={{ filter: "blur(40px) brightness(0.35)", transform: "scale(1.2)" }}>
+      <img src={staticFile("panemShort/d12_panem.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    </AbsoluteFill>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center", fontFamily: SANS, fontWeight: 900, fontSize: 62, color: "#fff", textShadow: contorno(5), letterSpacing: "0.02em" }}>
+      SE PANEM FOSSE O BRASIL…
+    </div>
+    <Painel src="panemShort/d12_panem.jpg" y={410} h={560} pos="50% 35%" rot={-1.5} />
+    <Painel src="panemShort/d12_brasil.jpg" y={1060} h={540} pos="78% 55%" rot={1.5} />
+    <div style={{ position: "absolute", left: 70, top: 440, transform: "rotate(-4deg)", background: "#ff3b30", color: "#fff", border: "6px solid #111", boxShadow: "8px 8px 0 #111", borderRadius: 14, fontFamily: SANS, fontWeight: 900, fontSize: 58, padding: "8px 26px" }}>
+      DISTRITO 12
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 960, display: "flex", justifyContent: "center" }}>
+      <div style={{ transform: "rotate(-2deg)", background: "#fff", color: "#111", border: "7px solid #111", boxShadow: "10px 10px 0 #111", borderRadius: 18, fontFamily: SANS, fontWeight: 900, fontSize: 56, padding: "12px 34px" }}>
+        ↓ NO BRASIL SERIA… ↓
+      </div>
+    </div>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 1480, display: "flex", justifyContent: "center" }}>
+      <div style={{ transform: "rotate(-3deg)", background: "#ffd21f", color: "#111", border: "7px solid #111", boxShadow: "10px 10px 0 #111", borderRadius: 18, fontFamily: SANS, fontWeight: 900, fontSize: 84, padding: "8px 34px" }}>
+        CRICIÚMA?
+      </div>
+    </div>
+  </AbsoluteFill>
+);

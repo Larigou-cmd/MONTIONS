@@ -45,3 +45,6 @@ Quadrinho retrô colorido, retícula de pontos, contorno preto grosso, cores for
 - Aronne LJ et al. *Tirzepatide as Compared with Semaglutide for the Treatment of Obesity* (SURMOUNT-5). N Engl J Med, 2025 (DOI 10.1056/NEJMoa2416394): 751 adultos com obesidade, sem diabetes tipo 2, 72 semanas, doses máximas toleradas; perda de peso de −20,2% (tirzepatida) × −13,7% (semaglutida). Estudo aberto, pago pela fabricante da tirzepatida. https://www.acc.org/latest-in-cardiology/journal-scans/2025/07/10/09/09/SURMOUNT-5
 - Mecanismo: semaglutida = agonista do receptor de GLP-1; tirzepatida = agonista duplo dos receptores de GIP e GLP-1 (bulas e o próprio artigo).
 - Efeitos gastrointestinais (náusea, vômito, diarreia) são os mais comuns nas duas; o abandono por esses efeitos foi de 5,6% (semaglutida) e 2,7% (tirzepatida) no SURMOUNT-5. https://news.cornell.edu/index%2Ephp/node/330933
+
+## Versão em vídeo (Gemini só gera vídeo para ela, 05/12/2026)
+7 clipes de 8 s no Gemini (Veo), sem foto e sem texto na imagem: os textos ("SEMAGLUTIDA", "-20%", "SÓ COM RECEITA"...) entram depois no Remotion, junto com a voz e a legenda. O som do Veo é descartado. Prompts completos na conversa de 05/12/2026; a heroína é a mesma da versão sem foto.

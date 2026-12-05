@@ -22,7 +22,11 @@ Mas as duas podem dar enjoo, e nenhuma é para usar sem receita.
 
 Manda para quem vive confundindo as duas. Me siga para mais dicas de farmacologia e curiosidades sobre a área.
 
-## Prompts do Gemini (modelo Quadrinhos)
+## Versão sem foto (03/12/2026: ela não quer subir foto)
+Usar no Gemini normal (Criar imagens), sem o modelo Quadrinhos, que exige foto. Personagem fixa descrita no texto:
+"Heroína de quadrinho retrô: farmacêutica brasileira de pele morena, cabelo cacheado escuro preso num coque alto com uma faixa vermelha, brincos de argola dourados, jaleco branco aberto sobre uma jaqueta esportiva amarela e azul-petróleo."
+
+## Prompts do Gemini (modelo Quadrinhos, com foto)
 Suba a sua foto junto com cada prompt. Gere uma imagem por quadro, em 9:16.
 
 **Estilo fixo (no começo de cada prompt):**

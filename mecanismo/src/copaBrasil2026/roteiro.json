@@ -1,0 +1,196 @@
+{
+ "capa": {
+  "campeao": "Palmeiras",
+  "titulo": [
+   "Acabou a",
+   "Copa do Brasil"
+  ]
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "kicker": "HISTÓRICO DE BUSCA · COPA DO BRASIL 2026",
+   "antes": "Acabou a ",
+   "marca": "Copa do Brasil",
+   "fala": "Acabou a Copa",
+   "times": [],
+   "destaques": [
+    "Palmeiras",
+    "campeão"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "A FINAL · 06/12/2026",
+   "antes": "Pela 1ª vez, ",
+   "marca": "jogo único",
+   "fala": "Foi a primeira final",
+   "times": [
+    "Mané|MANÉ GARRINCHA",
+    "Brasília|BRASÍLIA · CAMPO NEUTRO"
+   ],
+   "destaques": [
+    "primeira final",
+    "jogo único"
+   ],
+   "credito": "Fonte: Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "1º TEMPO",
+   "antes": "Pênalti no ",
+   "marca": "VAR",
+   "fala": "E o Palmeiras abriu",
+   "times": [
+    "braço|MÃO DE WALLACE",
+    "Flaco|PALMEIRAS 1 x 0 GRÊMIO"
+   ],
+   "notas": {
+    "PALMEIRAS 1 x 0 GRÊMIO": "FLACO LÓPEZ, DE PÊNALTI, 25'"
+   },
+   "destaques": [
+    "Flaco López",
+    "aniversário",
+    "pênalti",
+    "Wallace"
+   ],
+   "credito": "Fontes: Super Rádio Tupi, Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "1º TEMPO",
+   "antes": "Antes do ",
+   "marca": "intervalo",
+   "fala": "Antes do intervalo",
+   "times": [
+    "Arias|PALMEIRAS 2 x 0 GRÊMIO"
+   ],
+   "notas": {
+    "PALMEIRAS 2 x 0 GRÊMIO": "JHON ARIAS, 40'"
+   },
+   "destaques": [
+    "Jhon Arias"
+   ],
+   "credito": "Fonte: Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "2º TEMPO",
+   "antes": "O Grêmio ",
+   "marca": "reagiu",
+   "fala": "No segundo tempo",
+   "times": [
+    "Wallace|PALMEIRAS 2 x 1 GRÊMIO"
+   ],
+   "notas": {
+    "PALMEIRAS 2 x 1 GRÊMIO": "WALLACE, DE CABEÇA, 33'"
+   },
+   "destaques": [
+    "próprio Wallace"
+   ],
+   "credito": "Fonte: Super Rádio Tupi"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "2º TEMPO · PALMEIRAS",
+   "antes": "Com ",
+   "marca": "um a menos",
+   "fala": "Logo depois",
+   "times": [
+    "cotovelada|VITOR ROQUE"
+   ],
+   "carimbo": "EXPULSO",
+   "carimboCor": "#d62828",
+   "notas": {
+    "VITOR ROQUE": "VERMELHO DEPOIS DO VAR"
+   },
+   "destaques": [
+    "Vitor Roque",
+    "cotovelada"
+   ],
+   "credito": "Fontes: Super Rádio Tupi, A Tarde"
+  },
+  {
+   "tipo": "campeao",
+   "kicker": "O CAMPEÃO",
+   "antes": "Deu ",
+   "marca": "Palmeiras",
+   "fala": "Palmeiras campeão",
+   "times": [
+    "Palmeiras"
+   ],
+   "carimbo": "PENTA",
+   "carimboPalavra": "Verdão",
+   "carimboCor": "#2f9e57",
+   "numero": "5",
+   "numeroSub": "TÍTULOS",
+   "numeroPalavra": "quinto",
+   "destaques": [
+    "quinto título",
+    "igualando o Grêmio"
+   ],
+   "credito": "Fontes: Super Rádio Tupi, A Tarde"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "O ANO DO PALMEIRAS",
+   "antes": "Ano de ",
+   "marca": "3 taças",
+   "fala": "e a terceira taça",
+   "times": [
+    "Paulista|PAULISTA",
+    "Libertadores|LIBERTADORES",
+    "taça|COPA DO BRASIL"
+   ],
+   "destaques": [
+    "terceira taça"
+   ],
+   "credito": "Fonte: A Tarde"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "PREMIAÇÃO",
+   "antes": "O ",
+   "marca": "prêmio",
+   "fala": "O prêmio",
+   "times": [
+    "78|PALMEIRAS R$ 78 MI",
+    "34|GRÊMIO R$ 34 MI"
+   ],
+   "notas": {
+    "GRÊMIO R$ 34 MI": "+ VAGA NA LIBERTADORES"
+   },
+   "destaques": [
+    "R$ 78 milhões",
+    "R$ 34 milhões"
+   ],
+   "credito": "Fonte: A Tarde"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "QUARTA, 9/12 · CATAR",
+   "antes": "E não ",
+   "marca": "para",
+   "fala": "E não para",
+   "times": [
+    "Intercontinental|COPA INTERCONTINENTAL",
+    "Toluca|PALMEIRAS x TOLUCA"
+   ],
+   "destaques": [
+    "Toluca"
+   ],
+   "credito": "Fonte: Super Rádio Tupi"
+  },
+  {
+   "tipo": "final",
+   "kicker": "E VOCÊ?",
+   "antes": "Foi ",
+   "marca": "justo?",
+   "fala": "E aí, foi justo",
+   "times": [],
+   "destaques": [
+    "foi justo?"
+   ]
+  }
+ ]
+}

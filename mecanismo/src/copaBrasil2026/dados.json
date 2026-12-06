@@ -1,0 +1,650 @@
+{
+ "dur": 76.88,
+ "capa": {
+  "campeao": "Palmeiras",
+  "titulo": [
+   "Acabou a",
+   "Copa do Brasil"
+  ]
+ },
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "ini": 0.0,
+   "fim": 4.67,
+   "kicker": "HISTÓRICO DE BUSCA · COPA DO BRASIL 2026",
+   "antes": "Acabou a ",
+   "marca": "Copa do Brasil",
+   "marcaT": 0.98,
+   "times": [],
+   "falas": [
+    {
+     "de": 0.0,
+     "ate": 2.16,
+     "a": "Acabou a Copa do Brasil.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 2.16,
+     "ate": 3.72,
+     "a": "O ",
+     "k": "Palmeiras",
+     "b": " é campeão em"
+    },
+    {
+     "de": 3.72,
+     "ate": 999,
+     "a": "cima do Grêmio.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": ""
+  },
+  {
+   "tipo": "lista",
+   "ini": 4.67,
+   "fim": 11.77,
+   "kicker": "A FINAL · 06/12/2026",
+   "antes": "Pela 1ª vez, ",
+   "marca": "jogo único",
+   "marcaT": 7.72,
+   "times": [
+    {
+     "nome": "MANÉ GARRINCHA",
+     "t": 9.9
+    },
+    {
+     "nome": "BRASÍLIA · CAMPO NEUTRO",
+     "t": 10.9
+    }
+   ],
+   "falas": [
+    {
+     "de": 4.67,
+     "ate": 6.12,
+     "a": "Foi a ",
+     "k": "primeira final",
+     "b": " da"
+    },
+    {
+     "de": 6.12,
+     "ate": 7.54,
+     "a": "história da Copa do Brasil",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 7.54,
+     "ate": 9.08,
+     "a": "em ",
+     "k": "jogo único",
+     "b": " em campo"
+    },
+    {
+     "de": 9.08,
+     "ate": 9.74,
+     "a": "neutro,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 9.74,
+     "ate": 999,
+     "a": "no Mané Garrincha em ",
+     "k": "Brasília",
+     "b": "."
+    }
+   ],
+   "credito": "Fonte: Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "ini": 11.77,
+   "fim": 23.77,
+   "kicker": "1º TEMPO",
+   "antes": "Pênalti no ",
+   "marca": "VAR",
+   "marcaT": 13.86,
+   "times": [
+    {
+     "nome": "MÃO DE WALLACE",
+     "t": 15.48
+    },
+    {
+     "nome": "PALMEIRAS 1 x 0 GRÊMIO",
+     "t": 19.62,
+     "nota": "FLACO LÓPEZ, DE PÊNALTI, 25'"
+    }
+   ],
+   "falas": [
+    {
+     "de": 11.77,
+     "ate": 13.26,
+     "a": "E o Palmeiras abriu placar",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 13.26,
+     "ate": 14.66,
+     "a": "com a ajuda do VAR.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 14.66,
+     "ate": 15.86,
+     "a": "A bola bateu no ",
+     "k": "braço",
+     "b": ""
+    },
+    {
+     "de": 15.86,
+     "ate": 16.78,
+     "a": "do ",
+     "k": "Wallace",
+     "b": "."
+    },
+    {
+     "de": 16.78,
+     "ate": 18.06,
+     "a": "O árbitro foi ao monitor",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 18.06,
+     "ate": 19.62,
+     "a": "e deu ",
+     "k": "pênalti",
+     "b": "."
+    },
+    {
+     "de": 19.62,
+     "ate": 20.44,
+     "a": "",
+     "k": "Flaco López",
+     "b": ","
+    },
+    {
+     "de": 20.44,
+     "ate": 21.7,
+     "a": "que fazia ",
+     "k": "aniversário",
+     "b": ","
+    },
+    {
+     "de": 21.7,
+     "ate": 23.06,
+     "a": "bateu e fez um a",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 23.06,
+     "ate": 999,
+     "a": "zero.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fontes: Super Rádio Tupi, Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "ini": 23.77,
+   "fim": 27.11,
+   "kicker": "1º TEMPO",
+   "antes": "Antes do ",
+   "marca": "intervalo",
+   "marcaT": 24.34,
+   "times": [
+    {
+     "nome": "PALMEIRAS 2 x 0 GRÊMIO",
+     "t": 25.26,
+     "nota": "JHON ARIAS, 40'"
+    }
+   ],
+   "falas": [
+    {
+     "de": 23.77,
+     "ate": 25.16,
+     "a": "Antes do intervalo,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 25.16,
+     "ate": 26.66,
+     "a": "",
+     "k": "Jhon Arias",
+     "b": " ampliou."
+    },
+    {
+     "de": 26.66,
+     "ate": 999,
+     "a": "Dois a zero.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fonte: Campo Grande News"
+  },
+  {
+   "tipo": "lista",
+   "ini": 27.11,
+   "fim": 34.65,
+   "kicker": "2º TEMPO",
+   "antes": "O Grêmio ",
+   "marca": "reagiu",
+   "marcaT": 29.24,
+   "times": [
+    {
+     "nome": "PALMEIRAS 2 x 1 GRÊMIO",
+     "t": 31.76,
+     "nota": "WALLACE, DE CABEÇA, 33'"
+    }
+   ],
+   "falas": [
+    {
+     "de": 27.11,
+     "ate": 28.88,
+     "a": "No segundo tempo,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 28.88,
+     "ate": 30.1,
+     "a": "o Grêmio reagiu.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 30.1,
+     "ate": 31.16,
+     "a": "E quem diminuiu?",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 31.16,
+     "ate": 32.54,
+     "a": "O ",
+     "k": "próprio Wallace",
+     "b": ","
+    },
+    {
+     "de": 32.54,
+     "ate": 33.62,
+     "a": "de cabeça.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 33.62,
+     "ate": 999,
+     "a": "Dois a um.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fonte: Super Rádio Tupi"
+  },
+  {
+   "tipo": "lista",
+   "ini": 34.65,
+   "fim": 45.41,
+   "kicker": "2º TEMPO · PALMEIRAS",
+   "antes": "Com ",
+   "marca": "um a menos",
+   "marcaT": 40.56,
+   "times": [
+    {
+     "nome": "VITOR ROQUE",
+     "t": 36.82,
+     "nota": "VERMELHO DEPOIS DO VAR"
+    }
+   ],
+   "falas": [
+    {
+     "de": 34.65,
+     "ate": 35.78,
+     "a": "Logo depois,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 35.78,
+     "ate": 36.82,
+     "a": "o ",
+     "k": "Vitor Roque",
+     "b": " deu uma"
+    },
+    {
+     "de": 36.82,
+     "ate": 38.06,
+     "a": "",
+     "k": "cotovelada",
+     "b": ","
+    },
+    {
+     "de": 38.06,
+     "ate": 39.18,
+     "a": "o VAR chamou de novo",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 39.18,
+     "ate": 40.56,
+     "a": "e o Palmeiras ficou com",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 40.56,
+     "ate": 41.76,
+     "a": "um a menos.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 41.76,
+     "ate": 43.26,
+     "a": "O Grêmio pressionou até o",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 43.26,
+     "ate": 43.8,
+     "a": "fim,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 43.8,
+     "ate": 999,
+     "a": "mas o placar não mudou.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fontes: Super Rádio Tupi, A Tarde",
+   "carimbo": "EXPULSO",
+   "carimboCor": "#d62828"
+  },
+  {
+   "tipo": "campeao",
+   "ini": 45.41,
+   "fim": 50.99,
+   "kicker": "O CAMPEÃO",
+   "antes": "Deu ",
+   "marca": "Palmeiras",
+   "marcaT": 45.56,
+   "times": [
+    {
+     "nome": "Palmeiras",
+     "t": 45.559999999999995
+    }
+   ],
+   "falas": [
+    {
+     "de": 45.41,
+     "ate": 47.38,
+     "a": "",
+     "k": "Palmeiras",
+     "b": " campeão."
+    },
+    {
+     "de": 47.38,
+     "ate": 48.68,
+     "a": "É o ",
+     "k": "quinto título",
+     "b": " do"
+    },
+    {
+     "de": 48.68,
+     "ate": 50.3,
+     "a": "Verdão na Copa do Brasil,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 50.3,
+     "ate": 999,
+     "a": "",
+     "k": "igualando o Grêmio",
+     "b": ""
+    }
+   ],
+   "credito": "Fontes: Super Rádio Tupi, A Tarde",
+   "carimbo": "PENTA",
+   "carimboCor": "#2f9e57",
+   "numero": "5",
+   "numeroSub": "TÍTULOS",
+   "numeroT": 47.66,
+   "carimboT": 48.68
+  },
+  {
+   "tipo": "lista",
+   "ini": 50.99,
+   "fim": 55.67,
+   "kicker": "O ANO DO PALMEIRAS",
+   "antes": "Ano de ",
+   "marca": "3 taças",
+   "marcaT": 51.19,
+   "times": [
+    {
+     "nome": "PAULISTA",
+     "t": 53.699999999999996
+    },
+    {
+     "nome": "LIBERTADORES",
+     "t": 54.64
+    },
+    {
+     "nome": "COPA DO BRASIL",
+     "t": 54.64
+    }
+   ],
+   "falas": [
+    {
+     "de": 50.99,
+     "ate": 52.78,
+     "a": "e a ",
+     "k": "terceira taça",
+     "b": " do"
+    },
+    {
+     "de": 52.78,
+     "ate": 53.3,
+     "a": "ano,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 53.3,
+     "ate": 54.64,
+     "a": "depois do ",
+     "k": "Paulista",
+     "b": " e da"
+    },
+    {
+     "de": 54.64,
+     "ate": 999,
+     "a": "",
+     "k": "Libertadores",
+     "b": "."
+    }
+   ],
+   "credito": "Fonte: A Tarde"
+  },
+  {
+   "tipo": "lista",
+   "ini": 55.67,
+   "fim": 64.45,
+   "kicker": "PREMIAÇÃO",
+   "antes": "O ",
+   "marca": "prêmio",
+   "marcaT": 55.98,
+   "times": [
+    {
+     "nome": "PALMEIRAS R$ 78 MI",
+     "t": 56.839999999999996
+    },
+    {
+     "nome": "GRÊMIO R$ 34 MI",
+     "t": 60.9,
+     "nota": "+ VAGA NA LIBERTADORES"
+    }
+   ],
+   "falas": [
+    {
+     "de": 55.67,
+     "ate": 56.64,
+     "a": "O prêmio,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 56.64,
+     "ate": 59.32,
+     "a": "",
+     "k": "R$ 78 milhões",
+     "b": "."
+    },
+    {
+     "de": 59.32,
+     "ate": 60.9,
+     "a": "O Grêmio leva R$ ",
+     "k": "34",
+     "b": ""
+    },
+    {
+     "de": 60.9,
+     "ate": 62.28,
+     "a": "milhões e a vaga na",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 62.28,
+     "ate": 999,
+     "a": "Libertadores que já tinha garantido.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fonte: A Tarde"
+  },
+  {
+   "tipo": "lista",
+   "ini": 64.45,
+   "fim": 70.51,
+   "kicker": "QUARTA, 9/12 · CATAR",
+   "antes": "E não ",
+   "marca": "para",
+   "marcaT": 64.82,
+   "times": [
+    {
+     "nome": "COPA INTERCONTINENTAL",
+     "t": 67.6
+    },
+    {
+     "nome": "PALMEIRAS x TOLUCA",
+     "t": 69.02
+    }
+   ],
+   "falas": [
+    {
+     "de": 64.45,
+     "ate": 65.52,
+     "a": "E não para.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 65.52,
+     "ate": 66.34,
+     "a": "Quarta-feira,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 66.34,
+     "ate": 67.6,
+     "a": "o Palmeiras joga a Copa",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 67.6,
+     "ate": 69.58,
+     "a": "",
+     "k": "Intercontinental",
+     "b": " contra o Toluca,"
+    },
+    {
+     "de": 69.58,
+     "ate": 999,
+     "a": "no Catar.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": "Fonte: Super Rádio Tupi"
+  },
+  {
+   "tipo": "final",
+   "ini": 70.51,
+   "fim": 76.58,
+   "kicker": "E VOCÊ?",
+   "antes": "Foi ",
+   "marca": "justo?",
+   "marcaT": 71.36,
+   "times": [],
+   "falas": [
+    {
+     "de": 70.51,
+     "ate": 71.24,
+     "a": "E aí,",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 71.24,
+     "ate": 72.12,
+     "a": "",
+     "k": "foi justo?",
+     "b": ""
+    },
+    {
+     "de": 72.12,
+     "ate": 73.1,
+     "a": "Comenta aí.",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 73.1,
+     "ate": 74.22,
+     "a": "E me siga para mais",
+     "k": "",
+     "b": ""
+    },
+    {
+     "de": 74.22,
+     "ate": 999,
+     "a": "buscas aleatórias.",
+     "k": "",
+     "b": ""
+    }
+   ],
+   "credito": ""
+  }
+ ]
+}

@@ -41,3 +41,6 @@ Flat 2D hand-drawn cartoon, black ink outlines, simple painted color fields, war
 - Encyclopedia.com, Antabuse: https://www.encyclopedia.com/medicine/drugs/pharmacology/antabuse
 - Mecanismo: inibe a aldeído-desidrogenase; acetaldeído no sangue 5 a 10 vezes maior com álcool.
 - Obs.: algumas fontes dão 1945 para a descoberta e 1948 para a publicação; o texto usa 1947 (NCBI).
+
+## Versão 2 dos prompts (06/12/2026): palito de verdade
+A 1ª geração da cena 1 saiu como desenho animado com rosto de pele e jaleco. Ela quer palito. Mudanças: o estilo vem PRIMEIRO no prompt, sem jaleco, cabeça = círculo branco só com olhos de ponto, corpo e membros = uma linha preta; os cientistas se diferenciam só por óculos redondos (A) e bigode + gravata borboleta vermelha (B). Negative prompt ganhou: skin, nose, ears, lab coat, clothes, realistic body, cartoon human. Prompts completos na conversa de 06/12/2026.

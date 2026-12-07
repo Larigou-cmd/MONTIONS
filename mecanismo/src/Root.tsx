@@ -1,3 +1,5 @@
+import { CapaDissulfiramPixel } from "./dissulfiramPixel/Capa";
+import { VideoDissulfiramPixel, DURATION_DISSULFIRAM_PIXEL } from "./dissulfiramPixel/Video";
 import { VideoAcatisia, VideoAcatisiaVids, VideoAcatisiaEleven, DURATION_ACATISIA } from "./acatisiaFlow/Video";
 import { CapaAcatisia } from "./acatisiaFlow/Capa";
 import { VideoMetforminaB12, CapaMetforminaB12, DURATION_METFORMINA_B12 } from "./metforminaB12/Video";
@@ -1112,6 +1114,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CriancaB4" component={VideoCriancaB4} durationInFrames={DURATION_CRIANCA_B4} fps={30} width={1080} height={1920} />
     <Composition id="Acatisia" component={VideoAcatisia} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaVids" component={VideoAcatisiaVids} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
+    <Composition id="CapaDissulfiramPixel" component={CapaDissulfiramPixel} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="DissulfiramPixel" component={VideoDissulfiramPixel} durationInFrames={DURATION_DISSULFIRAM_PIXEL} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaEleven" component={VideoAcatisiaEleven} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="CapaAcatisia" component={CapaAcatisia} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition

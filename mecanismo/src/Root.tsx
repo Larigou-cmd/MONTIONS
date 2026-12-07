@@ -311,6 +311,7 @@ import { VideoCaminhoRemedio, DURATION as DUR_CAMINHO } from "./caminhoRemedio/V
 import { AvatarHistorico } from "./hqTeste/Avatar";
 import { VideoVampiro007, DURATION as DUR_VAMPIRO007 } from "./vampiro007/Video";
 import { VideoDossie007, DURATION as DUR_DOSSIE007 } from "./dossie007/Video";
+import { VideoCanudos, CapaCanudos, DURACAO_CANUDOS } from "./canudosDossie/Video";
 import { VideoEtDossie, CapaEtDossie, DURACAO_ET_DOSSIE } from "./etDossie/Video";
 import { VideoDossie007Completo, DURATION_COMPLETO as DUR_DOSSIE_COMPLETO, CapaDossie007 } from "./dossie007/Completo";
 import { VoxNvidiaTeste, DURACAO_VOX } from "./voxNvidia/Teste";
@@ -1809,6 +1810,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="HistoricoAvatar" component={AvatarHistorico} durationInFrames={1} fps={30} width={1080} height={1080} />
       <Composition id="Vampiro007" component={VideoVampiro007} durationInFrames={DUR_VAMPIRO007} fps={30} width={1080} height={1920} />
       <Composition id="Dossie007" component={VideoDossie007} durationInFrames={DUR_DOSSIE007} fps={30} width={1080} height={1920} />
+      <Composition id="Canudos" component={VideoCanudos} durationInFrames={DURACAO_CANUDOS} fps={30} width={1920} height={1080} />
+      <Composition id="CanudosCapa" component={CapaCanudos} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="EtDossie" component={VideoEtDossie} durationInFrames={DURACAO_ET_DOSSIE} fps={30} width={1920} height={1080} />
       <Composition id="EtDossieCapa" component={CapaEtDossie} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="Dossie007Completo" component={VideoDossie007Completo} durationInFrames={DUR_DOSSIE_COMPLETO} fps={30} width={1080} height={1920} />

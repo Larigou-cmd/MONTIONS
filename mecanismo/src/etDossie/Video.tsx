@@ -92,31 +92,31 @@ export const T = {
 export const DURACAO_ET_DOSSIE = T.final + 60;
 
 // ---------- cores e letras ----------
-const MESA = "#15221f";
-const PAPEL = "#efe6d0";
-const SEPIA_C = "#cdb98f";
-const SEPIA_E = "#3a2d20";
-const TINTA = "#1b1712";
-const VERMELHO = "#c42a1f";
-const MAQUINA = '"Courier New", Courier, monospace';
-const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.33, 0, 0.2, 1);
-const P = (t: number, a: number, b: number) =>
+export const MESA = "#15221f";
+export const PAPEL = "#efe6d0";
+export const SEPIA_C = "#cdb98f";
+export const SEPIA_E = "#3a2d20";
+export const TINTA = "#1b1712";
+export const VERMELHO = "#c42a1f";
+export const MAQUINA = '"Courier New", Courier, monospace';
+export const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const ease = Easing.bezier(0.33, 0, 0.2, 1);
+export const P = (t: number, a: number, b: number) =>
   interpolate(t, [a, b], [0, 1], { ...cl, easing: ease });
-const h = (n: number) => {
+export const h = (n: number) => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
 
 // ---------- mesa, grão e vinheta ----------
-const Mesa: React.FC = () => (
+export const Mesa: React.FC = () => (
   <AbsoluteFill
     style={{
       background: `radial-gradient(ellipse at 50% 45%, #22342f 0%, ${MESA} 55%, #0b1311 100%)`,
     }}
   />
 );
-const Grao: React.FC = () => {
+export const Grao: React.FC = () => {
   const f = useCurrentFrame();
   const seed = Math.floor(f / 2) % 9;
   return (
@@ -138,7 +138,7 @@ const Grao: React.FC = () => {
     </AbsoluteFill>
   );
 };
-const Vinheta: React.FC = () => (
+export const Vinheta: React.FC = () => (
   <AbsoluteFill
     style={{
       pointerEvents: "none",
@@ -149,7 +149,7 @@ const Vinheta: React.FC = () => (
 );
 
 // ---------- texto de máquina de escrever ----------
-const Digita: React.FC<{
+export const Digita: React.FC<{
   texto: string;
   t: number;
   vel?: number;
@@ -166,7 +166,7 @@ const Digita: React.FC<{
 };
 
 // etiqueta de papel datilografada
-const Etiqueta: React.FC<{
+export const Etiqueta: React.FC<{
   texto: string;
   t: number;
   x: number;
@@ -203,7 +203,7 @@ const Etiqueta: React.FC<{
 };
 
 // carimbo vermelho
-const Carimbo: React.FC<{
+export const Carimbo: React.FC<{
   texto: string;
   t: number;
   x: number;
@@ -246,7 +246,7 @@ const Carimbo: React.FC<{
 };
 
 // crédito de foto/documento no canto
-const Credito: React.FC<{ texto: string }> = ({ texto }) => (
+export const Credito: React.FC<{ texto: string }> = ({ texto }) => (
   <div
     style={{
       position: "absolute",
@@ -263,7 +263,7 @@ const Credito: React.FC<{ texto: string }> = ({ texto }) => (
 );
 
 // ---------- foto em moldura branca, com movimento de câmera ----------
-const Foto: React.FC<{
+export const Foto: React.FC<{
   src: string;
   t: number;
   dur: number;
@@ -470,7 +470,7 @@ const Pagina: React.FC<{
 };
 
 // ---------- inserções 2D em sépia (lente circular, como filme antigo) ----------
-const Lente: React.FC<{ children: React.ReactNode; t: number }> = ({
+export const Lente: React.FC<{ children: React.ReactNode; t: number }> = ({
   children,
   t,
 }) => {
@@ -519,7 +519,7 @@ const Lente: React.FC<{ children: React.ReactNode; t: number }> = ({
     </AbsoluteFill>
   );
 };
-const ChuvaS: React.FC<{ forca?: number; granizo?: boolean }> = ({
+export const ChuvaS: React.FC<{ forca?: number; granizo?: boolean }> = ({
   forca = 1,
   granizo = false,
 }) => {
@@ -1145,7 +1145,7 @@ const C6Mapa: React.FC<C> = ({ t }) => {
   );
 };
 
-const Ficha: React.FC<{
+export const Ficha: React.FC<{
   linhas: string[];
   t: number;
   x: number;

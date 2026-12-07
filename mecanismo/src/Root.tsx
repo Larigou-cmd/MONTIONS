@@ -18,7 +18,9 @@ import { VideoInsulinaAplicacao, CapaInsulinaAplicacao, DURATION_INSULINA as DUR
 import React from "react";
 import { VideoLei8080 as VideoLei8080Verde, DURATION as DURATION_LEI8080V } from "./lei8080Verde/Video";
 import { CapaLei8080Ep2Verde } from "./lei8080Verde/CapaEp2";
+import { CapaLei8080Ep3Verde } from "./lei8080Verde/CapaEp3";
 import { VideoLei8080Ep2, DURATION as DURATION_LEI8080E2 } from "./lei8080Ep2/Video";
+import { VideoLei8080Ep3, DURATION as DURATION_LEI8080E3 } from "./lei8080Ep3/Video";
 import { CapaLei8080Ep1Verde } from "./lei8080Verde/Capa";
 import { VideoRosuvastatina, CapaRosuvastatina, DURATION_ROSUVA } from "./rosuvastatina/Video";
 import { VideoGravidezPixel, DURATION_GRAVIDEZ_PIXEL } from "./gravidezPixel/Video";
@@ -1598,6 +1600,22 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Lei8080Ep3"
+      component={VideoLei8080Ep3}
+      durationInFrames={DURATION_LEI8080E3}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="Lei8080Ep3Capa"
+      component={CapaLei8080Ep3Verde}
+      durationInFrames={1}
+      fps={FPS}
+      width={1280}
+      height={720}
     />
     <Composition
       id="Lei8080Ep2Capa"

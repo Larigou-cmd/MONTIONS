@@ -1,6 +1,8 @@
 import React from "react";
 import {
   AbsoluteFill,
+  OffthreadVideo,
+  Sequence,
   Audio,
   Img,
   interpolate,
@@ -471,48 +473,64 @@ const C7Quarta: React.FC<C> = ({ t }) => (
   </AbsoluteFill>
 );
 
-const C8Queda: React.FC<C> = ({ t }) => (
-  <AbsoluteFill>
-    <Mesa />
-    <Foto
-      src="canudos/1897_igreja_ruinas.jpg"
-      t={t}
-      dur={T.numeros - T.setembro}
-      x={760}
-      y={540}
-      w={720}
-      h={960}
-      rot={-1.5}
-      zoom={[1.0, 1.1]}
-      sepia={0.35}
-    />
-    <Etiqueta
-      texto={"SETEMBRO DE 1897\nMORRE ANTÔNIO CONSELHEIRO"}
-      t={t - 14}
-      x={1450}
-      y={330}
-      tam={34}
-      rot={1.5}
-    />
-    <Etiqueta
-      texto="5 DE OUTUBRO DE 1897"
-      t={t - (T.cinco - T.setembro)}
-      x={1450}
-      y={560}
-      tam={40}
-      rot={-1}
-    />
-    <Carimbo
-      texto={"CANUDOS\nCAI"}
-      t={t - (T.cai - T.setembro)}
-      x={1450}
-      y={790}
-      tam={60}
-      rot={-8}
-    />
-    <Credito texto={C_FB} />
-  </AbsoluteFill>
-);
+const C8Queda: React.FC<C> = ({ t }) => {
+  const dur = T.numeros - T.setembro;
+  const entra = P(t, 0, 10);
+  return (
+    <AbsoluteFill>
+      <Mesa />
+      <div
+        style={{
+          position: "absolute",
+          left: 960,
+          top: 540,
+          width: 1560,
+          height: 878,
+          transform: `translate(-50%,-50%) rotate(-0.8deg) scale(${0.97 + 0.03 * entra})`,
+          opacity: entra,
+          background: "#f4efe3",
+          padding: 16,
+          boxSizing: "border-box",
+          boxShadow: "0 24px 50px rgba(0,0,0,0.6)",
+        }}
+      >
+        <Sequence from={T.setembro} layout="none">
+          <OffthreadVideo
+            src={staticFile("canudos/igreja_parallax.mp4")}
+            playbackRate={180 / Math.max(180, dur)}
+            muted
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        </Sequence>
+      </div>
+      <Etiqueta
+        texto={"SETEMBRO DE 1897\nMORRE ANTÔNIO CONSELHEIRO"}
+        t={t - 14}
+        x={1540}
+        y={260}
+        tam={32}
+        rot={1.5}
+      />
+      <Etiqueta
+        texto="5 DE OUTUBRO DE 1897"
+        t={t - (T.cinco - T.setembro)}
+        x={1540}
+        y={470}
+        tam={38}
+        rot={-1}
+      />
+      <Carimbo
+        texto={"CANUDOS\nCAI"}
+        t={t - (T.cai - T.setembro)}
+        x={760}
+        y={800}
+        tam={84}
+        rot={-8}
+      />
+      <Credito texto={C_FB + " · profundidade animada em 3D (Blender)"} />
+    </AbsoluteFill>
+  );
+};
 
 const C9Mortos: React.FC<C> = ({ t }) => (
   <AbsoluteFill>

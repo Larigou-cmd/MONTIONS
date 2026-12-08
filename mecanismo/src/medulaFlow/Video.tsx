@@ -40,7 +40,7 @@ const CENAS: Cena[] = [
     top: 1460,
     trim: 1.5,
   },
-  { ini: 578, rotulo: "irmão: só ~25%", top: 1480 },
+  { ini: 578, rotulo: "irmão: só 25%", top: 1480 },
   {
     ini: 788,
     rotulo: "cadastro: 18 a 35 anos\n5 ml de sangue",
@@ -56,7 +56,7 @@ const CENAS: Cena[] = [
     zoom: 1.25,
     origem: "right center",
   },
-  { ini: 1620, rotulo: "se refaz em\n~15 dias", top: 400 },
+  { ini: 1620, rotulo: "se refaz em\nuns 15 dias", top: 400 },
   { ini: 1756, rotulo: "cadastro no hemocentro", trim: 1.4 },
 ];
 const CORTE = 1951;
@@ -86,13 +86,14 @@ const Rotulo: React.FC<{ texto: string; top?: number }> = ({
     >
       <div
         style={{
-          fontFamily: "Caveat, cursive",
-          fontWeight: 700,
-          fontSize: maior > 18 ? 84 : 100,
+          fontFamily: "VTThreeTwoThree, monospace",
+          fontWeight: 400,
+          fontSize: maior > 18 ? 106 : 128,
           lineHeight: 1.0,
-          color: "#5a3d8a",
-          textShadow:
-            "0 0 3px #f6f0e2, 0 0 6px #f6f0e2, 0 0 10px #f6f0e2, 0 0 16px #f6f0e2, 0 0 24px rgba(246,240,226,.85)",
+          color: "#ffde00",
+          WebkitTextStroke: "18px #0a0a14",
+          paintOrder: "stroke fill",
+          textShadow: "7px 9px 0 #0a0a14",
           textAlign: "center",
           whiteSpace: "pre-line",
           transform: `scale(${pop})`,
@@ -116,11 +117,13 @@ const Match: React.FC = () => {
       <div
         style={{
           display: "inline-block",
-          fontFamily: "Caveat, cursive",
+          fontFamily: "VTThreeTwoThree, monospace",
           fontWeight: 700,
-          fontSize: 170,
-          color: "#5a3d8a",
-          textShadow: "0 0 4px #f6f0e2, 0 0 10px #f6f0e2, 0 0 18px #f6f0e2, 0 0 30px rgba(255,214,102,.95)",
+          fontSize: 210,
+          color: "#ffde00",
+          WebkitTextStroke: "18px #0a0a14",
+          paintOrder: "stroke fill",
+          textShadow: "7px 9px 0 #0a0a14",
           transform: `scale(${pop}) rotate(-4deg)`,
           opacity: pisca,
         }}
@@ -279,7 +282,7 @@ export const CapaMedula: React.FC = () => (
   <AbsoluteFill style={{ background: "#000" }}>
     <Img src={staticFile("medula/capa_fundo.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,18,15,.35) 0%, rgba(4,18,15,0) 22%, rgba(4,18,15,0) 58%, rgba(4,18,15,.85) 72%, rgba(4,18,15,.95) 100%)" }} />
-    <div style={{ position: "absolute", top: 300, left: 60, right: 60, textAlign: "center", fontFamily: "Caveat, cursive", fontWeight: 700, fontSize: 104, lineHeight: 1, color: "#5a3d8a", textShadow: "0 0 4px #f6f0e2, 0 0 10px #f6f0e2, 0 0 20px #f6f0e2, 0 0 30px rgba(246,240,226,.9)" }}>
+    <div style={{ position: "absolute", top: 300, left: 60, right: 60, textAlign: "center", fontFamily: "VTThreeTwoThree, monospace", fontWeight: 400, fontSize: 126, lineHeight: 1, color: "#ffde00", WebkitTextStroke: "18px #0a0a14", paintOrder: "stroke fill", textShadow: "7px 9px 0 #0a0a14" }}>
       5 ml do seu sangue
     </div>
     <div style={{ position: "absolute", top: 1270, left: 60, right: 60, textAlign: "center", fontFamily: "Inter, sans-serif", fontWeight: 900, whiteSpace: "nowrap", fontSize: 90, lineHeight: 1.05, letterSpacing: -2, color: "#3dff8f", textShadow: "0 0 30px rgba(61,255,143,.6), 0 4px 0 #04120f" }}>

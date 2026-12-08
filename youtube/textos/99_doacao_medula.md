@@ -1,6 +1,6 @@
 # Como uma doação de medula salva alguém (`videos reels/Como uma doação de medula salva alguém.mp4`, capa `capas/Como uma doação de medula salva alguém.png`)
 
-Boneco no estilo A4 · Cozy Storytelling (clipes do Google Flow, Veo 3.1 Lite Lower Priority), vertical, 1 min 13 s. Aprovado em 07/12/2026. Narração Juliana (ElevenLabs v4), com o "Me siga" falado. Sem música; efeitos baixos sob a voz. Master em −14 LUFS. Código: `mecanismo/src/medulaFlow/` (Ids `Medula` e `CapaMedula`). Roteiro, prompts e fontes: `roteiros/doacao_medula_flow.md` e `roteiros/medula_prompts/`. Data: Semana de Mobilização Nacional para Doação de Medula Óssea, 14 a 21/12.
+Boneco no estilo A4 · Cozy Storytelling (clipes do Google Flow, Veo 3.1 Lite Lower Priority), vertical, 1 min 13 s. Aprovado em 07/12/2026. Narração Juliana (ElevenLabs v4), com o "Me siga" falado. Rótulos na letra Pixel (VT323) amarela com contorno escuro (versão final de 07/12). Sem música; efeitos baixos sob a voz. Master em −14 LUFS. Código: `mecanismo/src/medulaFlow/` (Ids `Medula` e `CapaMedula`). Roteiro, prompts e fontes: `roteiros/doacao_medula_flow.md` e `roteiros/medula_prompts/`. Data: Semana de Mobilização Nacional para Doação de Medula Óssea, 14 a 21/12.
 
 ### YouTube Shorts
 

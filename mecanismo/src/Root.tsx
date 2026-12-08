@@ -328,6 +328,7 @@ import { VideoWhatsappSom, CapaWhatsappSom, DURACAO_WHATSAPP_SOM } from "./voxWh
 import { VideoTrabuco, CapaTrabuco, DURACAO_TRABUCO } from "./trabucoFazenda/Video";
 import { VideoGarra, CapaGarra, DURACAO_GARRA } from "./maquinaGarra/Video";
 import { VideoDistritosJV, CapaDistritosJV, DURACAO_DISTRITOS } from "./distritosJV/Video";
+import { VideoBope, CapaBope, DURACAO_BOPE } from "./bopeNiveis/Video";
 import { VideoFechadura, CapaFechadura, DURACAO_FECHADURA } from "./fechadura/Video";
 import { VideoElevador, CapaElevador, DURACAO_ELEVADOR } from "./elevador/Video";
 import { VideoMicroondas, CapaMicroondas, DURACAO_MICROONDAS } from "./microondas/Video";
@@ -1870,6 +1871,8 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="CapaTrabuco" component={CapaTrabuco} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Garra" component={VideoGarra} durationInFrames={DURACAO_GARRA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaGarra" component={CapaGarra} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="BopeNiveis" component={VideoBope} durationInFrames={DURACAO_BOPE} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+      <Composition id="CapaBope" component={CapaBope} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="DistritosJV" component={VideoDistritosJV} durationInFrames={DURACAO_DISTRITOS} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
       <Composition id="CapaDistritosJV" component={CapaDistritosJV} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="Fechadura" component={VideoFechadura} durationInFrames={DURACAO_FECHADURA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />

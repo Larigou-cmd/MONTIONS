@@ -1,3 +1,5 @@
+import { CapaTalidomida } from "./talidomida/Capa";
+import { VideoTalidomida, DURATION_TALIDOMIDA } from "./talidomida/Video";
 import { CapaDissulfiramPixel } from "./dissulfiramPixel/Capa";
 import { VideoDissulfiramPixel, DURATION_DISSULFIRAM_PIXEL } from "./dissulfiramPixel/Video";
 import { VideoAcatisia, VideoAcatisiaVids, VideoAcatisiaEleven, DURATION_ACATISIA } from "./acatisiaFlow/Video";
@@ -1608,6 +1610,22 @@ export const RemotionRoot: React.FC = () => (
       id="Lei8080Ep3"
       component={VideoLei8080Ep3}
       durationInFrames={DURATION_LEI8080E3}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="TalidomidaCapa"
+      component={CapaTalidomida}
+      durationInFrames={1}
+      fps={FPS}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="Talidomida"
+      component={VideoTalidomida}
+      durationInFrames={DURATION_TALIDOMIDA}
       fps={FPS}
       width={1920}
       height={1080}

@@ -105,6 +105,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 96 | Agonia depois do soro: acatisia (1º vídeo com a farmacêutica pixel falando: Google Vids + boca no ElevenLabs Veed; voz dela, fundo arp CC0, SFX do Openverse) | [96_acatisia.md](textos/96_acatisia.md) | [capa_acatisia.png](capas/capa_acatisia.png) |
 | 98 | Remédio de verme + bebida: a origem do dissulfiram (2º vídeo com a Farma pixel falando: Google Vids com cenário do laboratório + boca no ElevenLabs Veed; voz Juliana, sem trilha, logo novo no canto) | [98_dissulfiram_farma_pixel.md](textos/98_dissulfiram_farma_pixel.md) | [capa_dissulfiram_pixel.png](capas/capa_dissulfiram_pixel.png) |
 | 99 | Como uma doação de medula salva alguém (boneco estilo A4 no Flow, voz Juliana, sem música) | [99_doacao_medula.md](textos/99_doacao_medula.md) | [capa_doacao_medula.png](capas/capa_doacao_medula.png) |
+| 100 | Talidomida: a médica que se recusou a carimbar (longo horizontal, verde do canal, fotos reais da FDA/NLM/JFK Library; narração Juliana, só SFX) | [100_talidomida_carimbo.md](textos/100_talidomida_carimbo.md) | [capa_talidomida.png](capas/capa_talidomida.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

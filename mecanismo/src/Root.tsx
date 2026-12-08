@@ -9,6 +9,7 @@ import { VideoCodeinaPrevia, VideoCodeina, CapaCodeina, DURATION_CODEINA_PREVIA 
 import { CodeinaEstilo, DURATION_CODEINA_ESTILO } from "./codeinaMolecula/Estilo";
 import { VideoCanetaVoltou, DURATION_CANETA_VOLTOU, CapaCanetaVoltou } from "./canetaVoltou/Video";
 import { Modelo10Demo, DURATION_MODELO10_DEMO } from "./modelo10/Demo";
+import { VideoMedula, DURATION_MEDULA, CapaMedula } from "./medulaFlow/Video";
 import { VideoOndansetronaPrevia, DURATION_ONDANSETRONA_PREVIA, VideoOndansetrona, DURATION_ONDANSETRONA, CapaOndansetrona } from "./ondansetronaFlow/Video";
 import { TesteFarmaciaPeeps, DURATION_PEEPS } from "./toonflow/TesteFarmaciaPeeps";
 import { TesteFarmaciaRough, DURATION_TOON_ROUGH } from "./toonflow/TesteFarmaciaRough";
@@ -1121,6 +1122,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DissulfiramPixel" component={VideoDissulfiramPixel} durationInFrames={DURATION_DISSULFIRAM_PIXEL} fps={30} width={1080} height={1920} />
     <Composition id="AcatisiaEleven" component={VideoAcatisiaEleven} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
     <Composition id="CapaAcatisia" component={CapaAcatisia} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="CapaMedula" component={CapaMedula} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="Medula" component={VideoMedula} durationInFrames={DURATION_MEDULA} fps={30} width={1080} height={1920} />
     <Composition
       id="Ondansetrona"
       component={VideoOndansetrona}

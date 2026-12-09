@@ -1,3 +1,6 @@
+import { CapaMeiaVida } from "./papelMeiaVida/Capa";
+import { VideoMeiaVidaCompleto, DURATION_MEIAVIDA_COMPLETO } from "./papelMeiaVida/Completo";
+import { VideoPapelMeiaVida, DURATION_PAPEL_MEIAVIDA } from "./papelMeiaVida/Video";
 import { CapaTalidomida } from "./talidomida/Capa";
 import { VideoTalidomida, DURATION_TALIDOMIDA } from "./talidomida/Video";
 import { CapaDissulfiramPixel } from "./dissulfiramPixel/Capa";
@@ -347,6 +350,9 @@ import { VideoBonecoCodigo, DURATION_BONECO_CODIGO } from "./bonecoCodigo/Video"
 import { VideoHqTeste, DURATION as DUR_HQ_TESTE } from "./hqTeste/Video";
 export const RemotionRoot: React.FC = () => (
   <>
+      <Composition id="CapaMeiaVida" component={CapaMeiaVida} durationInFrames={60} fps={30} width={1080} height={1920} />
+      <Composition id="MeiaVidaPapel" component={VideoMeiaVidaCompleto} durationInFrames={DURATION_MEIAVIDA_COMPLETO} fps={30} width={1080} height={1920} />
+      <Composition id="PapelMeiaVida" component={VideoPapelMeiaVida} durationInFrames={DURATION_PAPEL_MEIAVIDA} fps={30} width={1080} height={1920} />
     <Composition
       id="Video"
       component={Video}

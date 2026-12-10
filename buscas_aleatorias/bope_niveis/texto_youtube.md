@@ -14,15 +14,15 @@ Me conta nos comentários: em qual nível você parava?
 
 Capítulos
 0:00 Pede pra sair
-0:17 O que é o BOPE
-0:49 Nível 1 - Soldado da PM
-1:20 Nível 2 - Aluno do curso
-2:08 Nível 3 - Caveira
-2:40 Nível 4 - Atirador de precisão
-3:07 Nível 5 - Negociador
-3:36 Nível 6 - Comandante
-4:07 E o resto do Brasil?
-4:26 Em qual nível você parava?
+0:15 O que é o BOPE
+0:44 Nível 1 - Soldado da PM
+1:13 Nível 2 - Aluno do curso
+1:58 Nível 3 - Caveira
+2:28 Nível 4 - Atirador de precisão
+2:54 Nível 5 - Negociador
+3:21 Nível 6 - Comandante
+3:51 E o resto do Brasil?
+4:09 Em qual nível você parava?
 
 Vídeo de curiosidade, sem ligação com a Polícia Militar. Imagens e narração feitas com ajuda de inteligência artificial.
 
@@ -38,4 +38,4 @@ bope, sua vida em cada nível do bope, níveis do bope, curso do bope, coesp, ca
 ## Ao publicar
 - Marcar "Conteúdo alterado ou sintético": SIM.
 - Capa: capa_youtube.jpg
-- Vídeo escolhido: sua_vida_em_cada_nivel_do_bope_COM_TRILHA.mp4
+- Vídeo escolhido: sua_vida_em_cada_nivel_do_bope_v2_COM_TRILHA.mp4

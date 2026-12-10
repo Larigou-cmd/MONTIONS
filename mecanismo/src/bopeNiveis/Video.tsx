@@ -11,51 +11,51 @@ const LARANJA = "#ff8a1f";
 const TINTA = "#14110d";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const FADE = 14;
-const TREMIDAS = [251, 305, 3425, 3502];
+const TREMIDAS = [208, 252, 3188, 3247];
 
 type Bloco = { img: string; ini: number; de: number[]; ate: number[] };
 const B: Bloco[] = [
   { img: "cena_01", ini: 0, de: [1.0, 50, 50], ate: [1.22, 40, 35] },
-  { img: "cena_02", ini: 355, de: [1.2, 70, 40], ate: [1.0, 50, 50] },
-  { img: "cena_04", ini: 517, de: [1.0, 50, 60], ate: [1.18, 50, 40] },
-  { img: "cena_03", ini: 700, de: [1.15, 50, 50], ate: [1.0, 50, 50] },
-  { img: "cena_05", ini: 1072, de: [1.0, 55, 45], ate: [1.25, 55, 45] },
-  { img: "cena_06", ini: 1309, de: [1.2, 30, 80], ate: [1.0, 50, 50] },
-  { img: "cena_07", ini: 1460, de: [1.0, 50, 50], ate: [1.2, 50, 40] },
-  { img: "cena_08", ini: 1736, de: [1.18, 35, 50], ate: [1.0, 55, 50] },
-  { img: "cena_09", ini: 1890, de: [1.0, 40, 50], ate: [1.2, 65, 50] },
-  { img: "cena_10", ini: 2205, de: [1.2, 20, 40], ate: [1.0, 50, 50] },
-  { img: "cena_11", ini: 2386, de: [1.0, 40, 50], ate: [1.2, 65, 35] },
-  { img: "cena_12", ini: 2926, de: [1.0, 50, 50], ate: [1.15, 50, 35] },
-  { img: "cena_13", ini: 3034, de: [1.18, 50, 60], ate: [1.0, 50, 50] },
-  { img: "cena_14", ini: 3171, de: [1.0, 50, 50], ate: [1.2, 50, 45] },
-  { img: "cena_15", ini: 3330, de: [1.2, 45, 45], ate: [1.0, 60, 50] },
-  { img: "cena_16", ini: 3470, de: [1.0, 40, 50], ate: [1.18, 70, 45] },
-  { img: "cena_17", ini: 3694, de: [1.15, 50, 45], ate: [1.0, 50, 55] },
-  { img: "cena_18", ini: 3828, de: [1.0, 50, 50], ate: [1.2, 40, 35] },
-  { img: "cena_19", ini: 4107, de: [1.18, 60, 45], ate: [1.0, 50, 50] },
-  { img: "cena_20", ini: 4387, de: [1.0, 40, 50], ate: [1.22, 65, 50] },
-  { img: "cena_21", ini: 4544, de: [1.2, 45, 30], ate: [1.0, 50, 50] },
-  { img: "cena_22", ini: 4795, de: [1.0, 35, 60], ate: [1.2, 55, 55] },
-  { img: "cena_23", ini: 5201, de: [1.0, 50, 45], ate: [1.25, 50, 40] },
-  { img: "cena_24", ini: 5599, de: [1.0, 50, 50], ate: [1.18, 45, 35] },
-  { img: "cena_25", ini: 6134, de: [1.2, 35, 40], ate: [1.0, 50, 50] },
-  { img: "cena_26", ini: 6472, de: [1.0, 50, 50], ate: [1.2, 55, 30] },
-  { img: "cena_27", ini: 7184, de: [1.0, 30, 50], ate: [1.18, 70, 45] },
-  { img: "cena_28", ini: 7419, de: [1.0, 50, 50], ate: [1.2, 50, 45] },
-  { img: "cena_29", ini: 7875, de: [1.18, 70, 45], ate: [1.0, 50, 50] },
-  { img: "cena_30", ini: 7967, de: [1.0, 45, 50], ate: [1.18, 35, 40] }
+  { img: "cena_02", ini: 297, de: [1.2, 70, 40], ate: [1.0, 50, 50] },
+  { img: "cena_04", ini: 458, de: [1.0, 50, 60], ate: [1.18, 50, 40] },
+  { img: "cena_03", ini: 623, de: [1.15, 50, 50], ate: [1.0, 50, 50] },
+  { img: "cena_05", ini: 934, de: [1.0, 55, 45], ate: [1.25, 55, 45] },
+  { img: "cena_06", ini: 1184, de: [1.2, 30, 80], ate: [1.0, 50, 50] },
+  { img: "cena_07", ini: 1337, de: [1.0, 50, 50], ate: [1.2, 50, 40] },
+  { img: "cena_08", ini: 1588, de: [1.18, 35, 50], ate: [1.0, 55, 50] },
+  { img: "cena_09", ini: 1739, de: [1.0, 40, 50], ate: [1.2, 65, 50] },
+  { img: "cena_10", ini: 2012, de: [1.2, 20, 40], ate: [1.0, 50, 50] },
+  { img: "cena_11", ini: 2189, de: [1.0, 40, 50], ate: [1.2, 65, 35] },
+  { img: "cena_12", ini: 2679, de: [1.0, 50, 50], ate: [1.15, 50, 35] },
+  { img: "cena_13", ini: 2775, de: [1.18, 50, 60], ate: [1.0, 50, 50] },
+  { img: "cena_14", ini: 2911, de: [1.0, 50, 50], ate: [1.2, 50, 45] },
+  { img: "cena_15", ini: 3094, de: [1.2, 45, 45], ate: [1.0, 60, 50] },
+  { img: "cena_16", ini: 3233, de: [1.0, 40, 50], ate: [1.18, 70, 45] },
+  { img: "cena_17", ini: 3433, de: [1.15, 50, 45], ate: [1.0, 50, 55] },
+  { img: "cena_18", ini: 3542, de: [1.0, 50, 50], ate: [1.2, 40, 35] },
+  { img: "cena_19", ini: 3800, de: [1.18, 60, 45], ate: [1.0, 50, 50] },
+  { img: "cena_20", ini: 4045, de: [1.0, 40, 50], ate: [1.22, 65, 50] },
+  { img: "cena_21", ini: 4195, de: [1.2, 45, 30], ate: [1.0, 50, 50] },
+  { img: "cena_22", ini: 4438, de: [1.0, 35, 60], ate: [1.2, 55, 55] },
+  { img: "cena_23", ini: 4850, de: [1.0, 50, 45], ate: [1.25, 50, 40] },
+  { img: "cena_24", ini: 5233, de: [1.0, 50, 50], ate: [1.18, 45, 35] },
+  { img: "cena_25", ini: 5744, de: [1.2, 35, 40], ate: [1.0, 50, 50] },
+  { img: "cena_26", ini: 6028, de: [1.0, 50, 50], ate: [1.2, 55, 30] },
+  { img: "cena_27", ini: 6713, de: [1.0, 30, 50], ate: [1.18, 70, 45] },
+  { img: "cena_28", ini: 6958, de: [1.0, 50, 50], ate: [1.2, 50, 45] },
+  { img: "cena_29", ini: 7383, de: [1.18, 70, 45], ate: [1.0, 50, 50] },
+  { img: "cena_30", ini: 7472, de: [1.0, 45, 50], ate: [1.18, 35, 40] }
 ];
 
 const NIVEIS = [
-  { n: 1, ini: 1460, nome: "Soldado da PM" },
-  { n: 2, ini: 2386, nome: "Aluno do curso" },
-  { n: 3, ini: 3828, nome: "Caveira" },
-  { n: 4, ini: 4795, nome: "Atirador de precisão" },
-  { n: 5, ini: 5599, nome: "Negociador" },
-  { n: 6, ini: 6472, nome: "Comandante" },
+  { n: 1, ini: 1337, nome: "Soldado da PM" },
+  { n: 2, ini: 2189, nome: "Aluno do curso" },
+  { n: 3, ini: 3542, nome: "Caveira" },
+  { n: 4, ini: 4438, nome: "Atirador de precisão" },
+  { n: 5, ini: 5233, nome: "Negociador" },
+  { n: 6, ini: 6028, nome: "Comandante" },
 ];
-const FIM_NIVEIS = 7419;
+const FIM_NIVEIS = 6958;
 
 const tremida = (f: number) => {
   let x = 0,
@@ -119,9 +119,9 @@ const CartaoNivel: React.FC<{ n: number; ini: number; nome: string }> = ({ n, in
 // escada de 6 níveis no topo: acende o atual
 const Trilha: React.FC = () => {
   const f = useCurrentFrame();
-  if (f < 1460 || f > FIM_NIVEIS) return null;
+  if (f < 1337 || f > FIM_NIVEIS) return null;
   const atual = NIVEIS.filter((x) => f >= x.ini).length;
-  const op = interpolate(f, [1460, 1478, FIM_NIVEIS - 20, FIM_NIVEIS], [0, 1, 1, 0], clamp);
+  const op = interpolate(f, [1337, 1355, FIM_NIVEIS - 20, FIM_NIVEIS], [0, 1, 1, 0], clamp);
   return (
     <div style={{ position: "absolute", top: 24, left: 0, right: 0, display: "flex", justifyContent: "center", alignItems: "flex-end", gap: 8, opacity: op }}>
       {NIVEIS.map((x) => (
@@ -229,12 +229,12 @@ export const VideoBope: React.FC<{ semAudio?: boolean }> = ({ semAudio }) => {
       </AbsoluteFill>
       {NIVEIS.map((x) => (<CartaoNivel key={x.n} {...x} />))}
       <Trilha />
-      <Grito ini={305} fim={352} />
-      <Grito ini={3502} fim={3590} />
-      <Selo ini={739} fim={900} cima="NASCEU EM" texto="1978" />
-      <Selo ini={918} fim={1060} cima="VIROU BOPE EM" texto="1991" />
+      <Grito ini={252} fim={294} />
+      <Grito ini={3247} fim={3332} />
+      <Selo ini={643} fim={783} cima="NASCEU EM" texto="1978" />
+      <Selo ini={796} fim={924} cima="VIROU BOPE EM" texto="1991" />
       <Legenda />
-      {!semAudio && <Audio src={staticFile("bopeNiveis/narracao.mp3")} />}
+      {!semAudio && <Audio src={staticFile("bopeNiveis/narracao_v2.mp3")} />}
     </AbsoluteFill>
   );
 };

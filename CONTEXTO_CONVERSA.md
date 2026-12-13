@@ -20,7 +20,7 @@
 4. **Tela final:** "Consulte um profissional de saúde para orientações." Antes dela vem a cena "Me siga para mais dicas de farmacologia e curiosidades sobre a área".
 5. **Entrega:**
    - Mandar o MP4 no chat.
-   - Quando o vídeo estiver realmente finalizado (depois do "aprovado"), salvar uma cópia do MP4 em `C:\Users\laris\Downloads\Videos\videos reels\`, com o nome do tema.
+   - Quando o vídeo estiver realmente finalizado (depois do "aprovado"), salvar uma cópia do MP4 em `E:\Downloads\Videos\videos reels\`, com o nome do tema em português.
    - Mandar título, descrição e legenda para o YouTube, o TikTok, o Kwai e o Instagram.
    - Lembrar de marcar a voz de IA: no TikTok, "Conteúdo gerado por IA"; no YouTube, "conteúdo alterado ou sintético: Sim"; no Instagram, "Rótulo de IA"; no Kwai, a opção de IA se aparecer.
 6. **Duração:** no máximo **3 minutos** (limite de Shorts e Reels).
@@ -61,6 +61,10 @@
 - Capas prontas: `youtube/capas/` (nome `capa_<tema>.png`).
 - Textos de postagem: um arquivo por vídeo em `youtube/textos/NN_<tema>.md`, com índice em `youtube/README.md`. Vídeo novo = arquivo novo com o próximo número + linha no índice.
 - **Antídotos** (flumazenil e N-acetilcisteína, estilo Vox): `src/antidotos/Video.tsx` (Id `Antidotos`), reaproveita as peças exportadas de `src/sarampo/Vox.tsx`.
+- **Feitos em 2026-12-13** (vídeo 103):
+  | Vídeo | Modelo | Código | Textos |
+  |---|---|---|---|
+  | Laxante todo dia: seu cólon pode estar desistindo | 12 HUD Neon | `mecanismo/src/laxanteHud/Video.tsx` | `103_laxante_colon.md` |
 - **Feitos em 2026-10-24 e 25** (todos finalizados, com MP4 em `videos reels`, capa e textos):
   | Vídeo | Modelo | Código | Textos |
   |---|---|---|---|
@@ -168,3 +172,7 @@
 - **Regras obrigatórias para vídeos de semaglutida, tirzepatida e GLP-1/GIP no TikTok:** ler SEMPRE a skill `~/.claude/skills/videos-saude-tiktok/SKILL.md` (e o manual em `E:\Downloads\Videos\documentos\Manual_GLP1_TikTok_FarmaExe.md`) antes de roteirizar, ilustrar ou legendar.
   - Nos recursos do TikTok Studio, foram **aprovados/liberados** os vídeos com foco clínico/sanitário (*Semaglutida em comprimido para obesidade* e *Lotes falsos de Mounjaro — Anvisa*) e **reprovados em definitivo** pela regra *Distúrbios Alimentares, Controle de Peso Perigoso e Imagem Corporal* os vídeos que usaram *"caneta para emagrecer" + perda muscular* ou *lista de alimentos proibidos / que fazem passar mal*.
   - Nunca usar *"caneta para emagrecer"*, listas de *"comidas proibidas / passar mal"*, antes/depois, balança estética, emojis de *junk food* tachados, nem hashtags de dieta (`#emagrecer`, `#canetaemagrecedora`); usar sempre o princípio ativo + contexto clínico (*obesidade*, *diabetes tipo 2*), priorizando diagramas internos do **Modelo 10 (Corpo aceso)**.
+
+## Modelo 12 · HUD Neon — 1 objeto por frase (12/12/2026)
+- Engenharia reversa do vídeo de referência em `E:\Downloads\Videos\referencias\ref_2026-12-12\ESTILO.md`: fundo azul-petróleo escuro (`#031015`) com estrelas e grade fina, sem título grande no topo, um instrumento/metáfora central por frase em azul-água (`#48dce8`) e verde neon (`#42ffa1`) — radar com mira `[ • ]`, funil, balança que risca o lado perdedor, gráfico com barra disparando + estrela, esquema HUD de órgão, painel monitor com contador e selo dourado —, transição rápida com riscos horizontais e legenda karaokê logo abaixo do objeto (`y≈1155`, 2–3 palavras em caixa alta com 3 cores).
+- Kit reutilizável em `mecanismo/src/modelo12/kit.tsx` e skill `~/.claude/skills/modelo-hud-neon/SKILL.md`. 1º vídeo montado em prévia: **Losartana + Anti-inflamatório** (`mecanismo/src/losartanaAineHud/Video.tsx`, Ids `LosartanaAineHud` e `CapaLosartanaAineHud`, roteiro `roteiros/losartana_antiinflamatorio_hud.md`).

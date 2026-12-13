@@ -108,6 +108,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 100 | Talidomida: a médica que se recusou a carimbar (longo horizontal, verde do canal, fotos reais da FDA/NLM/JFK Library; narração Juliana, só SFX) | [100_talidomida_carimbo.md](textos/100_talidomida_carimbo.md) | [capa_talidomida.png](capas/capa_talidomida.png) |
 | 101 | Meia-vida do remédio: por que ele não sai de uma vez (explicador em papel, verde metálico; voz Juliana, sem trilha de código) | [101_meia_vida.md](textos/101_meia_vida.md) | [Meia-vida do remédio.png](capas/Meia-vida%20do%20rem%C3%A9dio.png) |
 | 102 | Dor de cabeça: dipirona, paracetamol ou ibuprofeno? (Modelo 12 HUD Neon; voz Juliana com entonação, sem trilha) | [102_dor_de_cabeca_hud.md](textos/102_dor_de_cabeca_hud.md) | [capa_dor_de_cabeca_hud.png](capas/capa_dor_de_cabeca_hud.png) |
+| 103 | Laxante todo dia: seu cólon pode estar desistindo (Modelo 12 HUD Neon; voz Juliana com entonação, sem trilha) | [103_laxante_colon.md](textos/103_laxante_colon.md) | [capa_laxante_colon.png](capas/capa_laxante_colon.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

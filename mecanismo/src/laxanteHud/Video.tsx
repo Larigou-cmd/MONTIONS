@@ -12,6 +12,7 @@ import {
 import { SANS } from "../fonts";
 import { H, OUT, P, W, it, rgba } from "../lib";
 import FALA from "./fala.json";
+import FALA_V1 from "./fala_v1.json";
 import {
   CabecalhoHud12,
   COR12,
@@ -26,10 +27,31 @@ import {
 
 const { BG0, PAINEL, CIANO, NEON, OURO, VERM, BRANCO, MINT } = COR12;
 
-// "Me siga" começa na fala em 100,5 s; a voz termina em 104,7 s.
-const ME_SIGA = 3010;
-const FINAL = 3150;
-export const DURATION_LAXANTE = 3240;
+// Narração regravada (13/12, 20h26): "Me siga" em 100,1 s; a voz termina em 104,3 s.
+const ME_SIGA = 3000;
+const FINAL = 3135;
+export const DURATION_LAXANTE = 3225;
+
+// As cenas abaixo foram marcadas nos tempos da 1ª gravação (fala_v1.json).
+// Para não remarcar tudo, o quadro atual é convertido para o tempo da 1ª
+// gravação, palavra por palavra (mesmo texto nas duas gravações).
+const PARES = (FALA as { f: number }[])
+  .map((p, i) => [p.f, (FALA_V1 as { f: number }[])[i].f] as [number, number])
+  .filter((p, i, a) => i === 0 || (p[0] > a[i - 1][0] && p[1] > a[i - 1][1]));
+const mapa = (x: number, de: 0 | 1, para: 0 | 1) => {
+  if (x <= PARES[0][de]) return x - PARES[0][de] + PARES[0][para];
+  for (let i = 1; i < PARES.length; i++) {
+    const a = PARES[i - 1], b = PARES[i];
+    if (x <= b[de])
+      return a[para] + ((x - a[de]) * (b[para] - a[para])) / (b[de] - a[de]);
+  }
+  const u = PARES[PARES.length - 1];
+  return x - u[de] + u[para];
+};
+const paraV1 = (fNovo: number) => mapa(fNovo, 0, 1);
+const paraNovo = (fV1: number) => Math.round(mapa(fV1, 1, 0));
+// "Me siga" na 1ª gravação (as cenas usam esse tempo)
+const ME_SIGA_V1 = 3010;
 
 const FRASES = frasesHud12(FALA as { w: string; f: number }[], ME_SIGA, 3);
 const CHAVES = [
@@ -49,7 +71,7 @@ const CHAVES = [
 ];
 
 // Cortes nas viradas da fala (quadros a 30 fps).
-const CORTES = [228, 690, 955, 1438, 2000, 2386, 2758, ME_SIGA];
+const CORTES = [228, 690, 955, 1438, 2000, 2386, 2758, ME_SIGA_V1];
 
 const OV = "sfx_openverse/";
 const SFX: [number, string, number][] = [
@@ -57,7 +79,7 @@ const SFX: [number, string, number][] = [
   ...CORTES.slice(0, -1).map(
     (c) => [c, "KIT_WHOOSH", 0.12] as [number, string, number],
   ),
-  [ME_SIGA - 2, "KIT_WHOOSH", 0.14],
+  [ME_SIGA_V1 - 2, "KIT_WHOOSH", 0.14],
   [63, "pop", 0.15],
   [152, "tique", 0.14],
   [408, "ding", 0.16],
@@ -715,8 +737,10 @@ const DegrausHud: React.FC<{ f: number; at: number; ate: number }> = ({
 export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
   comVoz = true,
 }) => {
-  const f = useCurrentFrame();
-  const naNarracao = f < ME_SIGA;
+  const fr = useCurrentFrame();
+  // f = tempo na 1ª gravação (cenas); fr = quadro real (voz, legenda, finais)
+  const f = Math.min(paraV1(fr), ME_SIGA_V1 + (fr - ME_SIGA));
+  const naNarracao = fr < ME_SIGA;
 
   return (
     <AbsoluteFill style={{ background: BG0 }}>
@@ -1024,26 +1048,26 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
       )}
 
       {/* Cena 5b — treinar o cólon (91,9–100,3 s) */}
-      {f >= 2758 && f < ME_SIGA && (
+      {f >= 2758 && f < ME_SIGA_V1 && (
         <>
           <CabecalhoHud12
             f={f}
             at={2760}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             texto="TREINE O CÓLON"
             modo="mono"
           />
           <IntestinoHud
             f={f}
             at={2762}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             modo="natural"
             rotulo="CONTRAÇÃO NATURAL"
           />
           <EtiquetaHud12
             f={f}
             at={2766}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             x={280}
             y={470}
             texto="+ FIBRAS"
@@ -1053,7 +1077,7 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
           <EtiquetaHud12
             f={f}
             at={2797}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             x={540}
             y={470}
             texto="+ ÁGUA"
@@ -1063,7 +1087,7 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
           <EtiquetaHud12
             f={f}
             at={2825}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             x={800}
             y={470}
             texto="+ MOVIMENTO"
@@ -1073,7 +1097,7 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
           <EtiquetaHud12
             f={f}
             at={2918}
-            ate={ME_SIGA - 4}
+            ate={ME_SIGA_V1 - 4}
             x={540}
             y={990}
             texto="TREINADO, NÃO SUBSTITUÍDO"
@@ -1086,11 +1110,11 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
       <TransicaoScan12 f={f} cortes={CORTES} />
 
       {naNarracao && (
-        <LegendaHud12 f={f} frases={FRASES} chaves={CHAVES} y={1155} />
+        <LegendaHud12 f={fr} frases={FRASES} chaves={CHAVES} y={1155} />
       )}
 
       <FinaisPadrao12
-        f={f}
+        f={fr}
         meSiga={ME_SIGA}
         final={FINAL}
         duracao={DURATION_LAXANTE}
@@ -1109,7 +1133,7 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
         />
       </Sequence>
       {SFX.map(([x, nome, vol], i) => (
-        <Sequence key={i} from={x} durationInFrames={75}>
+        <Sequence key={i} from={paraNovo(x)} durationInFrames={75}>
           <Audio
             src={staticFile(
               nome === "KIT_WHOOSH"

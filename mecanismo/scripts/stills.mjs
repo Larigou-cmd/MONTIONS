@@ -17,7 +17,8 @@ const linuxChrome = fs.existsSync(pw)
       .find((p) => fs.existsSync(p)) ?? ""
   : "";
 const browserExecutable = fs.existsSync(linuxChrome) ? linuxChrome : undefined;
-const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts") });
+// PUBDIR=pasta reduzida evita copiar o public inteiro (HD lento)
+const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts"), ...(process.env.PUBDIR ? { publicDir: process.env.PUBDIR } : {}) });
 const composition = await selectComposition({ serveUrl, id: process.env.COMP || "Video", browserExecutable });
 for (const fr of process.argv.slice(2).map(Number)) {
   await renderStill({ serveUrl, composition, frame: fr, output: path.join(root, "out/stills", `${process.env.COMP || "Video"}-${String(fr).padStart(4, "0")}.png`), browserExecutable });

@@ -1,35 +1,134 @@
+import {
+  VideoDorCabecaHud,
+  CapaDorCabecaHud,
+  DURATION_DOR_CABECA_HUD,
+} from "./dorCabecaHud/Video";
+import {
+  VideoLosartanaAineHud,
+  CapaLosartanaAineHud,
+  DURATION_LOSARTANA_AINE_HUD,
+} from "./losartanaAineHud/Video";
+import {
+  VideoBrasilAntes1500,
+  CapaBrasilAntes1500,
+  DURACAO_BRASIL1500,
+} from "./brasilAntes1500/Video";
+import {
+  VideoBrasilAntes1500B,
+  CapaBrasilAntes1500B,
+  DURACAO_BRASIL1500B,
+} from "./brasilAntes1500B/Video";
 import { CapaMeiaVida } from "./papelMeiaVida/Capa";
-import { VideoMeiaVidaCompleto, DURATION_MEIAVIDA_COMPLETO } from "./papelMeiaVida/Completo";
-import { VideoPapelMeiaVida, DURATION_PAPEL_MEIAVIDA } from "./papelMeiaVida/Video";
+import {
+  VideoMeiaVidaCompleto,
+  DURATION_MEIAVIDA_COMPLETO,
+} from "./papelMeiaVida/Completo";
+import {
+  VideoPapelMeiaVida,
+  DURATION_PAPEL_MEIAVIDA,
+} from "./papelMeiaVida/Video";
 import { CapaTalidomida } from "./talidomida/Capa";
 import { VideoTalidomida, DURATION_TALIDOMIDA } from "./talidomida/Video";
 import { CapaDissulfiramPixel } from "./dissulfiramPixel/Capa";
-import { VideoDissulfiramPixel, DURATION_DISSULFIRAM_PIXEL } from "./dissulfiramPixel/Video";
-import { VideoAcatisia, VideoAcatisiaVids, VideoAcatisiaEleven, DURATION_ACATISIA } from "./acatisiaFlow/Video";
+import {
+  VideoDissulfiramPixel,
+  DURATION_DISSULFIRAM_PIXEL,
+} from "./dissulfiramPixel/Video";
+import {
+  VideoAcatisia,
+  VideoAcatisiaVids,
+  VideoAcatisiaEleven,
+  DURATION_ACATISIA,
+} from "./acatisiaFlow/Video";
 import { CapaAcatisia } from "./acatisiaFlow/Capa";
-import { VideoMetforminaB12, CapaMetforminaB12, DURATION_METFORMINA_B12 } from "./metforminaB12/Video";
-import { VideoElixirCorpo, CapaElixirCorpo, DURATION_ELIXIR_CORPO } from "./elixirCorpo/Video";
+import {
+  VideoMetforminaB12,
+  CapaMetforminaB12,
+  DURATION_METFORMINA_B12,
+} from "./metforminaB12/Video";
+import {
+  VideoElixirCorpo,
+  CapaElixirCorpo,
+  DURATION_ELIXIR_CORPO,
+} from "./elixirCorpo/Video";
 import { VideoCriancaB4, DURATION_CRIANCA_B4 } from "./criancaB4/Video";
-import { VideoCodeinaPrevia, VideoCodeina, CapaCodeina, DURATION_CODEINA_PREVIA } from "./codeinaMolecula/Video";
-import { CodeinaEstilo, DURATION_CODEINA_ESTILO } from "./codeinaMolecula/Estilo";
-import { VideoCanetaVoltou, DURATION_CANETA_VOLTOU, CapaCanetaVoltou } from "./canetaVoltou/Video";
+import {
+  VideoCodeinaPrevia,
+  VideoCodeina,
+  CapaCodeina,
+  DURATION_CODEINA_PREVIA,
+} from "./codeinaMolecula/Video";
+import {
+  CodeinaEstilo,
+  DURATION_CODEINA_ESTILO,
+} from "./codeinaMolecula/Estilo";
+import {
+  VideoCanetaVoltou,
+  DURATION_CANETA_VOLTOU,
+  CapaCanetaVoltou,
+} from "./canetaVoltou/Video";
 import { Modelo10Demo, DURATION_MODELO10_DEMO } from "./modelo10/Demo";
 import { VideoMedula, DURATION_MEDULA, CapaMedula } from "./medulaFlow/Video";
-import { VideoOndansetronaPrevia, DURATION_ONDANSETRONA_PREVIA, VideoOndansetrona, DURATION_ONDANSETRONA, CapaOndansetrona } from "./ondansetronaFlow/Video";
-import { TesteFarmaciaPeeps, DURATION_PEEPS } from "./toonflow/TesteFarmaciaPeeps";
-import { TesteFarmaciaRough, DURATION_TOON_ROUGH } from "./toonflow/TesteFarmaciaRough";
-import { TesteFarmaciaToon, DURATION_TOON_TESTE } from "./toonflow/TesteFarmacia";
-import { EstiloEtiquetasDemo, DURATION_ETIQUETAS_DEMO } from "./estiloEtiquetas/Demo";
-import { VideoInsulinaAplicacao, CapaInsulinaAplicacao, DURATION_INSULINA as DURATION_INS_APLIC } from "./insulinaAplicacao/Video";
+import { VideoPedagio, DURATION_PEDAGIO } from "./pedagio/Video";
+import { VideoPalmeiras, DURATION_PALMEIRAS } from "./palmeiras/Video";
+import {
+  VideoPalmeirasToluca,
+  CapaPalmeirasToluca,
+  DURACAO_PALMEIRAS_TOLUCA,
+} from "./palmeirasToluca/Video";
+import {
+  VideoOndansetronaPrevia,
+  DURATION_ONDANSETRONA_PREVIA,
+  VideoOndansetrona,
+  DURATION_ONDANSETRONA,
+  CapaOndansetrona,
+} from "./ondansetronaFlow/Video";
+import {
+  TesteFarmaciaPeeps,
+  DURATION_PEEPS,
+} from "./toonflow/TesteFarmaciaPeeps";
+import {
+  TesteFarmaciaRough,
+  DURATION_TOON_ROUGH,
+} from "./toonflow/TesteFarmaciaRough";
+import {
+  TesteFarmaciaToon,
+  DURATION_TOON_TESTE,
+} from "./toonflow/TesteFarmacia";
+import {
+  EstiloEtiquetasDemo,
+  DURATION_ETIQUETAS_DEMO,
+} from "./estiloEtiquetas/Demo";
+import {
+  VideoInsulinaAplicacao,
+  CapaInsulinaAplicacao,
+  DURATION_INSULINA as DURATION_INS_APLIC,
+} from "./insulinaAplicacao/Video";
 import React from "react";
-import { VideoLei8080 as VideoLei8080Verde, DURATION as DURATION_LEI8080V } from "./lei8080Verde/Video";
+import {
+  VideoLei8080 as VideoLei8080Verde,
+  DURATION as DURATION_LEI8080V,
+} from "./lei8080Verde/Video";
 import { CapaLei8080Ep2Verde } from "./lei8080Verde/CapaEp2";
 import { CapaLei8080Ep3Verde } from "./lei8080Verde/CapaEp3";
-import { VideoLei8080Ep2, DURATION as DURATION_LEI8080E2 } from "./lei8080Ep2/Video";
-import { VideoLei8080Ep3, DURATION as DURATION_LEI8080E3 } from "./lei8080Ep3/Video";
+import {
+  VideoLei8080Ep2,
+  DURATION as DURATION_LEI8080E2,
+} from "./lei8080Ep2/Video";
+import {
+  VideoLei8080Ep3,
+  DURATION as DURATION_LEI8080E3,
+} from "./lei8080Ep3/Video";
 import { CapaLei8080Ep1Verde } from "./lei8080Verde/Capa";
-import { VideoRosuvastatina, CapaRosuvastatina, DURATION_ROSUVA } from "./rosuvastatina/Video";
-import { VideoGravidezPixel, DURATION_GRAVIDEZ_PIXEL } from "./gravidezPixel/Video";
+import {
+  VideoRosuvastatina,
+  CapaRosuvastatina,
+  DURATION_ROSUVA,
+} from "./rosuvastatina/Video";
+import {
+  VideoGravidezPixel,
+  DURATION_GRAVIDEZ_PIXEL,
+} from "./gravidezPixel/Video";
 import { Composition } from "remotion";
 import { DURATION, FPS } from "./config";
 import { Video } from "./Video";
@@ -173,9 +272,21 @@ import {
 } from "./pressaoParar/Video";
 import { VideoFps, CapaFps, DURATION_FPS } from "./fps/Video";
 import { VideoRessaca, CapaRessaca, DURATION_RESSACA } from "./ressaca/Video";
-import { VideoDengueElNino, CapaDengueElNino, DURATION_DENGUE_ELNINO } from "./dengueElNino/Video";
-import { VideoAdrenalina, CapaAdrenalina, DURATION_ADRENALINA } from "./adrenalina/Video";
-import { VideoIbuprofeno, DURATION_IBUPROFENO, CapaIbuprofeno } from "./ibuprofeno/Video";
+import {
+  VideoDengueElNino,
+  CapaDengueElNino,
+  DURATION_DENGUE_ELNINO,
+} from "./dengueElNino/Video";
+import {
+  VideoAdrenalina,
+  CapaAdrenalina,
+  DURATION_ADRENALINA,
+} from "./adrenalina/Video";
+import {
+  VideoIbuprofeno,
+  DURATION_IBUPROFENO,
+  CapaIbuprofeno,
+} from "./ibuprofeno/Video";
 import { VideoColirio, DURATION_COLIRIO, CapaColirio } from "./colirio/Video";
 import {
   VideoInsulinaFlow,
@@ -315,44 +426,162 @@ import {
   CapaTirzepatidaParaguai,
   DURATION as DUR_TIRZ_PY,
 } from "./tirzepatidaParaguai/Video";
-import { VideoCaminhoRemedio, DURATION as DUR_CAMINHO } from "./caminhoRemedio/Video";
+import {
+  VideoCaminhoRemedio,
+  DURATION as DUR_CAMINHO,
+} from "./caminhoRemedio/Video";
 import { AvatarHistorico } from "./hqTeste/Avatar";
-import { VideoVampiro007, DURATION as DUR_VAMPIRO007 } from "./vampiro007/Video";
+import {
+  VideoVampiro007,
+  DURATION as DUR_VAMPIRO007,
+} from "./vampiro007/Video";
 import { VideoDossie007, DURATION as DUR_DOSSIE007 } from "./dossie007/Video";
-import { VideoCanudos, CapaCanudos, DURACAO_CANUDOS } from "./canudosDossie/Video";
-import { VideoEtDossie, CapaEtDossie, DURACAO_ET_DOSSIE } from "./etDossie/Video";
-import { VideoDossie007Completo, DURATION_COMPLETO as DUR_DOSSIE_COMPLETO, CapaDossie007 } from "./dossie007/Completo";
+import {
+  VideoCanudos,
+  CapaCanudos,
+  DURACAO_CANUDOS,
+} from "./canudosDossie/Video";
+import {
+  VideoEtDossie,
+  CapaEtDossie,
+  DURACAO_ET_DOSSIE,
+} from "./etDossie/Video";
+import {
+  VideoDossie007Completo,
+  DURATION_COMPLETO as DUR_DOSSIE_COMPLETO,
+  CapaDossie007,
+} from "./dossie007/Completo";
 import { VoxNvidiaTeste, DURACAO_VOX } from "./voxNvidia/Teste";
 import { VideoVoxNvidia, DURACAO_VOX_COMPLETO } from "./voxNvidia/Completo";
 import { VideoNeymarTigrinha, DURACAO_NEYMAR } from "./voxNeymar/Video";
 import { VideoDolarAtaque, DURACAO_DOLAR } from "./voxDolar/Video";
-import { VideoNvidiaVolta, CapaNvidiaVolta, DURACAO_NVIDIA_VOLTA } from "./voxNvidiaVolta/Video";
-import { VideoWhatsappSom, CapaWhatsappSom, DURACAO_WHATSAPP_SOM } from "./voxWhatsappSom/Video";
-import { VideoTrabuco, CapaTrabuco, DURACAO_TRABUCO } from "./trabucoFazenda/Video";
+import {
+  VideoNvidiaVolta,
+  CapaNvidiaVolta,
+  DURACAO_NVIDIA_VOLTA,
+} from "./voxNvidiaVolta/Video";
+import {
+  VideoWhatsappSom,
+  CapaWhatsappSom,
+  DURACAO_WHATSAPP_SOM,
+} from "./voxWhatsappSom/Video";
+import {
+  VideoTrabuco,
+  CapaTrabuco,
+  DURACAO_TRABUCO,
+} from "./trabucoFazenda/Video";
 import { VideoGarra, CapaGarra, DURACAO_GARRA } from "./maquinaGarra/Video";
-import { VideoDistritosJV, CapaDistritosJV, DURACAO_DISTRITOS } from "./distritosJV/Video";
+import {
+  VideoDistritosJV,
+  CapaDistritosJV,
+  DURACAO_DISTRITOS,
+} from "./distritosJV/Video";
 import { VideoBope, CapaBope, DURACAO_BOPE } from "./bopeNiveis/Video";
-import { VideoFechadura, CapaFechadura, DURACAO_FECHADURA } from "./fechadura/Video";
-import { VideoElevador, CapaElevador, DURACAO_ELEVADOR } from "./elevador/Video";
-import { VideoMicroondas, CapaMicroondas, DURACAO_MICROONDAS } from "./microondas/Video";
-import { VideoAlckmin, CapaAlckmin, DURACAO_ALCKMIN } from "./alckminSeguranca/Video";
-import { VideoBrasileirao, CapaBrasileirao, DURACAO_BRASILEIRAO } from "./brasileirao2026/Video";
-import { VideoCopaBrasil, CapaCopaBrasil, DURACAO_COPA_BRASIL } from "./copaBrasil2026/Video";
-import { VideoPanemShort, CapaPanemShort, DURACAO_PANEM_SHORT } from "./panemShort/Video";
+import {
+  VideoFechadura,
+  CapaFechadura,
+  DURACAO_FECHADURA,
+} from "./fechadura/Video";
+import {
+  VideoElevador,
+  CapaElevador,
+  DURACAO_ELEVADOR,
+} from "./elevador/Video";
+import {
+  VideoMicroondas,
+  CapaMicroondas,
+  DURACAO_MICROONDAS,
+} from "./microondas/Video";
+import {
+  VideoAlckmin,
+  CapaAlckmin,
+  DURACAO_ALCKMIN,
+} from "./alckminSeguranca/Video";
+import {
+  VideoBrasileirao,
+  CapaBrasileirao,
+  DURACAO_BRASILEIRAO,
+} from "./brasileirao2026/Video";
+import {
+  VideoCopaBrasil,
+  CapaCopaBrasil,
+  DURACAO_COPA_BRASIL,
+} from "./copaBrasil2026/Video";
+import {
+  VideoPanemShort,
+  CapaPanemShort,
+  DURACAO_PANEM_SHORT,
+} from "./panemShort/Video";
 import { VideoEscada, CapaEscada, DURACAO_ESCADA } from "./escadaRolante/Video";
-import { VideoVarginha, CapaVarginha, DURACAO_VARGINHA } from "./voxVarginha/Video";
-import { VideoOuroPreto, CapaOuroPreto, DURACAO_OURO_PRETO } from "./voxOuroPreto/Video";
-import { VideoSensorGlicose, CapaSensorGlicose, DUR_SENSOR, FPS_SENSOR } from "./sensorGlicose/Video";
-import { VideoNoticiaGlp1, CapaNoticiaGlp1, DURATION as DUR_NOTICIA_GLP1 } from "./noticiaGlp1/Video";
-import { VideoNoticiaGlp1Vox, CapaNoticiaGlp1Vox, DUR_GLP1_VOX, FPS_GLP1_VOX } from "./noticiaGlp1Vox/Video";
-import { VideoRdcShort, CapaRdcShort, DURATION_RDC_SHORT } from "./rdcShort/Video";
-import { VideoBonecoCodigo, DURATION_BONECO_CODIGO } from "./bonecoCodigo/Video";
+import {
+  VideoVarginha,
+  CapaVarginha,
+  DURACAO_VARGINHA,
+} from "./voxVarginha/Video";
+import {
+  VideoOuroPreto,
+  CapaOuroPreto,
+  DURACAO_OURO_PRETO,
+} from "./voxOuroPreto/Video";
+import {
+  VideoSensorGlicose,
+  CapaSensorGlicose,
+  DUR_SENSOR,
+  FPS_SENSOR,
+} from "./sensorGlicose/Video";
+import {
+  VideoNoticiaGlp1,
+  CapaNoticiaGlp1,
+  DURATION as DUR_NOTICIA_GLP1,
+} from "./noticiaGlp1/Video";
+import {
+  VideoNoticiaGlp1Vox,
+  CapaNoticiaGlp1Vox,
+  DUR_GLP1_VOX,
+  FPS_GLP1_VOX,
+} from "./noticiaGlp1Vox/Video";
+import {
+  VideoRdcShort,
+  CapaRdcShort,
+  DURATION_RDC_SHORT,
+} from "./rdcShort/Video";
+import {
+  VideoBonecoCodigo,
+  DURATION_BONECO_CODIGO,
+} from "./bonecoCodigo/Video";
 import { VideoHqTeste, DURATION as DUR_HQ_TESTE } from "./hqTeste/Video";
+import {
+  VideoMaioridadeModelo,
+  DURACAO_MAIORIDADE_MODELO,
+} from "./maioridadeModelo/Video";
+import { VideoMaioridade, CapaMaioridade } from "./maioridade/Video";
+import { DUR as DUR_MAIORIDADE } from "./maioridade/tempos";
 export const RemotionRoot: React.FC = () => (
   <>
-      <Composition id="CapaMeiaVida" component={CapaMeiaVida} durationInFrames={60} fps={30} width={1080} height={1920} />
-      <Composition id="MeiaVidaPapel" component={VideoMeiaVidaCompleto} durationInFrames={DURATION_MEIAVIDA_COMPLETO} fps={30} width={1080} height={1920} />
-      <Composition id="PapelMeiaVida" component={VideoPapelMeiaVida} durationInFrames={DURATION_PAPEL_MEIAVIDA} fps={30} width={1080} height={1920} />
+    <Composition
+      id="CapaMeiaVida"
+      component={CapaMeiaVida}
+      durationInFrames={60}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="MeiaVidaPapel"
+      component={VideoMeiaVidaCompleto}
+      durationInFrames={DURATION_MEIAVIDA_COMPLETO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="PapelMeiaVida"
+      component={VideoPapelMeiaVida}
+      durationInFrames={DURATION_PAPEL_MEIAVIDA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
     <Composition
       id="Video"
       component={Video}
@@ -1115,24 +1344,183 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-    <Composition id="CapaOndansetrona" component={CapaOndansetrona} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="CodeinaEstilo" component={CodeinaEstilo} durationInFrames={DURATION_CODEINA_ESTILO} fps={30} width={1080} height={1920} />
-    <Composition id="CodeinaPrevia" component={VideoCodeinaPrevia} durationInFrames={DURATION_CODEINA_PREVIA} fps={30} width={1080} height={1920} />
-    <Composition id="Codeina" component={VideoCodeina} durationInFrames={DURATION_CODEINA_PREVIA} fps={30} width={1080} height={1920} />
-    <Composition id="CapaCodeina" component={CapaCodeina} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="MetforminaB12" component={VideoMetforminaB12} durationInFrames={DURATION_METFORMINA_B12} fps={30} width={1080} height={1920} />
-    <Composition id="CapaMetforminaB12" component={CapaMetforminaB12} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="ElixirCorpo" component={VideoElixirCorpo} durationInFrames={DURATION_ELIXIR_CORPO} fps={30} width={1080} height={1920} />
-    <Composition id="CapaElixirCorpo" component={CapaElixirCorpo} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="CriancaB4" component={VideoCriancaB4} durationInFrames={DURATION_CRIANCA_B4} fps={30} width={1080} height={1920} />
-    <Composition id="Acatisia" component={VideoAcatisia} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
-    <Composition id="AcatisiaVids" component={VideoAcatisiaVids} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
-    <Composition id="CapaDissulfiramPixel" component={CapaDissulfiramPixel} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="DissulfiramPixel" component={VideoDissulfiramPixel} durationInFrames={DURATION_DISSULFIRAM_PIXEL} fps={30} width={1080} height={1920} />
-    <Composition id="AcatisiaEleven" component={VideoAcatisiaEleven} durationInFrames={DURATION_ACATISIA} fps={30} width={1080} height={1920} />
-    <Composition id="CapaAcatisia" component={CapaAcatisia} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="CapaMedula" component={CapaMedula} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="Medula" component={VideoMedula} durationInFrames={DURATION_MEDULA} fps={30} width={1080} height={1920} />
+    <Composition
+      id="CapaOndansetrona"
+      component={CapaOndansetrona}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CodeinaEstilo"
+      component={CodeinaEstilo}
+      durationInFrames={DURATION_CODEINA_ESTILO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CodeinaPrevia"
+      component={VideoCodeinaPrevia}
+      durationInFrames={DURATION_CODEINA_PREVIA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Codeina"
+      component={VideoCodeina}
+      durationInFrames={DURATION_CODEINA_PREVIA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaCodeina"
+      component={CapaCodeina}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="MetforminaB12"
+      component={VideoMetforminaB12}
+      durationInFrames={DURATION_METFORMINA_B12}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaMetforminaB12"
+      component={CapaMetforminaB12}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ElixirCorpo"
+      component={VideoElixirCorpo}
+      durationInFrames={DURATION_ELIXIR_CORPO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaElixirCorpo"
+      component={CapaElixirCorpo}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CriancaB4"
+      component={VideoCriancaB4}
+      durationInFrames={DURATION_CRIANCA_B4}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Acatisia"
+      component={VideoAcatisia}
+      durationInFrames={DURATION_ACATISIA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="AcatisiaVids"
+      component={VideoAcatisiaVids}
+      durationInFrames={DURATION_ACATISIA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaDissulfiramPixel"
+      component={CapaDissulfiramPixel}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="DissulfiramPixel"
+      component={VideoDissulfiramPixel}
+      durationInFrames={DURATION_DISSULFIRAM_PIXEL}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="AcatisiaEleven"
+      component={VideoAcatisiaEleven}
+      durationInFrames={DURATION_ACATISIA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaAcatisia"
+      component={CapaAcatisia}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaMedula"
+      component={CapaMedula}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="PalmeirasToluca"
+      component={VideoPalmeirasToluca}
+      durationInFrames={DURACAO_PALMEIRAS_TOLUCA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: true }}
+    />
+    <Composition
+      id="CapaPalmeirasToluca"
+      component={CapaPalmeirasToluca}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Palmeiras"
+      component={VideoPalmeiras}
+      durationInFrames={DURATION_PALMEIRAS}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Pedagio"
+      component={VideoPedagio}
+      durationInFrames={DURATION_PEDAGIO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Medula"
+      component={VideoMedula}
+      durationInFrames={DURATION_MEDULA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
     <Composition
       id="Ondansetrona"
       component={VideoOndansetrona}
@@ -1845,67 +2233,605 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-      <Composition id="Fps" component={VideoFps} durationInFrames={DURATION_FPS} fps={30} width={1080} height={1920} />
-      <Composition id="FpsCapa" component={CapaFps} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="DengueElNino" component={VideoDengueElNino} durationInFrames={DURATION_DENGUE_ELNINO} fps={30} width={1080} height={1920} />
-      <Composition id="IbuprofenoCapa" component={CapaIbuprofeno} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="ColirioCapa" component={CapaColirio} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="DengueElNinoCapa" component={CapaDengueElNino} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="CaminhoRemedio" component={VideoCaminhoRemedio} durationInFrames={DUR_CAMINHO} fps={30} width={1080} height={1920} />
-      <Composition id="HqTeste" component={VideoHqTeste} durationInFrames={DUR_HQ_TESTE} fps={30} width={1080} height={1920} />
-      <Composition id="HistoricoAvatar" component={AvatarHistorico} durationInFrames={1} fps={30} width={1080} height={1080} />
-      <Composition id="Vampiro007" component={VideoVampiro007} durationInFrames={DUR_VAMPIRO007} fps={30} width={1080} height={1920} />
-      <Composition id="Dossie007" component={VideoDossie007} durationInFrames={DUR_DOSSIE007} fps={30} width={1080} height={1920} />
-      <Composition id="Canudos" component={VideoCanudos} durationInFrames={DURACAO_CANUDOS} fps={30} width={1920} height={1080} />
-      <Composition id="CanudosCapa" component={CapaCanudos} durationInFrames={1} fps={30} width={1280} height={720} />
-      <Composition id="EtDossie" component={VideoEtDossie} durationInFrames={DURACAO_ET_DOSSIE} fps={30} width={1920} height={1080} />
-      <Composition id="EtDossieCapa" component={CapaEtDossie} durationInFrames={1} fps={30} width={1280} height={720} />
-      <Composition id="Dossie007Completo" component={VideoDossie007Completo} durationInFrames={DUR_DOSSIE_COMPLETO} fps={30} width={1080} height={1920} />
-      <Composition id="Dossie007Capa" component={CapaDossie007} durationInFrames={120} fps={30} width={1080} height={1920} />
-      <Composition id="VoxNvidiaTeste" component={VoxNvidiaTeste} durationInFrames={DURACAO_VOX} fps={30} width={1080} height={1920} />
-      <Composition id="VoxNvidia" component={VideoVoxNvidia} durationInFrames={DURACAO_VOX_COMPLETO} fps={30} width={1080} height={1920} />
-      <Composition id="NeymarTigrinha" component={VideoNeymarTigrinha} durationInFrames={DURACAO_NEYMAR} fps={30} width={1080} height={1920} />
-      <Composition id="OuroPreto" component={VideoOuroPreto} durationInFrames={DURACAO_OURO_PRETO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaOuroPreto" component={CapaOuroPreto} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="EtVarginha" component={VideoVarginha} durationInFrames={DURACAO_VARGINHA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaEtVarginha" component={CapaVarginha} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="NvidiaVolta" component={VideoNvidiaVolta} durationInFrames={DURACAO_NVIDIA_VOLTA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaNvidiaVolta" component={CapaNvidiaVolta} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="WhatsappSom" component={VideoWhatsappSom} durationInFrames={DURACAO_WHATSAPP_SOM} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaWhatsappSom" component={CapaWhatsappSom} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Trabuco" component={VideoTrabuco} durationInFrames={DURACAO_TRABUCO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaTrabuco" component={CapaTrabuco} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Garra" component={VideoGarra} durationInFrames={DURACAO_GARRA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaGarra" component={CapaGarra} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="BopeNiveis" component={VideoBope} durationInFrames={DURACAO_BOPE} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaBope" component={CapaBope} durationInFrames={1} fps={30} width={1280} height={720} />
-      <Composition id="DistritosJV" component={VideoDistritosJV} durationInFrames={DURACAO_DISTRITOS} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaDistritosJV" component={CapaDistritosJV} durationInFrames={1} fps={30} width={1280} height={720} />
-      <Composition id="Fechadura" component={VideoFechadura} durationInFrames={DURACAO_FECHADURA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaFechadura" component={CapaFechadura} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Elevador" component={VideoElevador} durationInFrames={DURACAO_ELEVADOR} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaElevador" component={CapaElevador} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Microondas" component={VideoMicroondas} durationInFrames={DURACAO_MICROONDAS} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaMicroondas" component={CapaMicroondas} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Alckmin" component={VideoAlckmin} durationInFrames={DURACAO_ALCKMIN} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaAlckmin" component={CapaAlckmin} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Brasileirao2026" component={VideoBrasileirao} durationInFrames={DURACAO_BRASILEIRAO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaBrasileirao2026" component={CapaBrasileirao} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="CopaBrasil2026" component={VideoCopaBrasil} durationInFrames={DURACAO_COPA_BRASIL} fps={30} width={1080} height={1920} defaultProps={{ semAudio: true }} />
-      <Composition id="CapaCopaBrasil2026" component={CapaCopaBrasil} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="PanemShort" component={VideoPanemShort} durationInFrames={DURACAO_PANEM_SHORT} fps={30} width={1080} height={1920} />
-      <Composition id="CapaPanemShort" component={CapaPanemShort} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="EscadaRolante" component={VideoEscada} durationInFrames={DURACAO_ESCADA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaEscadaRolante" component={CapaEscada} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="DolarAtaque" component={VideoDolarAtaque} durationInFrames={DURACAO_DOLAR} fps={30} width={1080} height={1920} />
-      <Composition id="SensorGlicose" component={VideoSensorGlicose} durationInFrames={DUR_SENSOR} fps={FPS_SENSOR} width={1080} height={1920} />
-      <Composition id="CapaSensorGlicose" component={CapaSensorGlicose} durationInFrames={1} fps={24} width={1080} height={1920} />
-      <Composition id="NoticiaGlp1" component={VideoNoticiaGlp1} durationInFrames={DUR_NOTICIA_GLP1} fps={30} width={1080} height={1920} />
-      <Composition id="CapaNoticiaGlp1" component={CapaNoticiaGlp1} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="NoticiaGlp1Vox" component={VideoNoticiaGlp1Vox} durationInFrames={DUR_GLP1_VOX} fps={FPS_GLP1_VOX} width={1080} height={1920} />
-      <Composition id="CapaNoticiaGlp1Vox" component={CapaNoticiaGlp1Vox} durationInFrames={1} fps={24} width={1080} height={1920} />
-      <Composition id="GravidezPixel" component={VideoGravidezPixel} durationInFrames={DURATION_GRAVIDEZ_PIXEL} fps={30} width={1080} height={1920} />
-      <Composition id="Rosuvastatina" component={VideoRosuvastatina} durationInFrames={DURATION_ROSUVA} fps={30} width={1080} height={1920} />
-      <Composition id="RosuvastatinaCapa" component={CapaRosuvastatina} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition
+      id="Fps"
+      component={VideoFps}
+      durationInFrames={DURATION_FPS}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="FpsCapa"
+      component={CapaFps}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="DengueElNino"
+      component={VideoDengueElNino}
+      durationInFrames={DURATION_DENGUE_ELNINO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="IbuprofenoCapa"
+      component={CapaIbuprofeno}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ColirioCapa"
+      component={CapaColirio}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="DengueElNinoCapa"
+      component={CapaDengueElNino}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CaminhoRemedio"
+      component={VideoCaminhoRemedio}
+      durationInFrames={DUR_CAMINHO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="HqTeste"
+      component={VideoHqTeste}
+      durationInFrames={DUR_HQ_TESTE}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="HistoricoAvatar"
+      component={AvatarHistorico}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1080}
+    />
+    <Composition
+      id="Vampiro007"
+      component={VideoVampiro007}
+      durationInFrames={DUR_VAMPIRO007}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Dossie007"
+      component={VideoDossie007}
+      durationInFrames={DUR_DOSSIE007}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Canudos"
+      component={VideoCanudos}
+      durationInFrames={DURACAO_CANUDOS}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="CanudosCapa"
+      component={CapaCanudos}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="BrasilAntes1500B"
+      component={VideoBrasilAntes1500B}
+      durationInFrames={DURACAO_BRASIL1500B}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="BrasilAntes1500BCapa"
+      component={CapaBrasilAntes1500B}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="EtDossie"
+      component={VideoEtDossie}
+      durationInFrames={DURACAO_ET_DOSSIE}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="EtDossieCapa"
+      component={CapaEtDossie}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="Dossie007Completo"
+      component={VideoDossie007Completo}
+      durationInFrames={DUR_DOSSIE_COMPLETO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Dossie007Capa"
+      component={CapaDossie007}
+      durationInFrames={120}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="VoxNvidiaTeste"
+      component={VoxNvidiaTeste}
+      durationInFrames={DURACAO_VOX}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="VoxNvidia"
+      component={VideoVoxNvidia}
+      durationInFrames={DURACAO_VOX_COMPLETO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="NeymarTigrinha"
+      component={VideoNeymarTigrinha}
+      durationInFrames={DURACAO_NEYMAR}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="OuroPreto"
+      component={VideoOuroPreto}
+      durationInFrames={DURACAO_OURO_PRETO}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaOuroPreto"
+      component={CapaOuroPreto}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="EtVarginha"
+      component={VideoVarginha}
+      durationInFrames={DURACAO_VARGINHA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaEtVarginha"
+      component={CapaVarginha}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="NvidiaVolta"
+      component={VideoNvidiaVolta}
+      durationInFrames={DURACAO_NVIDIA_VOLTA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaNvidiaVolta"
+      component={CapaNvidiaVolta}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="WhatsappSom"
+      component={VideoWhatsappSom}
+      durationInFrames={DURACAO_WHATSAPP_SOM}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaWhatsappSom"
+      component={CapaWhatsappSom}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Trabuco"
+      component={VideoTrabuco}
+      durationInFrames={DURACAO_TRABUCO}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaTrabuco"
+      component={CapaTrabuco}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Garra"
+      component={VideoGarra}
+      durationInFrames={DURACAO_GARRA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaGarra"
+      component={CapaGarra}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="BopeNiveis"
+      component={VideoBope}
+      durationInFrames={DURACAO_BOPE}
+      fps={30}
+      width={1920}
+      height={1080}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaBope"
+      component={CapaBope}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="DistritosJV"
+      component={VideoDistritosJV}
+      durationInFrames={DURACAO_DISTRITOS}
+      fps={30}
+      width={1920}
+      height={1080}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaDistritosJV"
+      component={CapaDistritosJV}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="Fechadura"
+      component={VideoFechadura}
+      durationInFrames={DURACAO_FECHADURA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaFechadura"
+      component={CapaFechadura}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Elevador"
+      component={VideoElevador}
+      durationInFrames={DURACAO_ELEVADOR}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaElevador"
+      component={CapaElevador}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Microondas"
+      component={VideoMicroondas}
+      durationInFrames={DURACAO_MICROONDAS}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaMicroondas"
+      component={CapaMicroondas}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Alckmin"
+      component={VideoAlckmin}
+      durationInFrames={DURACAO_ALCKMIN}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaAlckmin"
+      component={CapaAlckmin}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Brasileirao2026"
+      component={VideoBrasileirao}
+      durationInFrames={DURACAO_BRASILEIRAO}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaBrasileirao2026"
+      component={CapaBrasileirao}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CopaBrasil2026"
+      component={VideoCopaBrasil}
+      durationInFrames={DURACAO_COPA_BRASIL}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: true }}
+    />
+    <Composition
+      id="CapaCopaBrasil2026"
+      component={CapaCopaBrasil}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="PanemShort"
+      component={VideoPanemShort}
+      durationInFrames={DURACAO_PANEM_SHORT}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaPanemShort"
+      component={CapaPanemShort}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="EscadaRolante"
+      component={VideoEscada}
+      durationInFrames={DURACAO_ESCADA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaEscadaRolante"
+      component={CapaEscada}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="DolarAtaque"
+      component={VideoDolarAtaque}
+      durationInFrames={DURACAO_DOLAR}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="SensorGlicose"
+      component={VideoSensorGlicose}
+      durationInFrames={DUR_SENSOR}
+      fps={FPS_SENSOR}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaSensorGlicose"
+      component={CapaSensorGlicose}
+      durationInFrames={1}
+      fps={24}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="NoticiaGlp1"
+      component={VideoNoticiaGlp1}
+      durationInFrames={DUR_NOTICIA_GLP1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaNoticiaGlp1"
+      component={CapaNoticiaGlp1}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="NoticiaGlp1Vox"
+      component={VideoNoticiaGlp1Vox}
+      durationInFrames={DUR_GLP1_VOX}
+      fps={FPS_GLP1_VOX}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaNoticiaGlp1Vox"
+      component={CapaNoticiaGlp1Vox}
+      durationInFrames={1}
+      fps={24}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="GravidezPixel"
+      component={VideoGravidezPixel}
+      durationInFrames={DURATION_GRAVIDEZ_PIXEL}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Rosuvastatina"
+      component={VideoRosuvastatina}
+      durationInFrames={DURATION_ROSUVA}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="RosuvastatinaCapa"
+      component={CapaRosuvastatina}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="MaioridadeModelo"
+      component={VideoMaioridadeModelo}
+      durationInFrames={DURACAO_MAIORIDADE_MODELO}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Maioridade"
+      component={VideoMaioridade}
+      durationInFrames={DUR_MAIORIDADE}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaMaioridade"
+      component={CapaMaioridade}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="BrasilAntes1500"
+      component={VideoBrasilAntes1500}
+      durationInFrames={DURACAO_BRASIL1500}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="BrasilAntes1500Capa"
+      component={CapaBrasilAntes1500}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="LosartanaAineHud"
+      component={VideoLosartanaAineHud}
+      durationInFrames={DURATION_LOSARTANA_AINE_HUD}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaLosartanaAineHud"
+      component={CapaLosartanaAineHud}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="DorCabecaHud"
+      component={VideoDorCabecaHud}
+      durationInFrames={DURATION_DOR_CABECA_HUD}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaDorCabecaHud"
+      component={CapaDorCabecaHud}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
   </>
 );

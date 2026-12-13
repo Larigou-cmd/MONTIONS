@@ -1,74 +1,59 @@
 # 103 — Laxante todo dia: seu cólon pode estar desistindo
 
-Modelo 12 · HUD Neon · Short vertical 1080×1920
-
-## Título
-Laxante todo dia: seu cólon pode estar "desistindo"
+Modelo 12 · HUD Neon · Short vertical 1080×1920 · ~108 s
+Textos reescritos em 13/12/2026 para bater com a narração (cólon catártico, dependência, água e eletrólitos, como reduzir).
 
 ## YouTube
-**Título:** Laxante todo dia: seu cólon pode estar desistindo | Laxante formador, estimulante ou osmótico?
+**Título:** Laxante todo dia faz mal? Seu cólon pode estar desistindo
 
 **Descrição:**
-Você usa laxante todo dia? Seu cólon pode estar "desistindo" de funcionar sozinho.
+Laxante todo dia faz mal? Usar laxante estimulante todos os dias pode deixar o intestino preguiçoso: o cólon para de contrair sozinho e a pessoa fica dependente. Isso tem nome: cólon catártico.
 
-Neste vídeo, explico os três tipos de laxante — formador (esponja natural), estimulante (peristaltismo) e osmótico — e por que usar o tipo errado pode piorar o problema.
+Neste vídeo:
+• por que o intestino para de funcionar sem o laxante
+• o que é cólon catártico e o ciclo da dependência
+• como o uso diário rouba água e eletrólitos (desidratação, fraqueza muscular e até arritmia)
+• como sair do ciclo: reduzir aos poucos, com o médico ou o farmacêutico, com mais fibras, água e movimento
 
-⚠️ Cólon catártico: o que é, como acontece e como evitar.
-
-💡 Dica: se usar formador, beba muita água.
+Não pare o laxante de uma vez por conta própria. Consulte um profissional de saúde para orientações.
 
 Me siga para mais dicas de farmacologia e curiosidades sobre a área.
 
-Consulte um profissional de saúde para orientações.
-
-#laxante #intestino #colon #saudedigestiva #farmacologia
+#laxante #intestinopreso #prisaodeventre #saudeintestinal #farmacologia
 
 ---
 
 ## Instagram
-⚠️ Laxante todo dia pode deixar seu intestino "preguiçoso"
+Laxante todo dia faz mal? 🚨 Seu cólon pode estar desistindo.
 
-O cólon tem memória muscular. Quando você usa laxante todo dia, ele para de funcionar sozinho — isso se chama cólon catártico.
+Quem usa laxante estimulante todos os dias pode ficar com o intestino preguiçoso: o cólon para de contrair sozinho e sem o laxante nada funciona. Isso se chama cólon catártico, e é um ciclo: quanto mais laxante, mais preguiçoso o intestino fica.
 
-Os três tipos de laxante:
-• Formador: esponja natural, absorve água e forma volume
-• Estimulante: ativa os movimentos peristálticos, mais rápido
-• Osmótico: retém água no intestino
+E tem mais: o uso diário rouba água e eletrólitos do corpo, causando desidratação, fraqueza muscular e até arritmia.
 
-O perigo está em usar o tipo errado por tempo prolongado. A solução? Reduzir aos poucos, com acompanhamento médico, e devolver o trabalho ao intestino: mais fibras, mais água, mais movimento.
+Como sair do ciclo:
+✅ não parar de uma vez
+✅ reduzir aos poucos, com o médico ou o farmacêutico
+✅ mais fibras, mais água e mais movimento
 
-Me siga para mais dicas de farmacologia e curiosidades sobre a área.
+O cólon é um músculo: precisa ser treinado, não substituído.
 
 Consulte um profissional de saúde para orientações.
 
-#laxante #intestino #colon #saudedigestiva #farmacologia
+#laxante #intestinopreso #prisaodeventre #saudeintestinal #farmacologia
 
 ---
 
 ## TikTok
-⚠️ Laxante todo dia: seu cólon pode estar desistindo
+Laxante todo dia faz mal? Seu cólon pode estar desistindo 🚨 Usar laxante estimulante todos os dias pode deixar o intestino preguiçoso e dependente (cólon catártico), além de roubar água e eletrólitos do corpo. A saída é reduzir aos poucos, com o médico ou o farmacêutico, e mais fibras, água e movimento. Consulte um profissional de saúde.
 
-Seu intestino tem memória muscular. Quando você usa laxante todo dia, ele para de funcionar sozinho — o que se chama cólon catártico.
-
-Os 3 tipos de laxante:
-• Formador — esponja natural, absorve água
-• Estimulante — ativa peristaltismo, mais rápido
-• Osmótico — retém água no intestino
-
-O perigo é usar o tipo errado por tempo prolongado. A saída? Reduzir aos poucos, com acompanhamento médico, mais fibras, mais água, mais movimento.
-
-#laxante #intestino #colon #saudedigestiva #farmacologia
+#laxante #intestinopreso #prisaodeventre #saudeintestinal #farmacologia
 
 ---
 
 ## Kwai
-⚠️ Laxante todo dia pode deixar seu intestino "preguiçoso"
+Laxante todo dia faz mal? Seu intestino pode ficar preguiçoso 🚨 O uso diário de laxante estimulante pode fazer o cólon parar de contrair sozinho (cólon catártico) e causar desidratação. Não pare de uma vez: reduza aos poucos com o médico ou o farmacêutico, com mais fibras, água e movimento.
 
-O cólon tem memória muscular. Quando você força com laxante todo dia, ele para de funcionar sozinho. Isso se chama cólon catártico.
-
-A solução? Reduzir aos poucos, com acompanhamento, e devolver o trabalho ao intestino: mais fibras, mais água, mais movimento.
-
-#laxante #intestino #colon #saude #farmacia
+#laxante #intestinopreso #prisaodeventre #saude #farmacia
 
 ---
 

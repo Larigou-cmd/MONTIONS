@@ -1,3 +1,4 @@
+import { VideoNiveisSono, CapaNiveisSono, DURACAO_SONO } from "./niveisSono/Video";
 import {
   VideoDorCabecaHud,
   CapaDorCabecaHud,
@@ -2518,7 +2519,9 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-    <Composition id="Supermercado10" component={VideoSupermercado} durationInFrames={DURACAO_SUPER} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
+    <Composition id="NiveisSono" component={VideoNiveisSono} durationInFrames={DURACAO_SONO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+      <Composition id="CapaNiveisSono" component={CapaNiveisSono} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="Supermercado10" component={VideoSupermercado} durationInFrames={DURACAO_SUPER} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
       <Composition id="CapaSupermercado10" component={CapaSupermercado} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="IlhaCobras" component={VideoIlhaCobras} durationInFrames={DURACAO_ILHA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaIlhaCobras" component={CapaIlhaCobras} durationInFrames={1} fps={30} width={1080} height={1920} />

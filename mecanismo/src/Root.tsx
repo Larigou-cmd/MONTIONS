@@ -1,3 +1,4 @@
+import { VideoCaixaNota, CapaCaixaNota, DURACAO_CAIXA } from "./caixaNota/Video";
 import { VideoNiveisSono, CapaNiveisSono, DURACAO_SONO } from "./niveisSono/Video";
 import {
   VideoDorCabecaHud,
@@ -2529,6 +2530,8 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
+    <Composition id="CaixaNota" component={VideoCaixaNota} durationInFrames={DURACAO_CAIXA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+    <Composition id="CapaCaixaNota" component={CapaCaixaNota} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="NiveisSono" component={VideoNiveisSono} durationInFrames={DURACAO_SONO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
       <Composition id="CapaNiveisSono" component={CapaNiveisSono} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="Supermercado10" component={VideoSupermercado} durationInFrames={DURACAO_SUPER} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />

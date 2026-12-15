@@ -1,7 +1,7 @@
 # Começou a tomar alopurinol? Sabe o que ele faz?
 
 Formato: Reels/Shorts/TikTok vertical (1080×1920), cerca de 1 min 20 s. Modelo 1 com a paleta verde nova; 3D só na explicação (cristais de ácido úrico). Feito com prompts/guia_roteiro_tiktok.md. Série "Começou a tomar...".
-Status: aprovado e entregue em 02/11/2026 (Downloads\Videos\videos reels\alopurinol_comecou.mp4); textos em youtube/textos/57_alopurinol_comecou.md.
+Status: aprovado e entregue em 02/11/2026 (Downloads\Videos\1 - Farma.exe\Vídeos prontos\alopurinol_comecou.mp4); textos em youtube/textos/57_alopurinol_comecou.md.
 
 ## Opções de gancho
 A. Começou a tomar alopurinol? Sabe o que ele faz no seu corpo?

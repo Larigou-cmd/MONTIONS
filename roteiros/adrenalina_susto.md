@@ -1,6 +1,6 @@
 # Adrenalina: o hormônio do susto
 
-- **Formato:** curto vertical, ~75 s. Visual de história em quadrinhos antiga (base: `E:\Downloads\Videos\quadrinhos_vruuum.html`).
+- **Formato:** curto vertical, ~75 s. Visual de história em quadrinhos antiga (base: `E:\Downloads\Videos\Estudo e referências\diversos\quadrinhos_vruuum.html`).
 - **Frase final:** a adrenalina que o seu corpo fabrica no susto é a mesma que a emergência usa como remédio.
 - **Frase com surpresa:** o que faz seu coração disparar no susto é remédio de emergência.
 

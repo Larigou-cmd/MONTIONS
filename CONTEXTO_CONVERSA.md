@@ -20,7 +20,7 @@
 4. **Tela final:** "Consulte um profissional de saúde para orientações." Antes dela vem a cena "Me siga para mais dicas de farmacologia e curiosidades sobre a área".
 5. **Entrega:**
    - Mandar o MP4 no chat.
-   - Quando o vídeo estiver realmente finalizado (depois do "aprovado"), salvar uma cópia do MP4 em `E:\Downloads\Videos\videos reels\`, com o nome do tema em português.
+   - Quando o vídeo estiver realmente finalizado (depois do "aprovado"), salvar uma cópia do MP4 em `E:\Downloads\Videos\1 - Farma.exe\Vídeos prontos\`, com o nome do tema em português.
    - Mandar título, descrição e legenda para o YouTube, o TikTok, o Kwai e o Instagram.
    - Lembrar de marcar a voz de IA: no TikTok, "Conteúdo gerado por IA"; no YouTube, "conteúdo alterado ou sintético: Sim"; no Instagram, "Rótulo de IA"; no Kwai, a opção de IA se aparecer.
 6. **Duração:** no máximo **3 minutos** (limite de Shorts e Reels).
@@ -134,7 +134,7 @@
 - Vídeo 79, adrenalina: história em quadrinhos antiga (cores chapadas azul/amarelo/vermelho, retícula, balão estourado com onomatopeia, 12 quadros por segundo). Aprovado de primeira.
 - Tudo desenhado em canvas dentro do Remotion: `mecanismo/src/adrenalina/Video.tsx` (Ids `Adrenalina` e `AdrenalinaCapa`). Página: cabeçalho de gibi, quadrinho principal, legenda em caixa amarela, mascote de capacete espiando embaixo.
 - Atenção: um formatador automático reescreve o `.tsx` depois de salvar; para editar, procurar os trechos de novo antes de trocar.
-- A animação de teste que deu origem ao estilo está em `E:\Downloads\Videos\quadrinhos_vruuum.html`.
+- A animação de teste que deu origem ao estilo está em `E:\Downloads\Videos\Estudo e referências\diversos\quadrinhos_vruuum.html`.
 
 ## Estilo "colagem Vox vertical" (2026-11-18)
 - Vídeo 80, sensor de glicose no braço: recortes de papel com retícula e borda rasgada, letras recortadas de revista, uma cor forte por cena, peças animadas "em 2" (12 desenhos/s a 24 fps). Aprovado de primeira.
@@ -170,10 +170,10 @@
 
 ## Regras de GLP-1 e auditoria do TikTok (`@larigoucmd02`, 29/11/2026)
 - **O que mais traz alcance e seguidores no canal:** 72% dos seguidores têm 45 anos ou mais; os grandes virais (*Sinvastatina* 724 mil views, *Losartana* 42 mil, *Insulina ângulo/local* 11 mil em 3 dias) são movidos por **compartilhamento familiar e salvamento** em remédios de uso contínuo + sintoma ou uso prático. Horário de maior atividade dos seguidores: ~20h.
-- **Regras obrigatórias para vídeos de semaglutida, tirzepatida e GLP-1/GIP no TikTok:** ler SEMPRE a skill `~/.claude/skills/videos-saude-tiktok/SKILL.md` (e o manual em `E:\Downloads\Videos\documentos\Manual_GLP1_TikTok_FarmaExe.md`) antes de roteirizar, ilustrar ou legendar.
+- **Regras obrigatórias para vídeos de semaglutida, tirzepatida e GLP-1/GIP no TikTok:** ler SEMPRE a skill `~/.claude/skills/videos-saude-tiktok/SKILL.md` (e o manual em `E:\Downloads\Videos\1 - Farma.exe\Planejamento\Manual_GLP1_TikTok_FarmaExe.md`) antes de roteirizar, ilustrar ou legendar.
   - Nos recursos do TikTok Studio, foram **aprovados/liberados** os vídeos com foco clínico/sanitário (*Semaglutida em comprimido para obesidade* e *Lotes falsos de Mounjaro — Anvisa*) e **reprovados em definitivo** pela regra *Distúrbios Alimentares, Controle de Peso Perigoso e Imagem Corporal* os vídeos que usaram *"caneta para emagrecer" + perda muscular* ou *lista de alimentos proibidos / que fazem passar mal*.
   - Nunca usar *"caneta para emagrecer"*, listas de *"comidas proibidas / passar mal"*, antes/depois, balança estética, emojis de *junk food* tachados, nem hashtags de dieta (`#emagrecer`, `#canetaemagrecedora`); usar sempre o princípio ativo + contexto clínico (*obesidade*, *diabetes tipo 2*), priorizando diagramas internos do **Modelo 10 (Corpo aceso)**.
 
 ## Modelo 12 · HUD Neon — 1 objeto por frase (12/12/2026)
-- Engenharia reversa do vídeo de referência em `E:\Downloads\Videos\referencias\ref_2026-12-12\ESTILO.md`: fundo azul-petróleo escuro (`#031015`) com estrelas e grade fina, sem título grande no topo, um instrumento/metáfora central por frase em azul-água (`#48dce8`) e verde neon (`#42ffa1`) — radar com mira `[ • ]`, funil, balança que risca o lado perdedor, gráfico com barra disparando + estrela, esquema HUD de órgão, painel monitor com contador e selo dourado —, transição rápida com riscos horizontais e legenda karaokê logo abaixo do objeto (`y≈1155`, 2–3 palavras em caixa alta com 3 cores).
+- Engenharia reversa do vídeo de referência em `E:\Downloads\Videos\Estudo e referências\referencias\ref_2026-12-12\ESTILO.md`: fundo azul-petróleo escuro (`#031015`) com estrelas e grade fina, sem título grande no topo, um instrumento/metáfora central por frase em azul-água (`#48dce8`) e verde neon (`#42ffa1`) — radar com mira `[ • ]`, funil, balança que risca o lado perdedor, gráfico com barra disparando + estrela, esquema HUD de órgão, painel monitor com contador e selo dourado —, transição rápida com riscos horizontais e legenda karaokê logo abaixo do objeto (`y≈1155`, 2–3 palavras em caixa alta com 3 cores).
 - Kit reutilizável em `mecanismo/src/modelo12/kit.tsx` e skill `~/.claude/skills/modelo-hud-neon/SKILL.md`. 1º vídeo montado em prévia: **Losartana + Anti-inflamatório** (`mecanismo/src/losartanaAineHud/Video.tsx`, Ids `LosartanaAineHud` e `CapaLosartanaAineHud`, roteiro `roteiros/losartana_antiinflamatorio_hud.md`).

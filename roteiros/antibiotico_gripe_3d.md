@@ -1,6 +1,6 @@
 # Por que o antibiótico não mata o vírus da gripe (animação 3D)
 
-Segundo episódio do modelo de vídeo longo horizontal (16:9). Clipes realistas gerados no Flow (Omni 1.1 Flash, 720p, 10 s, 16:9, 15 créditos cada) e edição no visual pixel do Modelo 2. A narração é a sua, feita no ElevenLabs depois que o gancho for escolhido. Pasta prevista: `E:\Progamas\MONTIONS\antibiotico_gripe\`. Clipes: `E:\Downloads\Videos\Videos Flow\antibiotico_gripe_flow\`.
+Segundo episódio do modelo de vídeo longo horizontal (16:9). Clipes realistas gerados no Flow (Omni 1.1 Flash, 720p, 10 s, 16:9, 15 créditos cada) e edição no visual pixel do Modelo 2. A narração é a sua, feita no ElevenLabs depois que o gancho for escolhido. Pasta prevista: `E:\Progamas\MONTIONS\antibiotico_gripe\`. Clipes: `E:\Downloads\Videos\1 - Farma.exe\Clipes do Flow\antibiotico_gripe_flow\`.
 
 O roteiro curto antigo (Microscope Story, `antibiotico_gripe_virus.md`) pode virar um Short tirado deste vídeo.
 

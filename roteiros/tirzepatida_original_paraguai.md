@@ -38,7 +38,7 @@ Me siga para mais dicas de farmacologia e curiosidades sobre a área.
 
 ## Modelo e fotos (decidido em 08/11/2026)
 - Modelo 9 (Painel 3D), na variação Fichas Escuro: cada caneta vira uma ficha presa no painel, com foto, número de 1 a 4 e um carimbo ("REGISTRADA" em verde ou "PROIBIDA" em vermelho). O 3D fica para a molécula, o mapa da fronteira e a geladeira.
-- Fotos em `E:\Downloads\Videos\previas\tirzepatida\fotos`, sempre com o crédito na tela:
+- Fotos em `E:\Downloads\Videos\1 - Farma.exe\Prévias\tirzepatida\fotos`, sempre com o crédito na tela:
   - T.G.: `tg_15_indufar.jpg` e `tg_15_sem_seringa_indufar.png` ("Foto: site do fabricante");
   - Lipoless: `lipoless_md_pen_15_eticos.jpg` ("Foto: site do fabricante");
   - Synedica: `synedica_dinavisa.jpg` ("Foto: DINAVISA/Paraguai");

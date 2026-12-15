@@ -2,7 +2,7 @@
 # Cada trecho usa um clipe do Flow (desacelerado só quando o trecho passa do que o clipe tem) ou fundo preto nas telas em código.
 # Uso: python base.py  -> base.mp4
 import json, os, subprocess, sys
-CLIPS = r"E:/Downloads/Videos/Videos Flow/caminho_comprimido_flow"
+CLIPS = r"E:/Downloads/Videos/1 - Farma.exe/Clipes do Flow/caminho_comprimido_flow"
 here = os.path.dirname(os.path.abspath(__file__))
 tl = json.load(open(os.path.join(here, "timeline.json"), encoding="utf-8"))
 tmp = os.path.join(here, "tmp_base"); os.makedirs(tmp, exist_ok=True)

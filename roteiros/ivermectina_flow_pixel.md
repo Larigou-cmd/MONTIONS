@@ -1,6 +1,6 @@
 # Ivermectina: prompts do Flow (Farma pixel)
 
-Veo 3.1 Lite [Lower Priority], Elementos, 9:16, 8s, x1. Imagens em E:/Downloads/Videos/Videos Flow/ivermectina/
+Veo 3.1 Lite [Lower Priority], Elementos, 9:16, 8s, x1. Imagens em E:/Downloads/Videos/1 - Farma.exe/Clipes do Flow/ivermectina/
 
 ## Clipe 01 (0,0 a 4,1 s)
 16-bit pixel art animation, vertical 9:16. The woman from the first reference image (curly black hair, white lab coat, dark shirt) inside the green pixel lab from the second reference image. Waist-up shot, her face large and clear, facing the camera, static camera. Her mouth stays closed, she does not speak. No readable text, no subtitles, no logos, do not show the reference sheet layout. Action: She holds a handful of dark soil with a tiny green sprout, looks at it, then raises her eyes to the camera, amazed.

@@ -1,0 +1,80 @@
+# Prompts Wan 3.0 (Pollo) — 13 Clipes de 15 Segundos · 2D Cel-Shaded · 16:9 · Mudo
+
+**Economia de créditos:** Com **15 segundos por vídeo**, reduzimos de **18 clipes para apenas 13 clipes** (1 clipe de 15s para cada bloco do roteiro = **3m15s de animação** intercalados com os diagramas do HyperFrames, cobrindo os 6m03s completos!).
+
+**Configuração recomendada no Pollo (Wan 3.0):**
+- **Modelo:** `Wan 3.0` · **Duração:** `15s` · **Proporção:** `16:9` (Horizontal)
+- **Áudio/Fala:** desativar fala/voz se houver botão de áudio, pois o personagem atua **100% mudo** (boca fechada) para entrar com a sua narração.
+- **Referência visual (Image-to-Video / Character Reference):** suba `referencias\00_personagem_solo_ref.png` (ou as cenas prontas `ref_01` a `ref_04` indicadas abaixo!).
+- **Onde salvar os MP4:** `supermercado_longo_kit\clipes_baixados\`
+
+---
+
+### Clipe 01 — `01_gancho_relogio_e_nota.mp4` *(Gancho · 0:00–0:47 · 15s)*
+*(Dica: pode subir `referencias\ref_01_nota_gigante.jpg` como imagem base!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). Two-beat 15-second continuous scene: First (0-7s), medium shot at a 2D illustrated supermarket checkout counter as the character stares in silent wide-eyed shock at an absurdly long blank white receipt unrolling onto the floor beside an overflowing shopping cart. Second (7-15s), camera pans smoothly up as he looks around the high blank windowless supermarket walls searching in quiet confusion for a clock, mouth closed the entire time. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 02 — `02_t1_sem_nocao_do_tempo.mp4` *(Truque 1 · 0:47–1:10 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). Continuous 15-second tracking shot: First (0-7s), the character pushes a shopping cart slowly down a bright windowless 2D illustrated supermarket aisle, glancing calmly at his bare wrist with no watch. Second (7-15s), gentle camera dolly-out revealing endless glowing aisles around him as he casually drops two extra unlabeled boxes into his cart without any hurry, mouth closed. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 03 — `03_t2_frutas_e_doces.mp4` *(Truque 2 · 1:10–1:37 · 15s — substitui os antigos clipes 04 e 05!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). Two-part 15-second scene: First (0-7s), near the automatic glass entrance doors, the character gives a warm closed-mouth smile beside colorful 2D displays of fresh fruits, vegetables, and flowers, proudly placing a shiny green apple into his cart. Second (7-15s), smooth whip-pan transition to a snack aisle where he gives a playful silent closed-mouth smirk and tosses unlabeled yellow chip bags and chocolate bars right next to the green apple. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on packages, NO 3D CGI.
+```
+
+### Clipe 04 — `04_t3_carrinho_gigante.mp4` *(Truque 3 · 1:37–2:00 · 15s)*
+*(Dica: pode subir `referencias\ref_02_carrinho_gigante.jpg` como imagem base!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second wide side shot in a 2D illustrated supermarket aisle: First (0-7s), the character stands with hand on hip and mouth closed, squinting suspiciously down into an absurdly oversized giant shopping cart holding only one tiny loaf of bread and one blank milk carton at the bottom. Second (7-15s), feeling the cart looks too empty, he shrugs silently and starts grabbing extra unlabeled boxes off the shelf to fill the empty space. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 05 — `05_t4_piso_rodinha.mp4` *(Truque 4 · 2:00–2:26 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second camera move: First (0-7s), low close-up near the 2D supermarket floor as the shopping cart wheel rolls from wide floor tiles onto much smaller narrow tiles, vibrating rapidly across the joints. Second (7-15s), camera tilts smoothly up to the character frowning subtly with closed mouth as he instinctively slows his walking pace down to a crawl beside gourmet shelves. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 06 — `06_t5_essenciais_no_fundo.mp4` *(Truque 5 · 2:26–2:47 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second deep-perspective shot down a long 2D illustrated supermarket: First (0-7s), the character walks far down a long colorful aisle toward the distant glowing bakery and dairy counters at the back wall. Second (7-15s), along the way his eyes get distracted by bright unlabeled displays on both sides and he reaches out silently to grab two unplanned items while walking, mouth closed. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 07 — `07_t6_prateleira_altura_olhos.mp4` *(Truque 6 · 2:47–3:21 · 15s — substitui os antigos clipes 09 e 10!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second scene in front of a tall 4-tier 2D supermarket shelf: First (0-7s), the character looks straight ahead at flashy colorful unlabeled boxes positioned right at his eye level, then glances slightly lower at cartoon-styled colorful snack boxes at child height. Second (7-15s), he crouches all the way down near the floor with raised eyebrows and closed mouth, discovering plain economical boxes hidden on the very bottom shelf. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 08 — `08_t7_cheiro_pao_e_musica.mp4` *(Truque 7 · 3:21–3:54 · 15s — substitui os antigos clipes 11 e 12!)*
+*(Dica: pode subir `referencias\ref_03_cheiro_pao.jpg` como imagem base!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second atmospheric 2D scene: First (0-8s), the character closes his eyes blissfully with a peaceful closed-mouth smile, drifting slowly forward as warm golden aroma steam ribbons waft from a 2D supermarket bakery counter full of fresh bread. Second (8-15s), strolling in gentle slow motion down the aisle, he nods calmly in silence beneath a ceiling speaker while placing warm bread and snacks into his cart. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 09 — `09_t8_psicologia_precos.mp4` *(Truque 8 · 3:54–4:26 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second detective-style 2D scene: First (0-7s), medium close-up as the character leans forward squinting skeptically with closed mouth at bright yellow blank promotional shelf tags comparing a huge luxury box next to a medium box. Second (7-15s), he tilts his head and raises one eyebrow in silent realization, pointing a finger at a multi-pack display without falling for the trick. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 10 — `10_t9_fadiga_fila_caixa.mp4` *(Truque 9 · 4:26–4:57 · 15s — substitui os antigos clipes 14 e 15!)*
+*(Dica: pode subir `referencias\ref_04_fila_caixa.jpg` como imagem base!)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second checkout scene: First (0-8s), the character stands looking exhausted with tired heavy eyelids and mouth closed, hands in his hoodie pocket, waiting in a narrow 2D checkout lane surrounded on both sides by glowing racks of unlabeled chocolate bars and candy. Second (8-15s), after a brief tired hesitation, he reaches out silently, grabs a chocolate bar from the rack, and drops it onto the checkout belt. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 11 — `11_t10_clube_cpf.mp4` *(Truque 10 · 4:57–5:17 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second 2D checkout counter scene: First (0-7s), the character silently types numbers onto a small checkout keypad with mouth closed. Second (7-15s), camera pulls back slightly as subtle glowing flat 2D icons of shopping carts, calendars, and bar charts float above the register monitor, mapping his habits while he watches thoughtfully in silence. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 12 — `12_defesa_tres_regras.mp4` *(Defesa · 5:17–5:47 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second confident hero walk: First (0-8s), the character walks briskly and confidently through the 2D supermarket holding a small handheld basket in one hand and a blank paper list in the other, smiling calmly with mouth closed as he ignores flashy eye-level displays. Second (8-15s), he crouches smartly to pick an economical item from the bottom shelf, nodding in silent satisfaction. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```
+
+### Clipe 13 — `13_fechamento_cta.mp4` *(Fechamento · 5:47–6:03 · 15s)*
+```text
+16:9 horizontal widescreen flat 2D cel-shaded cartoon animation with clean thin dark-brown outlines and matte colors, strictly matching the 2D art style and character of the reference image (young Black man in orange pullover hoodie with hood UP, dark navy jeans, white sneakers). 15-second cozy outro scene in a 2D illustrated dark bedroom at night: First (0-7s), soft blue glow from his smartphone illuminates the character's face as he scrolls thoughtfully in silence with mouth closed. Second (7-15s), he looks up directly at the camera, gives a warm friendly closed-mouth smile and a subtle nod of goodbye. Strictly silent visual acting only: NO talking, NO lip movement, NO dialogue, NO text on screen, NO 3D CGI.
+```

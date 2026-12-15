@@ -10,6 +10,11 @@ import {
   DURATION_LAXANTE,
 } from "./laxanteHud/Video";
 import {
+  VideoHidroSolHud,
+  CapaHidroSolHud,
+  DURATION_HIDRO_SOL,
+} from "./hidroSolHud/Video";
+import {
   VideoLosartanaAineHud,
   CapaLosartanaAineHud,
   DURATION_LOSARTANA_AINE_HUD,
@@ -2858,6 +2863,22 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="CapaLaxanteHud"
       component={CapaLaxanteHud}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="HidroSolHud"
+      component={VideoHidroSolHud}
+      durationInFrames={DURATION_HIDRO_SOL}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaHidroSolHud"
+      component={CapaHidroSolHud}
       durationInFrames={1}
       fps={30}
       width={1080}

@@ -65,6 +65,7 @@
   | Vídeo | Modelo | Código | Textos |
   |---|---|---|---|
   | Laxante todo dia: seu cólon pode estar desistindo | 12 HUD Neon | `mecanismo/src/laxanteHud/Video.tsx` | `103_laxante_colon.md` |
+- **Feito em 2026-12-14** (vídeo 104): Toma hidroclorotiazida e vai pegar sol? · 12 HUD Neon · `mecanismo/src/hidroSolHud/Video.tsx` · `104_hidroclorotiazida_sol.md`. Neste vídeo, a pedido dela, legenda e finais ficaram longe dos ícones do TikTok (`LegendaHud12 margemEsq/margemDir`, `FinaisPadrao12 seguro`). Ela pediu que isso **não** vire regra: só usar quando ela pedir.
 - **Feitos em 2026-10-24 e 25** (todos finalizados, com MP4 em `videos reels`, capa e textos):
   | Vídeo | Modelo | Código | Textos |
   |---|---|---|---|

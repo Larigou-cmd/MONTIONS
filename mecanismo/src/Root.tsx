@@ -482,6 +482,7 @@ import {
   DURACAO_DISTRITOS,
 } from "./distritosJV/Video";
 import { VideoBope, CapaBope, DURACAO_BOPE } from "./bopeNiveis/Video";
+import { VideoIlhaCobras, CapaIlhaCobras, DURACAO_ILHA } from "./ilhaCobras/Video";
 import {
   VideoFechadura,
   CapaFechadura,
@@ -2516,7 +2517,9 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-    <Composition
+    <Composition id="IlhaCobras" component={VideoIlhaCobras} durationInFrames={DURACAO_ILHA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
+      <Composition id="CapaIlhaCobras" component={CapaIlhaCobras} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition
       id="BopeNiveis"
       component={VideoBope}
       durationInFrames={DURACAO_BOPE}

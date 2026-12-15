@@ -18,6 +18,11 @@ import {
   VideoLosartanaAineHud,
   CapaLosartanaAineHud,
   DURATION_LOSARTANA_AINE_HUD,
+import {
+  VideoCarroCalorHud,
+  CapaCarroCalorHud,
+  DURATION_CARRO_CALOR,
+} from "./carroCalorHud/Video";
 } from "./losartanaAineHud/Video";
 import {
   VideoBrasilAntes1500,
@@ -2886,3 +2891,19 @@ export const RemotionRoot: React.FC = () => (
     />
   </>
 );
+    <Composition
+      id="CarroCalorHud"
+      component={VideoCarroCalorHud}
+      durationInFrames={DURATION_CARRO_CALOR}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CapaCarroCalorHud"
+      component={CapaCarroCalorHud}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />

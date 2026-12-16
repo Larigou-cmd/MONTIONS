@@ -113,6 +113,8 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 105 | Deixou o remédio no carro? O calor pode estragar (Modelo 12 HUD Neon, verão do El Niño, longe dos ícones do TikTok; voz Juliana com entonação, sem trilha) | [105_remedio_no_carro.md](textos/105_remedio_no_carro.md) | [capa_carro_calor.png](capas/capa_carro_calor.png) |
 | 106 | Losartana e anti-inflamatório: o alerta no seu rim (Modelo 12 HUD Neon; textos escritos em 15/12/2026) | [106_losartana_antiinflamatorio.md](textos/106_losartana_antiinflamatorio.md) | na pasta do vídeo |
 | 107 | Clopidogrel e omeprazol: o bloqueio no fígado (Modelo 12 HUD Neon; textos escritos em 15/12/2026) | [107_clopidogrel_omeprazol.md](textos/107_clopidogrel_omeprazol.md) | na pasta do vídeo |
+| 108 | Dipirona barrada nos EUA (esquete; textos escritos em 15/12/2026) | [108_dipirona_eua.md](textos/108_dipirona_eua.md) | sem capa |
+| 109 | Semaglutida × tirzepatida (Gemini/Veo; textos revisados para o TikTok em 15/12/2026) | [109_semaglutida_vs_tirzepatida.md](textos/109_semaglutida_vs_tirzepatida.md) | sem capa |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

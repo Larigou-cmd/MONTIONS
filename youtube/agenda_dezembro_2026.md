@@ -1,0 +1,60 @@
+# Agenda de postagem — dezembro 2026 / início de janeiro 2027
+
+Montada em 15/12/2026 comparando o TikTok Studio (60 publicações) com `1 - Farma.exe\Vídeos prontos`.
+Dias fixos: domingo, quarta e sexta. Quinta = TBT (origem de remédio), opcional. Nas quintas 24/12 e 31/12 não há TBT (ela não quis um novo).
+
+No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos` (ex.: `01 - qua 16.12 - Deixou o remédio no carro`), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
+
+| Dia | Vídeo (arquivo em Vídeos prontos) | Por que nesse dia |
+|---|---|---|
+| Qua 16/12 | Deixou o remédio no carro - o calor pode estragar | viagens de fim de ano + calor |
+| Qui 17/12 (TBT) | A origem da varfarina - do veneno de rato ao remédio | história de origem |
+| Sex 18/12 | Hidroclorotiazida e sol - sua pele pode ficar mais sensivel | verão |
+| Dom 20/12 | FPS 30 ou FPS 70 - qual a diferença de verdade | praia e piscina |
+| Qua 23/12 | 3 remédios que não combinam com álcool | festas |
+| Qui 24/12 (TBT) | sem TBT pronto (fazer um novo, se quiser) | véspera de Natal |
+| Sex 25/12 | Por que dá sono depois do almoço | almoço de Natal |
+| Dom 27/12 | Laxante todo dia - seu colon pode estar desistindo | |
+| Qua 30/12 | Losartana e anti-inflamatório (ou LosartanaAineHud) | |
+| Qui 31/12 (TBT) | sem TBT pronto | véspera de Ano-Novo |
+| Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |
+| Dom 03/01 | Dengue e El Niño - por que a dengue pode voltar no verão | verão / dengue |
+
+## Prontos e ainda não postados (reserva)
+
+Recentes (estilo atual):
+- Clopidogrel e omeprazol
+- Como uma doação de medula salva alguém
+- Agonia depois do soro (acatisia) / Plasil na veia e acatisia (duas versões do mesmo tema)
+- Metformina e vitamina B12
+- A codeína vira morfina no fígado
+- Rosuvastatina não é igual à sinvastatina
+- A receita azul pelo celular - RDC 1.000
+- Uma molécula de ibuprofeno
+- Pingou colírio e sentiu gosto na boca
+- Adrenalina - o botão de turbo do seu corpo
+- Por que não existe insulina em comprimido
+- Seu remédio está te dando tosse (IECA) — tema parecido com "Tosse que não passa", já postado
+
+De outubro e começo de novembro:
+- Começou a tomar anlodipino / O que o anlodipino faz nos seus vasos
+- Toma anticoncepcional e uma perna inchou
+- Por que a vista escurece ao levantar
+- Descongestionante nasal vicia
+- Por que a fumaça de incêndio faz desmaiar
+- Metformina - do corpo à molécula
+- Como o município compra remédios
+- Antídotos - flumazenil e N-acetilcisteína
+- Quando a glicose sobe
+- Cãibra de madrugada
+- Zolpidem / Sertralina / Fluoxetina
+- Dipirona barrada nos EUA
+- Lei 8.142 para concursos
+
+Com caneta (GLP-1) — revisar com a skill videos-saude-tiktok antes de postar; os vídeos de caneta anteriores ficaram com 37 a 54 visualizações:
+- Parou a caneta e o peso voltou
+- A caneta do Paraguai é Mounjaro
+- Notícias da Farmácia 5 - canetas GLP-1 e a visão
+- Semaglutida vs tirzepatida
+
+Não é para o feed: Farma.exe - Pergunte à Farmacêutica (comercial).

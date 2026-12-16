@@ -111,6 +111,8 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 103 | Laxante todo dia: seu cólon pode estar desistindo (Modelo 12 HUD Neon; voz Juliana com entonação, sem trilha) | [103_laxante_colon.md](textos/103_laxante_colon.md) | [capa_laxante_colon.png](capas/capa_laxante_colon.png) |
 | 104 | Toma hidroclorotiazida e vai pegar sol? Sua pele pode ficar mais sensível (Modelo 12 HUD Neon, longe dos ícones do TikTok; voz Juliana com entonação, sem trilha) | [104_hidroclorotiazida_sol.md](textos/104_hidroclorotiazida_sol.md) | [capa_hidro_sol.png](capas/capa_hidro_sol.png) |
 | 105 | Deixou o remédio no carro? O calor pode estragar (Modelo 12 HUD Neon, verão do El Niño, longe dos ícones do TikTok; voz Juliana com entonação, sem trilha) | [105_remedio_no_carro.md](textos/105_remedio_no_carro.md) | [capa_carro_calor.png](capas/capa_carro_calor.png) |
+| 106 | Losartana e anti-inflamatório: o alerta no seu rim (Modelo 12 HUD Neon; textos escritos em 15/12/2026) | [106_losartana_antiinflamatorio.md](textos/106_losartana_antiinflamatorio.md) | na pasta do vídeo |
+| 107 | Clopidogrel e omeprazol: o bloqueio no fígado (Modelo 12 HUD Neon; textos escritos em 15/12/2026) | [107_clopidogrel_omeprazol.md](textos/107_clopidogrel_omeprazol.md) | na pasta do vídeo |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

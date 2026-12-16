@@ -1,0 +1,92 @@
+Quem manda no SUS? O presidente? O governador? O prefeito? A resposta cai em toda prova, e muita gente erra porque acha que o SUS tem um chefe só.
+Neste episódio, a gente lê os artigos oitavo ao catorze-B da Lei 8.080: a organização, a direção e a gestão do SUS. No final, você resolve questões comigo. Pega papel e caneta.
+
+Artigo oitavo. As ações e serviços de saúde executados pelo SUS, seja diretamente ou mediante participação complementar da iniciativa privada, serão organizados de forma regionalizada e hierarquizada em níveis de complexidade crescente.
+Repare em três palavras: regionalizada, hierarquizada e crescente.
+Regionalizada é dividir o atendimento por regiões. Hierarquizada é organizar por níveis: primeiro o posto de saúde, depois o especialista, depois o hospital de alta complexidade.
+Pegadinha: "níveis de complexidade decrescente". Errado. É crescente, do mais simples para o mais complexo.
+E guarde: essa regra vale também para o serviço privado que participa do SUS de forma complementar.
+
+Artigo nono. A direção do SUS é única, de acordo com o inciso um do artigo cento e noventa e oito da Constituição, sendo exercida em cada esfera de governo pelos seguintes órgãos.
+Inciso um: no âmbito da União, pelo Ministério da Saúde.
+Inciso dois: no âmbito dos Estados e do Distrito Federal, pela respectiva Secretaria de Saúde ou órgão equivalente.
+Inciso três: no âmbito dos Municípios, pela respectiva Secretaria de Saúde ou órgão equivalente.
+Então, respondendo à pergunta do começo: o SUS não tem um chefe só. Tem uma direção em cada esfera. Na União, o Ministério da Saúde. No Estado e no Distrito Federal, a Secretaria Estadual de Saúde. No Município, a Secretaria Municipal de Saúde.
+Pegadinha: "a direção do SUS nos Estados é exercida pelo Ministério da Saúde". Errado. O Ministério só dirige no âmbito da União.
+Outra pegadinha: "direção única nacional". Errado de novo. A direção é única em cada esfera de governo. É a mesma ideia do artigo sétimo.
+
+Artigo dez. Os municípios poderão constituir consórcios para desenvolver em conjunto as ações e os serviços de saúde que lhes correspondam.
+Consórcio é quando cidades vizinhas se juntam. Por exemplo: três cidades pequenas dividem um mesmo hospital ou um mesmo centro de especialidades.
+Atenção ao verbo: poderão. É uma possibilidade, não uma obrigação.
+Pegadinha: "os municípios deverão constituir consórcios". Errado. A lei diz poderão.
+Parágrafo primeiro: aplica-se aos consórcios administrativos intermunicipais o princípio da direção única, e os respectivos atos constitutivos disporão sobre sua observância.
+Ou seja: mesmo juntas, as cidades seguem a direção única. O documento que cria o consórcio tem que dizer como isso vai funcionar.
+Parágrafo segundo: no nível municipal, o SUS poderá organizar-se em distritos, de forma a integrar e articular recursos, técnicas e práticas voltadas para a cobertura total das ações de saúde.
+São os distritos sanitários: a cidade é dividida em áreas para cobrir todo mundo.
+
+E o artigo onze? Foi vetado. Não existe texto. Se aparecer uma questão citando o conteúdo do artigo onze, desconfie.
+
+Artigo doze. Serão criadas comissões intersetoriais de âmbito nacional, subordinadas ao Conselho Nacional de Saúde, integradas pelos Ministérios e órgãos competentes e por entidades representativas da sociedade civil.
+Parágrafo único: as comissões intersetoriais terão a finalidade de articular políticas e programas de interesse para a saúde, cuja execução envolva áreas não compreendidas no âmbito do SUS.
+Em palavras simples: muita coisa que afeta a saúde não é do SUS. Comida, água, esgoto, escola. A comissão intersetorial junta esses setores.
+Guarde as três marcas dela: é nacional, é subordinada ao Conselho Nacional de Saúde, e cuida de áreas fora do SUS.
+
+Artigo treze. A articulação das políticas e programas, a cargo das comissões intersetoriais, abrangerá, em especial, as seguintes atividades.
+Inciso um: alimentação e nutrição.
+Inciso dois: saneamento e meio ambiente.
+Inciso três: vigilância sanitária e farmacoepidemiologia.
+Inciso quatro: recursos humanos.
+Inciso cinco: ciência e tecnologia.
+Inciso seis: saúde do trabalhador.
+São seis. Um macete para lembrar: comida, água, remédio, gente, pesquisa e trabalho.
+E repare no inciso três, que interessa muito a quem é da farmácia: farmacoepidemiologia é o estudo do uso e dos efeitos dos remédios na população.
+Pegadinha: "vigilância epidemiológica e farmacoepidemiologia". Errado. O inciso fala em vigilância sanitária.
+
+Artigo catorze. Deverão ser criadas Comissões Permanentes de integração entre os serviços de saúde e as instituições de ensino profissional e superior.
+Parágrafo único: cada uma dessas comissões terá por finalidade propor prioridades, métodos e estratégias para a formação e educação continuada dos recursos humanos do SUS, na esfera correspondente, assim como em relação à pesquisa e à cooperação técnica entre essas instituições.
+Ou seja: é a ponte entre o SUS e a faculdade. Serve para formar e atualizar os profissionais, e para fazer pesquisa junto.
+
+Agora os artigos que mais caem. Os dois foram incluídos pela Lei 12.466, de 2011.
+
+Artigo catorze-A. As Comissões Intergestores Bipartite e Tripartite são reconhecidas como foros de negociação e pactuação entre gestores, quanto aos aspectos operacionais do SUS.
+Gestor é quem administra o SUS: o Ministério e as Secretarias de Saúde. Pactuar é combinar e assinar embaixo.
+A lei não diz quem compõe cada comissão. Na prática, a Tripartite reúne as três esferas: União, Estados e Municípios. A Bipartite reúne duas: o Estado e os municípios daquele Estado.
+O parágrafo único diz que essas comissões têm por objetivo:
+Inciso um: decidir sobre os aspectos operacionais, financeiros e administrativos da gestão compartilhada do SUS, em conformidade com a definição da política consubstanciada em planos de saúde, aprovados pelos conselhos de saúde.
+Inciso dois: definir diretrizes, de âmbito nacional, regional e intermunicipal, a respeito da organização das redes de ações e serviços de saúde, principalmente no tocante à sua governança institucional e à integração das ações e serviços dos entes federados.
+Inciso três: fixar diretrizes sobre as regiões de saúde, distrito sanitário, integração de territórios, referência e contrarreferência e demais aspectos vinculados à integração das ações e serviços de saúde entre os entes federados.
+Pegadinha: "as Comissões Intergestores aprovam os planos de saúde". Errado. Quem aprova os planos são os conselhos de saúde. As comissões decidem em conformidade com eles.
+E não confunda as comissões. A intersetorial, do artigo doze, junta setores de fora do SUS e é subordinada ao Conselho Nacional de Saúde. A intergestores, do catorze-A, junta os gestores do próprio SUS.
+
+Artigo catorze-B. O Conselho Nacional de Secretários de Saúde, o Conass, e o Conselho Nacional de Secretarias Municipais de Saúde, o Conasems, são reconhecidos como entidades representativas dos entes estaduais e municipais para tratar de matérias referentes à saúde, e declarados de utilidade pública e de relevante função social, na forma do regulamento.
+Macete: Conass, com dois esses, é dos Estados. Conasems, com M, é dos Municípios.
+Parágrafo primeiro: o Conass e o Conasems receberão recursos do orçamento geral da União por meio do Fundo Nacional de Saúde, para auxiliar no custeio de suas despesas institucionais, podendo ainda celebrar convênios com a União.
+Parágrafo segundo: os Conselhos de Secretarias Municipais de Saúde, os Cosems, são reconhecidos como entidades que representam os entes municipais, no âmbito estadual, para tratar de matérias referentes à saúde, desde que vinculados institucionalmente ao Conasems, na forma que dispuserem seus estatutos.
+Pegadinha: "os Cosems devem estar vinculados ao Conass". Errado. Cosems é de município, então se vincula ao Conasems.
+
+Agora é a sua vez. Vou ler a questão, você pausa o vídeo e responde. Depois eu dou o gabarito.
+
+Questão um. Certo ou errado? Segundo a Lei 8.080, as ações e serviços do SUS são organizados de forma regionalizada e hierarquizada, em níveis de complexidade decrescente.
+Gabarito: errado. É complexidade crescente. Artigo oitavo.
+
+Questão dois. Certo ou errado? No âmbito dos Estados, a direção do SUS é exercida pelo Ministério da Saúde.
+Gabarito: errado. Nos Estados, é a respectiva Secretaria de Saúde ou órgão equivalente. Artigo nono.
+
+Questão três. Certo ou errado? Os municípios deverão constituir consórcios para desenvolver em conjunto as ações e serviços de saúde.
+Gabarito: errado. A lei diz poderão. E aos consórcios se aplica o princípio da direção única.
+
+Questão quatro. As comissões intersetoriais de âmbito nacional são subordinadas: a, ao Ministério da Saúde; b, à Comissão Intergestores Tripartite; c, ao Conselho Nacional de Saúde; d, ao Conass; ou e, ao Conasems?
+Gabarito: letra c, ao Conselho Nacional de Saúde. Artigo doze.
+
+Questão cinco. Segundo a Lei 8.080, as Comissões Intergestores Bipartite e Tripartite são reconhecidas como: a, órgãos de controle social; b, foros de negociação e pactuação entre gestores quanto aos aspectos operacionais do SUS; c, instâncias que aprovam os planos de saúde; d, comissões subordinadas ao Conselho Nacional de Saúde; ou e, entidades de utilidade pública?
+Gabarito: letra b. Artigo catorze-A.
+
+Resumindo.
+Um: o SUS é regionalizado e hierarquizado, em níveis de complexidade crescente.
+Dois: direção única em cada esfera. Ministério da Saúde na União, Secretaria de Saúde nos Estados, no Distrito Federal e nos Municípios.
+Três: os municípios poderão formar consórcios, e o artigo onze foi vetado.
+Quatro: comissão intersetorial é subordinada ao Conselho Nacional de Saúde. Comissão intergestores é pactuação entre gestores.
+Cinco: Conass representa os Estados, Conasems representa os Municípios, e os Cosems se vinculam ao Conasems.
+No próximo episódio: os artigos quinze ao dezenove, as competências da União, dos Estados e dos Municípios.
+
+Me siga para mais dicas sobre leis.

@@ -3,7 +3,7 @@
 Montada em 15/12/2026 comparando o TikTok Studio (60 publicações) com `1 - Farma.exe\Vídeos prontos`.
 Dias fixos: domingo, quarta e sexta. Quinta = TBT (origem de remédio), opcional. Nas quintas 24/12 e 31/12 não há TBT (ela não quis um novo).
 
-No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos` (ex.: `01 - qua 16.12 - Deixou o remédio no carro`), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
+No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos`, no formato `NN - Tema - dia - onde postar` (ex.: `01 - Deixou o remédio no carro - qua 16.12 - TikTok, Kwai, Instagram e YouTube`). Todo vídeo novo entra nessa fila, no próximo dia livre (o próximo é qua 06.01), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
 
 | Dia | Vídeo (arquivo em Vídeos prontos) | Por que nesse dia |
 |---|---|---|
@@ -19,6 +19,14 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qui 31/12 (TBT) | sem TBT pronto | véspera de Ano-Novo |
 | Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |
 | Dom 03/01 | Dengue e El Niño - por que a dengue pode voltar no verão | verão / dengue |
+| Qua 06/01 | Lei 8.080 Ep. 04 - arts. 8º a 14-B (vídeo longo, só YouTube) | concursos |
+
+## YouTube (conferido em 15/12/2026: 54 Shorts e 6 longos publicados)
+
+- Os 10 agendados acima também não estão no YouTube: dá para postar no mesmo dia nas 4 redes.
+- Estão no TikTok e faltam no YouTube (pasta `Já postados`): O xarope que matou (elixir), Para que serve a ondansetrona, Seu glóbulo vermelho vive só 120 dias, Genérico presta, O rim e os diuréticos, Por que o antialérgico dá sono, Notícias da Farmácia 2 (sarampo), Sinvastatina à noite, Repasse de verbas para remédios, Farmácia Popular, Como a Anvisa aprova um remédio.
+- Estão no YouTube, mas não no TikTok (pasta `Reserva`): Sertralina, Zolpidem, Fluoxetina, Notícias da Farmácia 5 (canetas e visão), A receita azul pelo celular (RDC 1.000).
+- Longos não publicados: Lei 8.080 Ep. 01, Ep. 02 e Ep. 03. Publicados: 7 remédios que não combinam, O caminho do paracetamol, RDC 1.000 Partes 1, 2 e 3, Talidomida.
 
 ## Prontos e ainda não postados (reserva)
 

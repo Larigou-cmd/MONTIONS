@@ -1,5 +1,13 @@
-import { VideoCaixaNota, CapaCaixaNota, DURACAO_CAIXA } from "./caixaNota/Video";
-import { VideoNiveisSono, CapaNiveisSono, DURACAO_SONO } from "./niveisSono/Video";
+import {
+  VideoCaixaNota,
+  CapaCaixaNota,
+  DURACAO_CAIXA,
+} from "./caixaNota/Video";
+import {
+  VideoNiveisSono,
+  CapaNiveisSono,
+  DURACAO_SONO,
+} from "./niveisSono/Video";
 import {
   VideoDorCabecaHud,
   CapaDorCabecaHud,
@@ -16,14 +24,14 @@ import {
   DURATION_HIDRO_SOL,
 } from "./hidroSolHud/Video";
 import {
-  VideoLosartanaAineHud,
-  CapaLosartanaAineHud,
-  DURATION_LOSARTANA_AINE_HUD,
-import {
   VideoCarroCalorHud,
   CapaCarroCalorHud,
   DURATION_CARRO_CALOR,
 } from "./carroCalorHud/Video";
+import {
+  VideoLosartanaAineHud,
+  CapaLosartanaAineHud,
+  DURATION_LOSARTANA_AINE_HUD,
 } from "./losartanaAineHud/Video";
 import {
   VideoBrasilAntes1500,
@@ -128,6 +136,7 @@ import {
 } from "./lei8080Verde/Video";
 import { CapaLei8080Ep2Verde } from "./lei8080Verde/CapaEp2";
 import { CapaLei8080Ep3Verde } from "./lei8080Verde/CapaEp3";
+import { CapaLei8080Ep4Verde } from "./lei8080Verde/CapaEp4";
 import {
   VideoLei8080Ep2,
   DURATION as DURATION_LEI8080E2,
@@ -136,6 +145,10 @@ import {
   VideoLei8080Ep3,
   DURATION as DURATION_LEI8080E3,
 } from "./lei8080Ep3/Video";
+import {
+  VideoLei8080Ep4,
+  DURATION as DURATION_LEI8080E4,
+} from "./lei8080Ep4/Video";
 import { CapaLei8080Ep1Verde } from "./lei8080Verde/Capa";
 import {
   VideoRosuvastatina,
@@ -494,8 +507,16 @@ import {
   DURACAO_DISTRITOS,
 } from "./distritosJV/Video";
 import { VideoBope, CapaBope, DURACAO_BOPE } from "./bopeNiveis/Video";
-import { VideoIlhaCobras, CapaIlhaCobras, DURACAO_ILHA } from "./ilhaCobras/Video";
-import { VideoSupermercado, CapaSupermercado, DURACAO_SUPER } from "./supermercado/Video";
+import {
+  VideoIlhaCobras,
+  CapaIlhaCobras,
+  DURACAO_ILHA,
+} from "./ilhaCobras/Video";
+import {
+  VideoSupermercado,
+  CapaSupermercado,
+  DURACAO_SUPER,
+} from "./supermercado/Video";
 import {
   VideoFechadura,
   CapaFechadura,
@@ -2021,6 +2042,14 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
     />
     <Composition
+      id="Lei8080Ep4"
+      component={VideoLei8080Ep4}
+      durationInFrames={DURATION_LEI8080E4}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
       id="Lei8080Ep3"
       component={VideoLei8080Ep3}
       durationInFrames={DURATION_LEI8080E3}
@@ -2043,6 +2072,14 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Lei8080Ep4Capa"
+      component={CapaLei8080Ep4Verde}
+      durationInFrames={1}
+      fps={FPS}
+      width={1280}
+      height={720}
     />
     <Composition
       id="Lei8080Ep3Capa"
@@ -2530,15 +2567,75 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-    <Composition id="CaixaNota" component={VideoCaixaNota} durationInFrames={DURACAO_CAIXA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-    <Composition id="CapaCaixaNota" component={CapaCaixaNota} durationInFrames={1} fps={30} width={1080} height={1920} />
-    <Composition id="NiveisSono" component={VideoNiveisSono} durationInFrames={DURACAO_SONO} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaNiveisSono" component={CapaNiveisSono} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="Supermercado10" component={VideoSupermercado} durationInFrames={DURACAO_SUPER} fps={30} width={1920} height={1080} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaSupermercado10" component={CapaSupermercado} durationInFrames={1} fps={30} width={1280} height={720} />
-      <Composition id="IlhaCobras" component={VideoIlhaCobras} durationInFrames={DURACAO_ILHA} fps={30} width={1080} height={1920} defaultProps={{ semAudio: false }} />
-      <Composition id="CapaIlhaCobras" component={CapaIlhaCobras} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition
+    <Composition
+      id="CaixaNota"
+      component={VideoCaixaNota}
+      durationInFrames={DURACAO_CAIXA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaCaixaNota"
+      component={CapaCaixaNota}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="NiveisSono"
+      component={VideoNiveisSono}
+      durationInFrames={DURACAO_SONO}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaNiveisSono"
+      component={CapaNiveisSono}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Supermercado10"
+      component={VideoSupermercado}
+      durationInFrames={DURACAO_SUPER}
+      fps={30}
+      width={1920}
+      height={1080}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaSupermercado10"
+      component={CapaSupermercado}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="IlhaCobras"
+      component={VideoIlhaCobras}
+      durationInFrames={DURACAO_ILHA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaIlhaCobras"
+      component={CapaIlhaCobras}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
       id="BopeNiveis"
       component={VideoBope}
       durationInFrames={DURACAO_BOPE}
@@ -2892,8 +2989,6 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
-  </>
-);
     <Composition
       id="CarroCalorHud"
       component={VideoCarroCalorHud}
@@ -2910,3 +3005,5 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
     />
+  </>
+);

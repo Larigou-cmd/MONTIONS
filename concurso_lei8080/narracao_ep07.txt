@@ -1,0 +1,103 @@
+Quem decide se um remédio novo entra no SUS? O médico? A Anvisa? O juiz? Nenhum deles. A resposta está na Lei 8.080, e é uma das mais cobradas em concurso da saúde.
+Neste episódio, a gente lê os artigos dezenove-M ao dezenove-W: a assistência terapêutica, os protocolos clínicos, a Conitec, o que o SUS não pode pagar, e duas novidades sobre remédios. No final, você resolve questões comigo. Pega papel e caneta.
+A maior parte desses artigos foi incluída pela Lei 12.401, de 2011.
+
+Artigo dezenove-M. A assistência terapêutica integral a que se refere a alínea d do inciso um do artigo sexto consiste em:
+Inciso um: dispensação de medicamentos e produtos de interesse para a saúde, cuja prescrição esteja em conformidade com as diretrizes terapêuticas definidas em protocolo clínico para a doença ou o agravo à saúde a ser tratado ou, na falta do protocolo, em conformidade com o disposto no artigo dezenove-P.
+Inciso dois: oferta de procedimentos terapêuticos, em regime domiciliar, ambulatorial e hospitalar, constantes de tabelas elaboradas pelo gestor federal do SUS, realizados no território nacional por serviço próprio, conveniado ou contratado.
+Dispensar é entregar o remédio ao paciente. E a regra é: a receita precisa seguir o protocolo clínico daquela doença.
+
+Artigo dezenove-N. Para os efeitos do artigo dezenove-M, são adotadas as seguintes definições.
+Inciso um: produtos de interesse para a saúde: órteses, próteses, bolsas coletoras e equipamentos médicos.
+Guarde a lista: órteses, próteses, bolsas coletoras e equipamentos médicos.
+Inciso dois: protocolo clínico e diretriz terapêutica: documento que estabelece critérios para o diagnóstico da doença ou do agravo à saúde; o tratamento preconizado, com os medicamentos e demais produtos apropriados, quando couber; as posologias recomendadas; os mecanismos de controle clínico; e o acompanhamento e a verificação dos resultados terapêuticos, a serem seguidos pelos gestores do SUS.
+É o famoso PCDT. Ele diz como diagnosticar, o que usar, em que dose e como acompanhar.
+
+Artigo dezenove-O. Os protocolos clínicos e as diretrizes terapêuticas deverão estabelecer os medicamentos ou produtos necessários nas diferentes fases evolutivas da doença ou do agravo à saúde de que tratam, bem como aqueles indicados em casos de perda de eficácia e de surgimento de intolerância ou reação adversa relevante, provocadas pelo medicamento, produto ou procedimento de primeira escolha.
+Ou seja: o protocolo já precisa prever o plano B, para quando o remédio de primeira escolha não funciona ou dá reação.
+Parágrafo primeiro: em qualquer caso, os medicamentos ou produtos de que trata o caput serão aqueles avaliados quanto à sua eficácia, segurança, efetividade e custo-efetividade para as diferentes fases evolutivas da doença ou do agravo à saúde de que trata o protocolo.
+E uma novidade de 2026. Parágrafo segundo: os protocolos clínicos e as diretrizes terapêuticas do câncer incluirão a utilização de imunoterapia quando se mostrar superior ou mais segura que as opções tradicionais, na forma do regulamento.
+
+Artigo dezenove-P. Na falta de protocolo clínico ou de diretriz terapêutica, a dispensação será realizada:
+Inciso um: com base nas relações de medicamentos instituídas pelo gestor federal do SUS, observadas as competências estabelecidas nesta Lei, e a responsabilidade pelo fornecimento será pactuada na Comissão Intergestores Tripartite.
+Inciso dois: no âmbito de cada Estado e do Distrito Federal, de forma suplementar, com base nas relações de medicamentos instituídas pelos gestores estaduais do SUS, e a responsabilidade pelo fornecimento será pactuada na Comissão Intergestores Bipartite.
+Inciso três: no âmbito de cada Município, de forma suplementar, com base nas relações de medicamentos instituídas pelos gestores municipais do SUS, e a responsabilidade pelo fornecimento será pactuada no Conselho Municipal de Saúde.
+Macete: a lista nacional se pactua na Tripartite. A estadual, na Bipartite. E a municipal, no Conselho Municipal de Saúde.
+Pegadinha clássica: "no âmbito do Município, a responsabilidade será pactuada na Comissão Intergestores Bipartite". Errado. No Município, é o Conselho Municipal de Saúde.
+
+Artigo dezenove-Q. A incorporação, a exclusão ou a alteração pelo SUS de novos medicamentos, produtos e procedimentos, bem como a constituição ou a alteração de protocolo clínico ou de diretriz terapêutica, são atribuições do Ministério da Saúde, assessorado pela Comissão Nacional de Incorporação de Tecnologias no SUS.
+Então, respondendo à pergunta do começo: quem decide é o Ministério da Saúde. A Conitec assessora.
+Pegadinha: "a incorporação de novos medicamentos é atribuição da Conitec". Errado. A Conitec assessora. A atribuição é do Ministério da Saúde.
+Outra: "é atribuição da Anvisa". Errado. A Anvisa registra o remédio. Registrar não é o mesmo que entrar no SUS.
+Parágrafo primeiro: a Conitec, cuja composição e regimento são definidos em regulamento, contará com a participação de um representante indicado pelo Conselho Nacional de Saúde, de um representante, especialista na área, indicado pelo Conselho Federal de Medicina, de um representante, especialista na área, indicado pela Associação Médica Brasileira, e de um representante de organização da sociedade civil constituída há mais de dois anos e atuante na área da respectiva especialidade ou patologia, assegurado o direito a voto.
+Esse parágrafo mudou em 2025. Além do Conselho Nacional de Saúde, agora entram o Conselho Federal de Medicina, a Associação Médica Brasileira e uma organização da sociedade civil, todos com voto.
+Parágrafo primeiro-A: o assento destinado ao representante de organização da sociedade civil de caráter nacional é de ocupação rotativa e será preenchido pela entidade cuja representatividade seja afeta à condição de saúde analisada.
+Parágrafo segundo: o relatório da Conitec levará em consideração, necessariamente:
+Inciso um: as evidências científicas sobre a eficácia, a acurácia, a efetividade e a segurança do medicamento, produto ou procedimento objeto do processo, acatadas pelo órgão competente para o registro ou a autorização de uso.
+Inciso dois: a avaliação econômica comparativa dos benefícios e dos custos em relação às tecnologias já incorporadas, inclusive no que se refere aos atendimentos domiciliar, ambulatorial ou hospitalar, quando cabível.
+Em palavras simples: funciona, é seguro, e vale o que custa, comparado ao que o SUS já tem?
+Parágrafo terceiro: as metodologias empregadas na avaliação econômica serão dispostas em regulamento e amplamente divulgadas, inclusive em relação aos indicadores e parâmetros de custo-efetividade utilizados em combinação com outros critérios.
+
+Artigo dezenove-R. A incorporação, a exclusão e a alteração serão efetuadas mediante a instauração de processo administrativo, a ser concluído em prazo não superior a cento e oitenta dias, contado da data em que foi protocolado o pedido, admitida a sua prorrogação por noventa dias corridos, quando as circunstâncias exigirem.
+Número que cai: cento e oitenta dias, mais noventa dias corridos de prorrogação.
+Parágrafo primeiro: o processo observará, no que couber, a Lei 9.784, de 1999, e as seguintes determinações especiais.
+Inciso um: apresentação pelo interessado dos documentos e, se cabível, das amostras de produtos, na forma do regulamento.
+Inciso dois: vetado.
+Inciso três: realização de consulta pública que inclua a divulgação do parecer emitido pela Conitec.
+Inciso quatro: realização de audiência pública, antes da tomada de decisão, se a relevância da matéria justificar o evento.
+Inciso cinco: distribuição aleatória, respeitadas a especialização e a competência técnica requeridas para a análise da matéria.
+Inciso seis: publicidade dos atos processuais.
+Pegadinha: troca da consulta pela audiência. A consulta pública sempre acontece. A audiência pública só se a relevância da matéria justificar.
+Parágrafo segundo: vetado.
+Parágrafo terceiro: o procedimento tramitará em regime prioritário quando se tratar de análise de medicamento, de produto ou de procedimento relacionado à assistência da pessoa com câncer. Esse entrou em 2023.
+
+Artigo dezenove-S: vetado.
+
+Artigo dezenove-T. São vedados, em todas as esferas de gestão do SUS:
+Inciso um: o pagamento, o ressarcimento ou o reembolso de medicamento, produto e procedimento clínico ou cirúrgico experimental, ou de uso não autorizado pela Anvisa.
+Inciso dois: a dispensação, o pagamento, o ressarcimento ou o reembolso de medicamento e produto, nacional ou importado, sem registro na Anvisa.
+Parágrafo único. Excetuam-se do disposto neste artigo:
+Inciso um: medicamento e produto em que a indicação de uso seja distinta daquela aprovada no registro na Anvisa, desde que seu uso tenha sido recomendado pela Conitec, demonstradas as evidências científicas sobre a eficácia, a acurácia, a efetividade e a segurança, e esteja padronizado em protocolo estabelecido pelo Ministério da Saúde.
+Inciso dois: medicamento e produto recomendados pela Conitec e adquiridos por intermédio de organismos multilaterais internacionais, para uso em programas de saúde pública do Ministério da Saúde e suas entidades vinculadas.
+O inciso um é o famoso uso off label: o remédio é registrado para uma doença e usado em outra. O SUS pode fornecer, mas só com recomendação da Conitec e protocolo do Ministério.
+
+Artigo dezenove-U. A responsabilidade financeira pelo fornecimento de medicamentos, produtos de interesse para a saúde ou procedimentos de que trata este Capítulo será pactuada na Comissão Intergestores Tripartite.
+
+Agora, duas novidades que interessam muito a quem é da farmácia.
+
+Artigo dezenove-V, incluído em 2024. Os gestores do SUS, em todas as esferas, realizarão campanhas permanentes de conscientização contra a automedicação, com o objetivo de informar a população sobre os riscos dessa prática, especialmente quanto à ingestão de antibióticos ou de medicamentos sujeitos a controle especial.
+Três palavras-chave: todas as esferas, campanhas permanentes, e antibióticos ou controlados.
+Pegadinha: "campanhas anuais, realizadas pelo Ministério da Saúde". Errado. São permanentes, e de todas as esferas.
+
+Artigo dezenove-W, incluído em 2025. Os laboratórios farmacêuticos de natureza pública que tiverem as condições técnicas para a produção de fármacos deverão produzir os princípios ativos destinados ao tratamento das doenças determinadas socialmente, nos termos de regulamento.
+Parágrafo primeiro: os laboratórios farmacêuticos de natureza pública que não tiverem as condições técnicas para a produção de fármacos poderão desenvolver projetos e celebrar acordos, convênios e outros ajustes com vistas à adaptação de sua linha produtiva e à aquisição de tecnologias e processos direcionados à produção farmoquímica.
+Parágrafo segundo: o poder público fica autorizado a financiar, a estimular, a promover e a buscar parcerias nacionais e internacionais com laboratórios farmoquímicos que detenham a tecnologia para a produção de fármacos, a fim de obter os requisitos necessários à transferência dessa tecnologia e do conhecimento para os laboratórios de natureza pública capacitados.
+Doenças determinadas socialmente são as ligadas à pobreza, como tuberculose e hanseníase. A ideia é o laboratório público fabricar o próprio princípio ativo, e não só comprar de fora.
+Repare nos verbos: quem tem condição técnica deverá produzir. Quem não tem poderá fazer acordos para se adaptar.
+
+Agora é a sua vez. Vou ler a questão, você pausa o vídeo e responde. Depois eu dou o gabarito.
+
+Questão um. Certo ou errado? A incorporação de novos medicamentos pelo SUS é atribuição da Comissão Nacional de Incorporação de Tecnologias no SUS.
+Gabarito: errado. É atribuição do Ministério da Saúde, assessorado pela Conitec. Artigo dezenove-Q.
+
+Questão dois. Certo ou errado? O processo administrativo de incorporação deve ser concluído em prazo não superior a cento e oitenta dias, admitida a prorrogação por noventa dias corridos.
+Gabarito: certo. Artigo dezenove-R.
+
+Questão três. Certo ou errado? Na falta de protocolo clínico, no âmbito de cada Município, a responsabilidade pelo fornecimento será pactuada na Comissão Intergestores Bipartite.
+Gabarito: errado. No Município, é pactuada no Conselho Municipal de Saúde. Artigo dezenove-P.
+
+Questão quatro. Para a Lei 8.080, são produtos de interesse para a saúde: a, órteses, próteses, bolsas coletoras e equipamentos médicos; b, cosméticos e saneantes; c, alimentos e suplementos; d, medicamentos de uso contínuo; ou e, vacinas e soros?
+Gabarito: letra a. Artigo dezenove-N.
+
+Questão cinco. É vedado, em todas as esferas de gestão do SUS: a, dispensar medicamento sem registro na Anvisa; b, dispensar medicamento previsto em protocolo clínico; c, realizar campanhas contra a automedicação; d, fazer consulta pública sobre incorporação; ou e, realizar audiência pública?
+Gabarito: letra a. Artigo dezenove-T.
+
+Resumindo.
+Um: a dispensação segue o protocolo clínico. Sem protocolo, a lista nacional se pactua na Tripartite, a estadual na Bipartite e a municipal no Conselho Municipal de Saúde.
+Dois: quem incorpora, exclui ou altera remédios no SUS é o Ministério da Saúde, assessorado pela Conitec.
+Três: o processo leva até cento e oitenta dias, mais noventa corridos. Consulta pública sempre. Audiência pública, se a relevância justificar. Câncer tem prioridade.
+Quatro: o SUS não paga remédio experimental nem sem registro na Anvisa. O uso off label só com recomendação da Conitec e protocolo do Ministério.
+Cinco: campanhas permanentes contra a automedicação em todas as esferas, e laboratórios públicos produzindo princípios ativos para doenças determinadas socialmente.
+No próximo episódio: os artigos vinte ao trinta. Os serviços privados, quando o SUS contrata um hospital particular, a telessaúde e os recursos humanos.
+
+Me siga para mais dicas sobre leis.

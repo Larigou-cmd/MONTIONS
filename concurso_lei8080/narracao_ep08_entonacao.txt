@@ -1,0 +1,112 @@
+[curious] O SUS pode pagar um hospital particular para atender você? [pause] [serious] Pode. Mas a Lei 8.080 coloca condições, e as bancas adoram cobrar cada uma delas.
+[warm] Neste episódio, a gente lê os artigos vinte ao trinta: os serviços privados de saúde, a participação complementar, a telessaúde e os recursos humanos. No final, você resolve questões comigo. Pega papel e caneta.
+
+[calm] Artigo vinte. Os serviços privados de assistência à saúde caracterizam-se pela atuação, por iniciativa própria, de profissionais liberais, legalmente habilitados, e de pessoas jurídicas de direito privado na promoção, proteção e recuperação da saúde.
+
+[calm] Artigo vinte e um. A assistência à saúde é livre à iniciativa privada.
+[emphatic] Frase curta, e cai muito. Livre à iniciativa privada.
+
+[calm] Artigo vinte e dois. Na prestação de serviços privados de assistência à saúde, serão observados os princípios éticos e as normas expedidas pelo órgão de direção do SUS quanto às condições para seu funcionamento.
+[warm] Ou seja: é livre, mas segue as regras do SUS. A clínica particular também é fiscalizada.
+
+[calm] Artigo vinte e três. É permitida a participação direta ou indireta, inclusive controle, de empresas ou de capital estrangeiro na assistência à saúde nos seguintes casos:
+Inciso um: doações de organismos internacionais vinculados à Organização das Nações Unidas, de entidades de cooperação técnica e de financiamento e empréstimos.
+Inciso dois: pessoas jurídicas destinadas a instalar, operacionalizar ou explorar: hospital geral, inclusive filantrópico, hospital especializado, policlínica, clínica geral e clínica especializada; e ações e pesquisas de planejamento familiar.
+Inciso três: serviços de saúde mantidos, sem finalidade lucrativa, por empresas, para atendimento de seus empregados e dependentes, sem qualquer ônus para a seguridade social.
+Inciso quatro: demais casos previstos em legislação específica.
+[serious] Atenção, porque essa é a pegadinha mais traiçoeira do episódio. [calm] Até 2015, o artigo dizia que era vedada a participação de capital estrangeiro, com poucas exceções. A Lei 13.097, de 2015, virou a regra: [emphatic] hoje é permitida, nos casos da lei.
+[serious] Então, se a questão disser "é vedada a participação de capital estrangeiro na assistência à saúde", está errada. É texto antigo.
+
+[emphatic] Agora, a participação complementar.
+
+[calm] Artigo vinte e quatro. Quando as suas disponibilidades forem insuficientes para garantir a cobertura assistencial à população de uma determinada área, o SUS poderá recorrer aos serviços ofertados pela iniciativa privada.
+Parágrafo único. A participação complementar dos serviços privados será formalizada mediante contrato ou convênio, observadas, a respeito, as normas de direito público.
+[curious] Então, respondendo à pergunta do começo: [emphatic] o SUS pode pagar o hospital particular, [calm] mas só quando os serviços públicos forem insuficientes, e por contrato ou convênio, seguindo as normas de direito público.
+[serious] Pegadinha: "normas de direito privado". Errado. São normas de direito público.
+
+[calm] Artigo vinte e cinco. Na hipótese do artigo anterior, as entidades filantrópicas e as sem fins lucrativos terão preferência para participar do SUS.
+[warm] Na fila para contratar com o SUS, as Santas Casas e as entidades sem fins lucrativos passam na frente.
+
+[calm] Artigo vinte e seis. Os critérios e valores para a remuneração de serviços e os parâmetros de cobertura assistencial serão estabelecidos pela direção nacional do SUS, aprovados no Conselho Nacional de Saúde.
+[emphatic] Dois órgãos: a direção nacional estabelece, o Conselho Nacional de Saúde aprova.
+[calm] Parágrafo primeiro: na fixação dos critérios, valores, formas de reajuste e de pagamento da remuneração aludida neste artigo, a direção nacional do SUS deverá fundamentar seu ato em demonstrativo econômico-financeiro que garanta a efetiva qualidade de execução dos serviços contratados.
+Parágrafo segundo: os serviços contratados submeter-se-ão às normas técnicas e administrativas e aos princípios e diretrizes do SUS, mantido o equilíbrio econômico e financeiro do contrato.
+Parágrafo terceiro: vetado.
+Parágrafo quarto: aos proprietários, administradores e dirigentes de entidades ou serviços contratados é vedado exercer cargo de chefia ou função de confiança no SUS.
+[warm] Faz sentido: o dono do hospital contratado não pode ser chefe no SUS, porque seria fiscal de si mesmo.
+[calm] Parágrafo quinto, incluído em 2024: os valores a que se refere o caput, para o conjunto das remunerações dos serviços de saúde, serão definidos no mês de dezembro de cada ano, por meio de ato do Ministério da Saúde, devendo-se buscar a garantia da qualidade do atendimento, o equilíbrio econômico-financeiro na prestação dos serviços e a preservação do valor real destinado à remuneração de serviços, observada a disponibilidade orçamentária e financeira.
+[emphatic] Mês que cai: dezembro de cada ano.
+
+[emphatic] Agora, a telessaúde. [calm] É o título três-A, incluído pela Lei 14.510, de 2022.
+
+[calm] Artigo vinte e seis-A. A telessaúde abrange a prestação remota de serviços relacionados a todas as profissões da área da saúde regulamentadas pelos órgãos competentes do Poder Executivo federal e obedecerá aos seguintes princípios:
+Inciso um: autonomia do profissional de saúde.
+Inciso dois: consentimento livre e informado do paciente.
+Inciso três: direito de recusa ao atendimento na modalidade telessaúde, com a garantia do atendimento presencial sempre que solicitado.
+Inciso quatro: dignidade e valorização do profissional de saúde.
+Inciso cinco: assistência segura e com qualidade ao paciente.
+Inciso seis: confidencialidade dos dados.
+Inciso sete: promoção da universalização do acesso dos brasileiros às ações e aos serviços de saúde.
+Inciso oito: estrita observância das atribuições legais de cada profissão.
+Inciso nove: responsabilidade digital.
+[emphatic] Repare: vale para todas as profissões da saúde, não só para o médico.
+
+[calm] Artigo vinte e seis-B. Para fins desta Lei, considera-se telessaúde a modalidade de prestação de serviços de saúde a distância, por meio da utilização das tecnologias da informação e da comunicação, que envolve, entre outros, a transmissão segura de dados e informações de saúde, por meio de textos, de sons, de imagens ou outras formas adequadas.
+Parágrafo único. Os atos do profissional de saúde, quando praticados na modalidade telessaúde, terão validade em todo o território nacional.
+
+[calm] Artigo vinte e seis-C. Ao profissional de saúde são asseguradas a liberdade e a completa independência de decidir sobre a utilização ou não da telessaúde, inclusive com relação à primeira consulta, atendimento ou procedimento, e poderá indicar a utilização de atendimento presencial ou optar por ele, sempre que entender necessário.
+[serious] Pegadinha: "a primeira consulta deve ser sempre presencial". Errado. O profissional decide, inclusive na primeira consulta.
+
+[calm] Artigo vinte e seis-D. Compete aos conselhos federais de fiscalização do exercício profissional a normatização ética relativa à prestação dos serviços previstos neste Título, aplicando-se os padrões normativos adotados para as modalidades de atendimento presencial, no que não colidirem com os preceitos desta Lei.
+Artigo vinte e seis-E. Na prestação de serviços por telessaúde, serão observadas as normas expedidas pelo órgão de direção do SUS quanto às condições para seu funcionamento, observada a competência dos demais órgãos reguladores.
+Artigo vinte e seis-F. O ato normativo que pretenda restringir a prestação de serviço de telessaúde deverá demonstrar a imprescindibilidade da medida para que sejam evitados danos à saúde dos pacientes.
+Artigo vinte e seis-G. A prática da telessaúde deve seguir as seguintes determinações:
+Inciso um: ser realizada por consentimento livre e esclarecido do paciente, ou de seu representante legal, e sob responsabilidade do profissional de saúde.
+Inciso dois: prestar obediência ao Marco Civil da Internet, à Lei do Ato Médico, à Lei Geral de Proteção de Dados, ao Código de Defesa do Consumidor e, nas hipóteses cabíveis, à Lei do Prontuário Eletrônico.
+Artigo vinte e seis-H. É dispensada a inscrição secundária ou complementar do profissional de saúde que exercer a profissão em outra jurisdição exclusivamente por meio da modalidade telessaúde.
+[warm] Na prática: o profissional registrado em São Paulo pode atender por vídeo um paciente da Bahia sem tirar um segundo registro no conselho de lá.
+
+[emphatic] Por fim, os recursos humanos.
+
+[calm] Artigo vinte e sete. A política de recursos humanos na área da saúde será formalizada e executada, articuladamente, pelas diferentes esferas de governo, em cumprimento dos seguintes objetivos:
+Inciso um: organização de um sistema de formação de recursos humanos em todos os níveis de ensino, inclusive de pós-graduação, além da elaboração de programas de permanente aperfeiçoamento de pessoal.
+Incisos dois e três: vetados.
+Inciso quatro: valorização da dedicação exclusiva aos serviços do SUS.
+Parágrafo único. Os serviços públicos que integram o SUS constituem campo de prática para ensino e pesquisa, mediante normas específicas, elaboradas conjuntamente com o sistema educacional.
+
+[calm] Artigo vinte e oito. Os cargos e funções de chefia, direção e assessoramento, no âmbito do SUS, só poderão ser exercidos em regime de tempo integral.
+Parágrafo primeiro: os servidores que legalmente acumulam dois cargos ou empregos poderão exercer suas atividades em mais de um estabelecimento do SUS.
+Parágrafo segundo: o disposto no parágrafo anterior aplica-se também aos servidores em regime de tempo integral, com exceção dos ocupantes de cargos ou função de chefia, direção ou assessoramento.
+[warm] Resumindo o artigo: quem acumula dois cargos pode trabalhar em mais de uma unidade. Mas quem é chefe, diretor ou assessor fica em tempo integral, num lugar só.
+
+[calm] Artigo vinte e nove: vetado.
+
+[calm] Artigo trinta. As especializações na forma de treinamento em serviço sob supervisão serão regulamentadas por Comissão Nacional, instituída de acordo com o artigo doze desta Lei, garantida a participação das entidades profissionais correspondentes.
+[warm] Treinamento em serviço sob supervisão é, por exemplo, a residência. E a comissão é a intersetorial do artigo doze, que você viu no episódio quatro.
+
+[warm] Agora é a sua vez. Vou ler a questão, você pausa o vídeo e responde. Depois eu dou o gabarito.
+
+[curious] Questão um. Certo ou errado? É vedada a participação direta ou indireta de empresas ou de capital estrangeiro na assistência à saúde.
+[pause] [calm] Gabarito: errado. Desde 2015, é permitida nos casos previstos no artigo vinte e três.
+
+[curious] Questão dois. Certo ou errado? A participação complementar dos serviços privados será formalizada mediante contrato ou convênio, observadas as normas de direito público.
+[pause] [calm] Gabarito: certo. Artigo vinte e quatro, parágrafo único.
+
+[curious] Questão três. Certo ou errado? Na participação complementar, as empresas com fins lucrativos terão preferência para participar do SUS.
+[pause] [calm] Gabarito: errado. A preferência é das entidades filantrópicas e das sem fins lucrativos. Artigo vinte e cinco.
+
+[curious] Questão quatro. Segundo a Lei 8.080, os atos do profissional de saúde praticados na modalidade telessaúde terão validade: a, apenas no Estado em que ele está inscrito; b, em todo o território nacional; c, apenas no SUS; d, somente após a primeira consulta presencial; ou e, apenas com autorização do Ministério da Saúde?
+[pause] [calm] Gabarito: letra b. Artigo vinte e seis-B, parágrafo único.
+
+[curious] Questão cinco. No âmbito do SUS, os cargos e funções de chefia, direção e assessoramento: a, só poderão ser exercidos em regime de tempo integral; b, podem ser acumulados em mais de um estabelecimento; c, são exclusivos de médicos; d, podem ser exercidos por dirigentes de hospitais contratados; ou e, dependem de aprovação do Conselho Nacional de Saúde?
+[pause] [calm] Gabarito: letra a. Artigo vinte e oito.
+
+[warm] Resumindo.
+Um: a assistência à saúde é livre à iniciativa privada, e o capital estrangeiro é permitido nos casos da lei, desde 2015.
+Dois: o SUS recorre ao privado quando os serviços públicos são insuficientes, por contrato ou convênio, com normas de direito público. Filantrópicas e sem fins lucrativos têm preferência.
+Três: os valores de remuneração são estabelecidos pela direção nacional e aprovados no Conselho Nacional de Saúde, com definição em dezembro de cada ano. E o dono do serviço contratado não pode ser chefe no SUS.
+Quatro: a telessaúde vale para todas as profissões da saúde, tem validade em todo o país, o paciente pode pedir atendimento presencial, e o profissional decide até na primeira consulta.
+Cinco: chefia, direção e assessoramento só em tempo integral.
+[curious] No próximo episódio: os artigos trinta e um ao cinquenta e cinco. De onde vem o dinheiro do SUS, quem fiscaliza, e o artigo que transforma desvio de verba em crime.
+
+[warm] Me siga para mais dicas sobre leis.

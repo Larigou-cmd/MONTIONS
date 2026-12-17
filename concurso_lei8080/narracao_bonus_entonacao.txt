@@ -1,0 +1,80 @@
+[curious] Você consegue acertar dez questões seguidas da Lei 8.080? [pause] [warm] Vamos descobrir agora.
+[calm] Este é o episódio bônus da série. Primeiro, o mapa da lei inteira em um minuto. Depois, as dez pegadinhas que mais derrubam candidato. E no final, dez questões da lei toda, para você resolver comigo. Pega papel e caneta.
+
+[emphatic] O mapa da Lei 8.080.
+[calm] Artigos primeiro ao terceiro: as disposições gerais. Saúde como direito fundamental e os determinantes da saúde.
+Artigos quarto ao dezenove: o SUS. Objetivos, campo de atuação, princípios, organização, competências e os subsistemas, até a Conitec e os remédios.
+Artigos vinte ao vinte e seis: os serviços privados e a participação complementar.
+Artigos vinte e seis-A ao vinte e seis-H: a telessaúde.
+Artigos vinte e sete ao trinta: os recursos humanos.
+Artigos trinta e um ao trinta e oito: o financiamento.
+E do trinta e nove ao cinquenta e cinco: as disposições finais e transitórias.
+[warm] Agora, as pegadinhas. Eu falo a frase errada, e você já pensa na certa.
+
+[serious] Pegadinha um. "O dever do Estado de garantir a saúde exclui o das pessoas e da família."
+[calm] Errado. O artigo segundo diz que o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade.
+
+[serious] Pegadinha dois. "A iniciativa privada participa do SUS em caráter suplementar."
+[calm] Errado. É em caráter complementar. Artigo quarto, parágrafo segundo.
+
+[serious] Pegadinha três. "O artigo sétimo garante a equidade na assistência."
+[calm] Errado. A palavra escrita é igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie.
+
+[serious] Pegadinha quatro. "A direção do SUS é única nacional."
+[calm] Errado. A direção é única em cada esfera de governo. Artigo sétimo e artigo nono.
+
+[serious] Pegadinha cinco. "Os municípios deverão constituir consórcios."
+[calm] Errado. Poderão. Artigo dez.
+
+[serious] Pegadinha seis. "A vigilância sanitária de portos, aeroportos e fronteiras é executada pelos Municípios."
+[calm] Errado. A direção nacional estabelece normas e executa. Estados e Municípios colaboram.
+
+[serious] Pegadinha sete. "A incorporação de novos medicamentos no SUS é atribuição da Conitec."
+[calm] Errado. É do Ministério da Saúde, assessorado pela Conitec. Artigo dezenove-Q.
+
+[serious] Pegadinha oito. "É vedada a participação de capital estrangeiro na assistência à saúde."
+[calm] Errado. Desde 2015, é permitida nos casos do artigo vinte e três.
+
+[serious] Pegadinha nove. "O planejamento do SUS é descendente."
+[calm] Errado. É ascendente, do nível local até o federal. Artigo trinta e seis.
+
+[serious] Pegadinha dez. "Os recursos do SUS são movimentados sob fiscalização da Comissão Intergestores Tripartite."
+[calm] Errado. Sob fiscalização dos respectivos Conselhos de Saúde. Artigo trinta e três.
+
+[warm] Agora é a sua vez. São dez questões. Vou ler cada uma, você pausa o vídeo e responde. Depois eu dou o gabarito. Conta quantas você acertou.
+
+[curious] Questão um. Certo ou errado? Segundo a Lei 8.080, a atividade física e o lazer estão entre os determinantes e condicionantes da saúde.
+[pause] [calm] Gabarito: certo. O artigo terceiro cita a alimentação, a moradia, o saneamento básico, o meio ambiente, o trabalho, a renda, a educação, a atividade física, o transporte, o lazer e o acesso aos bens e serviços essenciais.
+
+[curious] Questão dois. Certo ou errado? Estão incluídas no SUS as instituições públicas de controle de qualidade, pesquisa e produção de insumos, medicamentos, inclusive de sangue e hemoderivados, e de equipamentos para saúde.
+[pause] [calm] Gabarito: certo. Artigo quarto, parágrafo primeiro.
+
+[curious] Questão três. Certo ou errado? As ações e serviços do SUS são organizados de forma regionalizada e hierarquizada, em níveis de complexidade crescente.
+[pause] [calm] Gabarito: certo. Artigo oitavo.
+
+[curious] Questão quatro. Certo ou errado? As Comissões Intergestores Bipartite e Tripartite são as responsáveis por aprovar os planos de saúde.
+[pause] [calm] Gabarito: errado. Os planos são aprovados pelos conselhos de saúde. As comissões são foros de negociação e pactuação entre gestores. Artigo catorze-A.
+
+[curious] Questão cinco. Certo ou errado? Ao Distrito Federal competem as atribuições reservadas aos Estados e aos Municípios.
+[pause] [calm] Gabarito: certo. Artigo dezenove.
+
+[curious] Questão seis. Certo ou errado? Caberá à União, com seus recursos próprios, financiar o Subsistema de Atenção à Saúde Indígena.
+[pause] [calm] Gabarito: certo. Artigo dezenove-C.
+
+[curious] Questão sete. Em consultas, exames e procedimentos, toda mulher tem o direito de fazer-se acompanhar por pessoa maior de idade. Esse direito vale: a, apenas no SUS; b, apenas no parto; c, em unidades de saúde públicas ou privadas, durante todo o período do atendimento; d, apenas com notificação prévia; ou e, apenas em procedimentos com sedação?
+[pause] [calm] Gabarito: letra c. Artigo dezenove-J.
+
+[curious] Questão oito. Na falta de protocolo clínico, no âmbito de cada Município, a responsabilidade pelo fornecimento de medicamentos será pactuada: a, na Comissão Intergestores Tripartite; b, na Comissão Intergestores Bipartite; c, no Conselho Municipal de Saúde; d, no Conasems; ou e, na Conitec?
+[pause] [calm] Gabarito: letra c. Artigo dezenove-P.
+
+[curious] Questão nove. Na participação complementar, terão preferência para participar do SUS: a, as empresas de capital estrangeiro; b, as entidades filantrópicas e as sem fins lucrativos; c, os hospitais universitários; d, as clínicas com menor preço; ou e, as operadoras de planos de saúde?
+[pause] [calm] Gabarito: letra b. Artigo vinte e cinco.
+
+[curious] Questão dez. A utilização de recursos financeiros do SUS em finalidades diversas das previstas na lei constitui: a, crime de emprego irregular de verbas ou rendas públicas; b, apenas infração administrativa; c, infração ética; d, falta disciplinar; ou e, conduta permitida em caso de urgência?
+[pause] [calm] Gabarito: letra a. Artigo cinquenta e dois.
+
+[warm] E aí, quantas você acertou? Escreve nos comentários.
+[calm] Se acertou oito ou mais, a Lei 8.080 já está no papo. Se errou alguma, volta no episódio daquele artigo. Cada um tem a lei seca, as pegadinhas e questões.
+[curious] E para fechar a legislação do SUS, assista também ao vídeo da Lei 8.142, que fala da participação da comunidade e do dinheiro que vai para os Estados e Municípios.
+
+[warm] Me siga para mais dicas sobre leis. Bons estudos!

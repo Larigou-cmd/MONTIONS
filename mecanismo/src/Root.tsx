@@ -43,6 +43,16 @@ import {
   CapaBrasilAntes1500B,
   DURACAO_BRASIL1500B,
 } from "./brasilAntes1500B/Video";
+import {
+  VideoGritoIpiranga,
+  CapaGritoIpiranga,
+  DURACAO_GRITO,
+} from "./gritoIpiranga/Video";
+import {
+  AmostraMesaDeLuz,
+  AmostraInvestigacao,
+  AmostraPontilhado,
+} from "./gritoIpiranga/Amostras";
 import { CapaMeiaVida } from "./papelMeiaVida/Capa";
 import {
   VideoMeiaVidaCompleto,
@@ -137,6 +147,11 @@ import {
 import { CapaLei8080Ep2Verde } from "./lei8080Verde/CapaEp2";
 import { CapaLei8080Ep3Verde } from "./lei8080Verde/CapaEp3";
 import { CapaLei8080Ep4Verde } from "./lei8080Verde/CapaEp4";
+import { CapaLei8080Ep5Verde } from "./lei8080Verde/CapaEp5";
+import {
+  VideoLei8080Ep5,
+  DURATION as DURATION_LEI8080E5,
+} from "./lei8080Ep5/Video";
 import {
   VideoLei8080Ep2,
   DURATION as DURATION_LEI8080E2,
@@ -2042,6 +2057,14 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
     />
     <Composition
+      id="Lei8080Ep5"
+      component={VideoLei8080Ep5}
+      durationInFrames={DURATION_LEI8080E5}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
       id="Lei8080Ep4"
       component={VideoLei8080Ep4}
       durationInFrames={DURATION_LEI8080E4}
@@ -2072,6 +2095,14 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Lei8080Ep5Capa"
+      component={CapaLei8080Ep5Verde}
+      durationInFrames={1}
+      fps={FPS}
+      width={1280}
+      height={720}
     />
     <Composition
       id="Lei8080Ep4Capa"
@@ -2404,6 +2435,46 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="BrasilAntes1500BCapa"
       component={CapaBrasilAntes1500B}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="GritoIpiranga"
+      component={VideoGritoIpiranga}
+      durationInFrames={DURACAO_GRITO}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="AmostraMesaDeLuz"
+      component={AmostraMesaDeLuz}
+      durationInFrames={150}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="AmostraInvestigacao"
+      component={AmostraInvestigacao}
+      durationInFrames={150}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="AmostraPontilhado"
+      component={AmostraPontilhado}
+      durationInFrames={150}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="GritoIpirangaCapa"
+      component={CapaGritoIpiranga}
       durationInFrames={1}
       fps={30}
       width={1280}

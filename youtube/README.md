@@ -124,6 +124,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 2 | Arts. 5º, 6º e 6º-A: objetivos e campo de atuação do SUS (estilo verde, voz Juliana) | [lei8080.md](textos/lei8080.md) | [capa_lei8080_ep02.png](capas/capa_lei8080_ep02.png) |
 | 3 | Art. 7º: princípios e diretrizes do SUS (estilo verde, narração gravada por ela) | [lei8080.md](textos/lei8080.md) | [capa_lei8080_ep03.png](capas/capa_lei8080_ep03.png) |
 | 4 | Arts. 8º ao 14-B: organização, direção e gestão do SUS (estilo verde, narração gravada por ela) | [lei8080.md](textos/lei8080.md) | [capa_lei8080_ep04.png](capas/capa_lei8080_ep04.png) |
+| 5 | Arts. 15 ao 19: competências da União, dos Estados e dos Municípios (estilo verde, narração gravada por ela) | [lei8080.md](textos/lei8080.md) | [capa_lei8080_ep05.png](capas/capa_lei8080_ep05.png) |
 
 ## Concursos (longos)
 

@@ -148,10 +148,15 @@ import { CapaLei8080Ep2Verde } from "./lei8080Verde/CapaEp2";
 import { CapaLei8080Ep3Verde } from "./lei8080Verde/CapaEp3";
 import { CapaLei8080Ep4Verde } from "./lei8080Verde/CapaEp4";
 import { CapaLei8080Ep5Verde } from "./lei8080Verde/CapaEp5";
+import { CapaLei8080Ep6Verde } from "./lei8080Verde/CapaEp6";
 import {
   VideoLei8080Ep5,
   DURATION as DURATION_LEI8080E5,
 } from "./lei8080Ep5/Video";
+import {
+  VideoLei8080Ep6,
+  DURATION as DURATION_LEI8080E6,
+} from "./lei8080Ep6/Video";
 import {
   VideoLei8080Ep2,
   DURATION as DURATION_LEI8080E2,
@@ -2057,6 +2062,14 @@ export const RemotionRoot: React.FC = () => (
       height={1080}
     />
     <Composition
+      id="Lei8080Ep6"
+      component={VideoLei8080Ep6}
+      durationInFrames={DURATION_LEI8080E6}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
+    <Composition
       id="Lei8080Ep5"
       component={VideoLei8080Ep5}
       durationInFrames={DURATION_LEI8080E5}
@@ -2095,6 +2108,14 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Lei8080Ep6Capa"
+      component={CapaLei8080Ep6Verde}
+      durationInFrames={1}
+      fps={FPS}
+      width={1280}
+      height={720}
     />
     <Composition
       id="Lei8080Ep5Capa"

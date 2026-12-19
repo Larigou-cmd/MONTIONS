@@ -4,6 +4,11 @@ import {
   DURACAO_CAIXA,
 } from "./caixaNota/Video";
 import {
+  VideoBombaGasolina,
+  CapaBombaGasolina,
+  DURACAO_BOMBA,
+} from "./bombaGasolina/Video";
+import {
   VideoNiveisSono,
   CapaNiveisSono,
   DURACAO_SONO,
@@ -2654,6 +2659,23 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="CapaGarra"
       component={CapaGarra}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="BombaGasolina"
+      component={VideoBombaGasolina}
+      durationInFrames={DURACAO_BOMBA}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ semAudio: false }}
+    />
+    <Composition
+      id="CapaBombaGasolina"
+      component={CapaBombaGasolina}
       durationInFrames={1}
       fps={30}
       width={1080}

@@ -4,6 +4,7 @@ import {
   DURACAO_CAIXA,
 } from "./caixaNota/Video";
 import { BuscaOverlay, DURACAO_BUSCA_OVERLAY } from "./buscaOverlay/Overlay";
+import { PrecosSupermercado, DURACAO_PRECOS } from "./buscaOverlay/Precos";
 import {
   VideoBombaGasolina,
   CapaBombaGasolina,
@@ -2685,6 +2686,14 @@ export const RemotionRoot: React.FC = () => (
       fps={30}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="PrecosSupermercado"
+      component={PrecosSupermercado}
+      durationInFrames={DURACAO_PRECOS}
+      fps={30}
+      width={1920}
+      height={1080}
     />
     <Composition
       id="BuscaOverlay"

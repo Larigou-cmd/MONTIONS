@@ -58,6 +58,11 @@ import {
   AmostraInvestigacao,
   AmostraPontilhado,
 } from "./gritoIpiranga/Amostras";
+import {
+  VideoRevoltaVacina,
+  CapaRevoltaVacina,
+  DURACAO_VACINA,
+} from "./revoltaVacina/Video";
 import { CapaMeiaVida } from "./papelMeiaVida/Capa";
 import {
   VideoMeiaVidaCompleto,
@@ -2501,6 +2506,22 @@ export const RemotionRoot: React.FC = () => (
     <Composition
       id="GritoIpirangaCapa"
       component={CapaGritoIpiranga}
+      durationInFrames={1}
+      fps={30}
+      width={1280}
+      height={720}
+    />
+    <Composition
+      id="RevoltaVacina"
+      component={VideoRevoltaVacina}
+      durationInFrames={DURACAO_VACINA}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="RevoltaVacinaCapa"
+      component={CapaRevoltaVacina}
       durationInFrames={1}
       fps={30}
       width={1280}

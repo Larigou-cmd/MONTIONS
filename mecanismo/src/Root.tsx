@@ -3,6 +3,7 @@ import {
   CapaCaixaNota,
   DURACAO_CAIXA,
 } from "./caixaNota/Video";
+import { BuscaOverlay, DURACAO_BUSCA_OVERLAY } from "./buscaOverlay/Overlay";
 import {
   VideoBombaGasolina,
   CapaBombaGasolina,
@@ -2684,6 +2685,15 @@ export const RemotionRoot: React.FC = () => (
       fps={30}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="BuscaOverlay"
+      component={BuscaOverlay}
+      durationInFrames={DURACAO_BUSCA_OVERLAY}
+      fps={30}
+      width={1920}
+      height={1080}
+      defaultProps={{ texto: "por que o supermercado não tem relógio" }}
     />
     <Composition
       id="BombaGasolina"

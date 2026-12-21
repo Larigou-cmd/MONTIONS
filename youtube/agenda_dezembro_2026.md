@@ -3,7 +3,7 @@
 Montada em 15/12/2026 comparando o TikTok Studio (60 publicações) com `1 - Farma.exe\Vídeos prontos`.
 Dias fixos: domingo, quarta e sexta. Quinta = TBT (origem de remédio), opcional. Nas quintas 24/12 e 31/12 não há TBT (ela não quis um novo).
 
-No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos`, no formato `NN - Tema - dia - onde postar` (ex.: `01 - Deixou o remédio no carro - qua 16.12 - TikTok, Kwai, Instagram e YouTube`). Todo vídeo novo entra nessa fila, no próximo dia livre (o próximo é sex 15.01), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
+No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos`, no formato `NN - Tema - dia - onde postar` (ex.: `01 - Deixou o remédio no carro - qua 16.12 - TikTok, Kwai, Instagram e YouTube`). Todo vídeo novo entra nessa fila, no próximo dia livre (o próximo é qua 13.01), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
 
 | Dia | Vídeo (arquivo em Vídeos prontos) | Por que nesse dia |
 |---|---|---|
@@ -11,6 +11,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qui 17/12 (TBT) | A origem da varfarina - do veneno de rato ao remédio | história de origem |
 | Sex 18/12 | Hidroclorotiazida e sol - sua pele pode ficar mais sensivel | verão |
 | Dom 20/12 | FPS 30 ou FPS 70 - qual a diferença de verdade | praia e piscina |
+| Seg 21/12 | Mpox - sintomas, como pega e quando procurar o posto (extra, tema quente) | saúde pública |
 | Qua 23/12 | 3 remédios que não combinam com álcool | festas |
 | Qui 24/12 (TBT) | sem TBT pronto (fazer um novo, se quiser) | véspera de Natal |
 | Sex 25/12 | Por que dá sono depois do almoço | almoço de Natal |
@@ -22,7 +23,6 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qua 06/01 | Lei 8.080 Ep. 04 - arts. 8º a 14-B (vídeo longo, só YouTube) | concursos |
 | Sex 09/01 | Lei 8.080 Ep. 05 - arts. 15 a 19 (vídeo longo, só YouTube) | concursos |
 | Dom 11/01 | Lei 8.080 Ep. 06 - arts. 19-A a 19-L (vídeo longo, só YouTube) | concursos |
-| Qua 13/01 | Mpox - sintomas, como pega e quando procurar o posto | saúde pública |
 
 ## YouTube (conferido em 15/12/2026: 54 Shorts e 6 longos publicados)
 

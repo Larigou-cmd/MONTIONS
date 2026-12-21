@@ -1,6 +1,6 @@
 # Mpox: sintomas, como pega e quando procurar o posto
 
-Vídeo do painel Edição com IA (estilo Palito pintado 3D), narração gravada por ela no ElevenLabs. Final com o avatar Farma.exe e a tela "Consulte um profissional" acrescentados em src/mpoxFinal. Na fila de qua 13.01.
+Vídeo do painel Edição com IA (estilo Palito pintado 3D), narração gravada por ela no ElevenLabs. Final com o avatar Farma.exe e a tela "Consulte um profissional" acrescentados em src/mpoxFinal. Postado fora da fila em seg 21.12, por ser tema quente.
 
 ===== YOUTUBE =====
 Título: Mpox: sintomas, como pega e quando procurar o posto (antiga varíola dos macacos)

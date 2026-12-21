@@ -115,6 +115,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 107 | Clopidogrel e omeprazol: o bloqueio no fígado (Modelo 12 HUD Neon; textos escritos em 15/12/2026) | [107_clopidogrel_omeprazol.md](textos/107_clopidogrel_omeprazol.md) | na pasta do vídeo |
 | 108 | Dipirona barrada nos EUA (esquete; textos escritos em 15/12/2026) | [108_dipirona_eua.md](textos/108_dipirona_eua.md) | sem capa |
 | 109 | Semaglutida × tirzepatida (Gemini/Veo; textos revisados para o TikTok em 15/12/2026) | [109_semaglutida_vs_tirzepatida.md](textos/109_semaglutida_vs_tirzepatida.md) | sem capa |
+| 110 | Mpox: sintomas, como pega e quando procurar o posto (Palito pintado 3D do painel Edição com IA, final com o avatar) | [110_mpox.md](textos/110_mpox.md) | [capa_mpox.png](capas/capa_mpox.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

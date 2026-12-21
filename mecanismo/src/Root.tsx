@@ -627,6 +627,7 @@ import {
   DURACAO_MAIORIDADE_MODELO,
 } from "./maioridadeModelo/Video";
 import { VideoMaioridade, CapaMaioridade } from "./maioridade/Video";
+import { VideoMpoxFinal, CapaMpox, DURATION_MPOX } from "./mpoxFinal/Video";
 import { DUR as DUR_MAIORIDADE } from "./maioridade/tempos";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -2128,6 +2129,22 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1280}
       height={720}
+    />
+    <Composition
+      id="MpoxFinal"
+      component={VideoMpoxFinal}
+      durationInFrames={DURATION_MPOX}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="MpoxCapa"
+      component={CapaMpox}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
     />
     <Composition
       id="Lei8080Ep5Capa"

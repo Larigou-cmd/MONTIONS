@@ -1,0 +1,6 @@
+# O repositorio e publico: o codigo usa o modelo do Edicao com IA (de terceiros) e fica so no computador
+*
+!.gitignore
+!roteiro.md
+!textos.md
+!CREDITOS.md

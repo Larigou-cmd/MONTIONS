@@ -13,7 +13,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Dom 20/12 | FPS 30 ou FPS 70 - qual a diferença de verdade | praia e piscina |
 | Seg 21/12 | Mpox - sintomas, como pega e quando procurar o posto (extra, tema quente) | saúde pública |
 | Qua 23/12 | 3 remédios que não combinam com álcool | festas |
-| Qui 24/12 (TBT) | sem TBT pronto (fazer um novo, se quiser) | véspera de Natal |
+| Qui 24/12 | Exagerou na ceia de Natal? O estômago falando (no lugar do TBT) | véspera de Natal |
 | Sex 25/12 | Por que dá sono depois do almoço | almoço de Natal |
 | Dom 27/12 | Laxante todo dia - seu colon pode estar desistindo | |
 | Qua 30/12 | Losartana e anti-inflamatório (ou LosartanaAineHud) | |

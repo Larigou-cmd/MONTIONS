@@ -628,6 +628,7 @@ import {
 } from "./maioridadeModelo/Video";
 import { VideoMaioridade, CapaMaioridade } from "./maioridade/Video";
 import { VideoMpoxFinal, CapaMpox, DURATION_MPOX } from "./mpoxFinal/Video";
+import { VideoCeiaEstomago, CapaCeiaEstomago, DURATION_CEIA, FPS_CEIA } from "./ceiaEstomago/Video";
 import { DUR as DUR_MAIORIDADE } from "./maioridade/tempos";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -2129,6 +2130,22 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS}
       width={1280}
       height={720}
+    />
+    <Composition
+      id="CeiaEstomago"
+      component={VideoCeiaEstomago}
+      durationInFrames={DURATION_CEIA}
+      fps={FPS_CEIA}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CeiaEstomagoCapa"
+      component={CapaCeiaEstomago}
+      durationInFrames={1}
+      fps={FPS_CEIA}
+      width={1080}
+      height={1920}
     />
     <Composition
       id="MpoxFinal"

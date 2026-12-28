@@ -1,5 +1,7 @@
 # 103 — Laxante todo dia: seu cólon pode estar desistindo
 
+> **SEGURADO em 27/12/2026: não postar.** Os textos abaixo são da versão antiga, com afirmações sem prova. Nova fala em `roteiros/laxante_colon.md`; os textos serão refeitos com o vídeo novo.
+
 Modelo 12 · HUD Neon · Short vertical 1080×1920 · ~108 s
 Textos reescritos em 13/12/2026 para bater com a narração (cólon catártico, dependência, água e eletrólitos, como reduzir).
 

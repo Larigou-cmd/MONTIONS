@@ -15,7 +15,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qua 23/12 | 3 remédios que não combinam com álcool | festas |
 | Qui 24/12 | Exagerou na ceia de Natal? O estômago falando (no lugar do TBT) | véspera de Natal |
 | Sex 25/12 | Por que dá sono depois do almoço | almoço de Natal |
-| Dom 27/12 | Laxante todo dia - seu colon pode estar desistindo | |
+| ~~Dom 27/12~~ SEGURADO | Laxante todo dia faz mal? (corrigindo a fala; não postar a versão antiga) | falta a nova narração |
 | Qua 30/12 | Losartana e anti-inflamatório (ou LosartanaAineHud) | |
 | Qui 31/12 | O fígado no Réveillon (falta gerar os 2 clipes) | véspera de Ano-Novo |
 | Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |

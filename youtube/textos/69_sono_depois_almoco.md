@@ -4,10 +4,10 @@ Formato "você dentro da cena", com o detalhe plantado das duas da tarde explica
 
 ### YouTube Shorts
 
-**Título:** Por que dá SONO depois do almoço? 😴🍽️ (não é o sangue saindo do cérebro) #shorts
+**Título:** Por que dá sono depois do almoço? Não é o sangue saindo do cérebro 😴
 
 **Descrição:**
-Duas da tarde e as pálpebras pesando? Não é só culpa da comida 😴
+Por que dá sono depois do almoço? Não é só culpa da comida: o seu relógio interno também derruba o alerta no começo da tarde 😴
 🧠 Mito: o sangue NÃO sai do cérebro para ir digerir. O cérebro controla o próprio fluxo de sangue, que quase não muda quando você come
 ⏰ O seu relógio interno já faz uma queda natural de alerta no começo da tarde, mesmo sem almoço pesado
 🍚 A comida piora: o açúcar do almoço pode acalmar os neurônios da orexina, a substância que te mantém acordado, e a barriga cheia liga o modo descanso
@@ -21,28 +21,28 @@ E você: café, cochilo ou caminhada? Comenta 👇
 Fontes: Guyton & Hall, Tratado de Fisiologia Médica (14ª ed.); Monk, Clinics in Sports Medicine (2005); Brooks e Lack, Sleep (2006); Buffey e colaboradores, Sports Medicine (2022); Burdakov e colaboradores, Neuron (2006).
 ⚠️ Conteúdo educativo. Não substitui orientação médica ou farmacêutica. Consulte um profissional de saúde para orientações. Vídeo e narração gerados com IA.
 
-#sono #almoco #cochilo #fisiologia #saude #farmacia #curiosidades #shorts
+#sono #almoco #cochilo #fisiologia #saude
 
 ### TikTok
 
 **Legenda:**
-Duas da tarde e o sono bate? 😴 Não é o sangue saindo do cérebro, e o horário não é coincidência ⏰ E aí: café, cochilo ou caminhada? 👇
+Por que dá sono depois do almoço? 😴 Não é o sangue saindo do cérebro: é o seu relógio interno, e a comida piora ⏰ O que ajuda a espantar o sono da tarde: café sem exagero, cochilo de 10 a 20 minutos ou uma caminhada curta. Qual é o seu? 👇
 ⚠️ Conteúdo educativo. Não substitui orientação médica ou farmacêutica.
 
-#sono #almoco #cochilo #curiosidades #saude #fisiologia
+#sono #almoco #cochilo #curiosidades #saude
 
 ### Kwai
 
 **Legenda:**
-Almoçou e bateu aquele sono? 😴🍽️ Seu relógio interno tem uma explicação, e a comida só piora. Comenta aqui o que você faz: café, cochilo ou caminhada? 👇
+Sono depois do almoço, por que acontece? 😴🍽️ Seu relógio interno já baixa o alerta no começo da tarde, e a comida piora. Um cochilo de 10 a 20 minutos ou uma caminhada curta ajudam. O que você faz: café, cochilo ou caminhada? 👇
 ⚠️ Conteúdo educativo. Não substitui orientação médica ou farmacêutica.
 
-#sono #almoco #curiosidades #saude #farmacia #kwai
+#sono #almoco #curiosidades #saude #farmacia
 
 ### Instagram e Facebook (Reels)
 
 **Legenda:**
-Imagina: você acabou de almoçar. Duas da tarde, e as pálpebras começam a pesar 😴
+Por que dá sono depois do almoço? Duas da tarde, e as pálpebras começam a pesar 😴
 
 Muita gente acha que é o sangue saindo do cérebro para ir digerir. Não é: o cérebro é tão protegido que o sangue que chega nele quase não muda quando você come 🧠
 
@@ -62,7 +62,7 @@ E você: café, cochilo ou caminhada? Comenta 👇 E me segue para mais curiosid
 ⚠️ Conteúdo educativo. Não substitui orientação médica ou farmacêutica. Consulte um profissional de saúde para orientações.
 Fontes: Guyton & Hall; Sleep (2006); Sports Medicine (2022).
 
-#sono #almoco #cochilo #fisiologia #saude #farmacia
+#sono #almoco #cochilo #fisiologia #saude
 
 ### Ao postar: marcar a IA (vídeo e voz gerados por IA)
 - TikTok: "Conteúdo gerado por IA"

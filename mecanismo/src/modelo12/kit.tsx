@@ -892,7 +892,16 @@ export const FinaisPadrao12: React.FC<{
   duracao: number;
   // seguro: tudo dentro de x 100..850, longe da coluna de ícones e do corte lateral do TikTok
   seguro?: boolean;
-}> = ({ f, meSiga, final, duracao, seguro = false }) => {
+  // centroLivre: no meio da tela, com letras menores (x 210..870) para não entrar nos ícones do TikTok
+  centroLivre?: boolean;
+}> = ({
+  f,
+  meSiga,
+  final,
+  duracao,
+  seguro = false,
+  centroLivre = false,
+}) => {
   const L = seguro ? 100 : 0;
   const LW = seguro ? 750 : W;
   return (
@@ -940,12 +949,12 @@ export const FinaisPadrao12: React.FC<{
             style={{
               position: "absolute",
               top: 1060,
-              left: seguro ? L : 110,
-              width: seguro ? LW : 860,
+              left: centroLivre ? 210 : seguro ? L : 110,
+              width: centroLivre ? 660 : seguro ? LW : 860,
               textAlign: "center",
               fontFamily: SANS,
               fontWeight: 700,
-              fontSize: 44,
+              fontSize: centroLivre ? 40 : 44,
               lineHeight: 1.3,
               color: COR12.BRANCO,
             }}
@@ -970,7 +979,17 @@ export const FinaisPadrao12: React.FC<{
                   textAlign: "center",
                   fontFamily: SERIF,
                   fontWeight: i === 1 ? 600 : 400,
-                  fontSize: seguro ? (i === 1 ? 72 : 66) : i === 1 ? 86 : 76,
+                  fontSize: centroLivre
+                    ? i === 1
+                      ? 60
+                      : 56
+                    : seguro
+                      ? i === 1
+                        ? 72
+                        : 66
+                      : i === 1
+                        ? 86
+                        : 76,
                   color: i === 1 ? COR12.NEON : COR12.BRANCO,
                   opacity: k * (1 - it(f, duracao - 8, duracao, 0, 1, IN)),
                   transform: `translateY(${(1 - k) * 36}px)`,

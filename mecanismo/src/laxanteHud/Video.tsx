@@ -1,6 +1,5 @@
-// "Laxante todo dia: seu cólon pode estar desistindo" — Modelo 12 · HUD Neon.
-// Alinhado com a narração MP3 (fala.json, 30 fps, ~104,7 s de voz).
-// Texto falado: src/laxanteHud/roteiro.md (igual a roteiros/laxante_colon.md).
+// "Laxante todo dia faz mal?" — Modelo 12 · HUD Neon (vídeo 103, versão corrigida em 27/12/2026).
+// Texto falado e fontes: roteiros/laxante_colon.md. Tempos: fala.json (30 fps), palavra por palavra.
 import React from "react";
 import {
   AbsoluteFill,
@@ -12,7 +11,6 @@ import {
 import { SANS } from "../fonts";
 import { H, OUT, P, W, it, rgba } from "../lib";
 import FALA from "./fala.json";
-import FALA_V1 from "./fala_v1.json";
 import {
   CabecalhoHud12,
   COR12,
@@ -26,1101 +24,1253 @@ import {
 } from "../modelo12/kit";
 
 const { BG0, PAINEL, CIANO, NEON, OURO, VERM, BRANCO, MINT } = COR12;
-
-// Narração regravada (13/12, 20h26): "Me siga" em 100,1 s; a voz termina em 104,3 s.
-const ME_SIGA = 3000;
-const FINAL = 3135;
-export const DURATION_LAXANTE = 3225;
-
-// As cenas abaixo foram marcadas nos tempos da 1ª gravação (fala_v1.json).
-// Para não remarcar tudo, o quadro atual é convertido para o tempo da 1ª
-// gravação, palavra por palavra (mesmo texto nas duas gravações).
-const PARES = (FALA as { f: number }[])
-  .map((p, i) => [p.f, (FALA_V1 as { f: number }[])[i].f] as [number, number])
-  .filter((p, i, a) => i === 0 || (p[0] > a[i - 1][0] && p[1] > a[i - 1][1]));
-const mapa = (x: number, de: 0 | 1, para: 0 | 1) => {
-  if (x <= PARES[0][de]) return x - PARES[0][de] + PARES[0][para];
-  for (let i = 1; i < PARES.length; i++) {
-    const a = PARES[i - 1], b = PARES[i];
-    if (x <= b[de])
-      return a[para] + ((x - a[de]) * (b[para] - a[para])) / (b[de] - a[de]);
-  }
-  const u = PARES[PARES.length - 1];
-  return x - u[de] + u[para];
+const PALAVRAS = FALA as { w: string; f: number }[];
+const limpa = (s: string) => s.toLowerCase().replace(/[.,?!:;]/g, "");
+// quadro em que a palavra é dita, procurando a partir de um quadro
+const t = (palavra: string, desde = 0) => {
+  const p = PALAVRAS.find((x) => x.f >= desde && limpa(x.w) === palavra);
+  if (!p) throw new Error(`palavra não encontrada na fala: ${palavra}`);
+  return p.f;
 };
-const paraV1 = (fNovo: number) => mapa(fNovo, 0, 1);
-const paraNovo = (fV1: number) => Math.round(mapa(fV1, 1, 0));
-// "Me siga" na 1ª gravação (as cenas usam esse tempo)
-const ME_SIGA_V1 = 3010;
 
-const FRASES = frasesHud12(FALA as { w: string; f: number }[], ME_SIGA, 3);
+const C1 = t("começa") - 4;
+const C2 = t("parece") - 4;
+const C3 = t("tudo") - 40;
+const C4 = t("agora") - 4;
+const C5 = t("isso") - 9;
+const C6 = t("fibra") - 4;
+const C5B = t("toma", C5) - 9;
+const C7 = t("tiver") - 7;
+const ME_SIGA = t("siga") - 4;
+const FINAL = 2545;
+export const DURATION_LAXANTE = 2635;
+
+const CORTES = [C1, C2, C3, C4, C5, C5B, C6, C7, ME_SIGA];
+const FRASES = frasesHud12(PALAVRAS, ME_SIGA, 3);
 const CHAVES = [
-  "cólon",
-  "desistindo",
   "preguiçoso",
-  "catártico",
-  "dependente",
-  "ciclo",
-  "desidratação",
-  "arritmia",
-  "fibras",
+  "outro",
+  "viciou",
+  "investigou",
+  "volume",
+  "estimulantes",
+  "potássio",
+  "coração",
+  "sete",
+  "cinco",
+  "reduzir",
+  "fibra",
   "água",
   "movimento",
-  "treinado",
-  "músculo",
+  "médico",
 ];
 
-// Cortes nas viradas da fala (quadros a 30 fps).
-const CORTES = [228, 690, 955, 1438, 2000, 2386, 2758, ME_SIGA_V1];
-
-const OV = "sfx_openverse/";
 const SFX: [number, string, number][] = [
-  [4, "KIT_WHOOSH", 0.12],
-  ...CORTES.slice(0, -1).map(
-    (c) => [c, "KIT_WHOOSH", 0.12] as [number, string, number],
-  ),
-  [ME_SIGA_V1 - 2, "KIT_WHOOSH", 0.14],
-  [63, "pop", 0.15],
-  [152, "tique", 0.14],
-  [408, "ding", 0.16],
-  [536, "grave_curto", 0.16],
-  [802, "tique", 0.14],
-  [1252, "grave_curto", 0.17],
-  [1353, "pop", 0.14],
-  [1648, "pop", 0.15],
-  [1797, "tique", 0.14],
-  [2087, "pop", 0.15],
-  [2269, "grave_curto", 0.16],
-  [2350, "grave_curto", 0.17],
-  [2466, "tique", 0.14],
-  [2544, "pop", 0.15],
-  [2587, "ding", 0.16],
-  [2766, "pop", 0.14],
-  [2797, "pop", 0.14],
-  [2825, "pop", 0.14],
-  [2918, "ding", 0.17],
+  ...CORTES.map((c) => [c - 2, "KIT_WHOOSH", 0.12] as [number, string, number]),
+  [t("risco") - 2, "grave_curto", 0.16],
+  [t("funciona"), "ding", 0.14],
+  [t("nada"), "grave_curto", 0.16],
+  [t("não", C2), "tique", 0.15],
+  [t("própria"), "pop", 0.14],
+  [t("aumentam"), "pop", 0.14],
+  [t("puxam"), "pop", 0.14],
+  [t("estimulantes"), "pop", 0.14],
+  [t("água", C4), "pop", 0.14],
+  [t("cansaço"), "tique", 0.14],
+  [t("fraqueza"), "tique", 0.14],
+  [t("ritmo"), "grave_curto", 0.16],
+  [t("sete"), "ding", 0.15],
+  [t("cinco"), "ding", 0.15],
+  [t("reduzir"), "pop", 0.14],
+  [t("voltar"), "ding", 0.14],
+  [t("não", t("receitou")), "tique", 0.15],
+  [t("sangue"), "tique", 0.14],
+  [t("dor", C7), "tique", 0.14],
+  [t("perda"), "tique", 0.14],
+  [t("procure"), "ding", 0.15],
 ];
 
 const entra = (f: number, at: number, ate: number, d = 12) =>
   Math.min(it(f, at, at + d, 0, 1, OUT), 1 - P(f, ate - 8, ate));
 
-// ---------------- Objetos centrais ----------------
+type Peca = { f: number; at: number; ate: number };
+const Tela: React.FC<{ k: number; children: React.ReactNode }> = ({
+  k,
+  children,
+}) => (
+  <svg
+    width={W}
+    height={H}
+    style={{ position: "absolute", left: 0, top: 0, opacity: k }}
+  >
+    {children}
+  </svg>
+);
+const Txt: React.FC<{
+  x: number;
+  y: number;
+  s: number;
+  cor?: string;
+  w?: number;
+  ancora?: "start" | "middle" | "end";
+  o?: number;
+  children: React.ReactNode;
+}> = ({
+  x,
+  y,
+  s,
+  cor = BRANCO,
+  w = 800,
+  ancora = "middle",
+  o = 1,
+  children,
+}) => (
+  <text
+    x={x}
+    y={y}
+    textAnchor={ancora}
+    fill={cor}
+    fontFamily={SANS}
+    fontWeight={w}
+    fontSize={s}
+    opacity={o}
+  >
+    {children}
+  </text>
+);
 
-// 0. Painel "uso de laxante" com contador de dias girando + selo dourado
-const ContadorDiasHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
+// ---------------- Cólon: gomos arredondados e uma onda que caminha ----------------
+type Pt = [number, number];
+const TRECHOS: Pt[][] = [
+  [
+    [330, 930],
+    [330, 590],
+  ],
+  [
+    [330, 590],
+    [330, 480],
+    [440, 480],
+  ],
+  [
+    [440, 480],
+    [640, 480],
+  ],
+  [
+    [640, 480],
+    [750, 480],
+    [750, 590],
+  ],
+  [
+    [750, 590],
+    [750, 790],
+  ],
+  [
+    [750, 790],
+    [750, 900],
+    [650, 900],
+  ],
+  [
+    [650, 900],
+    [540, 900],
+    [540, 985],
+  ],
+];
+const GOMOS: Pt[] = (() => {
+  const fino: Pt[] = TRECHOS.flatMap((tr) =>
+    Array.from({ length: 80 }, (_, i) => {
+      const u = i / 80;
+      if (tr.length === 2)
+        return [
+          tr[0][0] + (tr[1][0] - tr[0][0]) * u,
+          tr[0][1] + (tr[1][1] - tr[0][1]) * u,
+        ] as Pt;
+      const q = (n: 0 | 1) =>
+        (1 - u) ** 2 * tr[0][n] + 2 * (1 - u) * u * tr[1][n] + u * u * tr[2][n];
+      return [q(0), q(1)] as Pt;
+    }),
+  );
+  const out: Pt[] = [fino[0]];
+  let d = 0;
+  for (let i = 1; i < fino.length; i++) {
+    d += Math.hypot(fino[i][0] - fino[i - 1][0], fino[i][1] - fino[i - 1][1]);
+    if (d >= 62) {
+      out.push(fino[i]);
+      d = 0;
+    }
+  }
+  return out;
+})();
+const Colon: React.FC<{
+  f: number;
+  cor: string;
+  onda?: number;
+  escala?: number;
+}> = ({ f, cor, onda = 1, escala = 1 }) => {
+  const pos = (f * 0.22) % (GOMOS.length + 5);
+  // a onda aperta o gomo por onde passa e acende o seguinte
+  const perto = (i: number) => onda * Math.max(0, 1 - Math.abs(i - pos) / 1.8);
+  const r = (i: number) =>
+    (i === GOMOS.length - 1 ? 42 : 55) * (1 - 0.22 * perto(i));
+  return (
+    <g transform={`translate(540 700) scale(${escala}) translate(-540 -700)`}>
+      <g style={{ filter: `drop-shadow(0 0 16px ${rgba(cor, 0.45)})` }}>
+        {GOMOS.map(([x, y], i) => (
+          <circle key={i} cx={x} cy={y} r={r(i) + 5} fill={cor} />
+        ))}
+      </g>
+      {GOMOS.map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={r(i)} fill="#0c3a40" />
+      ))}
+      {GOMOS.map(([x, y], i) => (
+        <g key={i}>
+          <circle
+            cx={x}
+            cy={y}
+            r={r(i) * 0.86}
+            fill={rgba(cor, 0.2 + 0.5 * perto(i))}
+          />
+          <circle
+            cx={x - 14}
+            cy={y - 16}
+            r={r(i) * 0.24}
+            fill={BRANCO}
+            opacity={0.22}
+          />
+        </g>
+      ))}
+    </g>
+  );
+};
+
+// cartão vazio com "?", até a fala chegar no assunto dele
+const Espera: React.FC<{
+  f: number;
+  at: number;
+  o: number;
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  s: number;
+}> = ({ f, at, o, x, y, w, h, s }) => {
+  const k = it(f, at, at + 10, 0, 1, OUT) * o;
+  if (k <= 0) return null;
+  return (
+    <g opacity={k}>
+      <rect
+        x={x}
+        y={y}
+        width={w}
+        height={h}
+        rx={30}
+        fill={rgba(PAINEL, 0.7)}
+        stroke={CIANO}
+        strokeOpacity={0.6}
+        strokeWidth={3}
+        strokeDasharray="16 12"
+        strokeDashoffset={-f * 0.8}
+      />
+      <Txt
+        x={x + w / 2}
+        y={y + h / 2 + s * 0.36}
+        s={s}
+        w={900}
+        cor={CIANO}
+        o={0.65 + 0.2 * Math.sin(f / 7)}
+      >
+        ?
+      </Txt>
+    </g>
+  );
+};
+
+// ---------------- 0. Gancho: contador de dias ----------------
+const ContadorDias: React.FC<Peca> = ({ f, at, ate }) => {
   const k = entra(f, at, ate);
   if (k <= 0) return null;
-  const dia = Math.round(it(f, 150, 212, 1, 30, OUT));
-  const todoDia = f >= 194;
+  const dia = Math.round(it(f, 4, 34, 3, 30, OUT));
   return (
     <div
       style={{
         position: "absolute",
-        top: 420,
+        top: 450,
         left: 140,
         width: 800,
-        height: 440,
+        height: 400,
         borderRadius: 32,
         background: rgba(PAINEL, 0.92),
-        border: `3px solid ${todoDia ? OURO : CIANO}`,
-        boxShadow: `0 0 50px ${rgba(todoDia ? OURO : CIANO, 0.28)}`,
+        border: `3px solid ${OURO}`,
+        boxShadow: `0 0 50px ${rgba(OURO, 0.28)}`,
         opacity: k,
-        padding: "40px 46px",
+        padding: "36px 46px",
         boxSizing: "border-box",
-        transform: `scale(${0.92 + 0.08 * k})`,
+        fontFamily: SANS,
       }}
     >
       <div
-        style={{
-          fontFamily: SANS,
-          fontWeight: 800,
-          fontSize: 30,
-          color: MINT,
-          letterSpacing: 1,
-        }}
+        style={{ fontWeight: 800, fontSize: 34, color: MINT, letterSpacing: 1 }}
       >
-        USO DE LAXANTE
+        TOMANDO LAXANTE
       </div>
       <div
         style={{
           display: "flex",
           alignItems: "baseline",
-          gap: 18,
-          marginTop: 18,
+          gap: 20,
+          marginTop: 4,
         }}
       >
-        <span
-          style={{
-            fontFamily: SANS,
-            fontWeight: 800,
-            fontSize: 64,
-            color: BRANCO,
-          }}
-        >
+        <span style={{ fontWeight: 800, fontSize: 70, color: BRANCO }}>
           DIA
         </span>
         <span
           style={{
-            fontFamily: SANS,
             fontWeight: 900,
-            fontSize: 190,
-            lineHeight: 1,
-            letterSpacing: -6,
-            color: todoDia ? OURO : NEON,
-            textShadow: `0 0 34px ${rgba(todoDia ? OURO : NEON, 0.5)}`,
+            fontSize: 230,
+            lineHeight: 1.05,
+            letterSpacing: -8,
+            color: OURO,
+            textShadow: `0 0 34px ${rgba(OURO, 0.5)}`,
           }}
         >
           {dia}
         </span>
       </div>
-      {/* Cápsula */}
       <div
         style={{
           position: "absolute",
-          left: 50,
-          bottom: 46,
-          width: 210,
-          height: 64,
-          borderRadius: 32,
-          overflow: "hidden",
-          display: "flex",
-          border: `3px solid ${BRANCO}`,
-          transform: "rotate(-8deg)",
-        }}
-      >
-        <div style={{ flex: 1, background: rgba(CIANO, 0.55) }} />
-        <div style={{ flex: 1, background: rgba(OURO, 0.55) }} />
-      </div>
-      {/* Selo circular */}
-      <div
-        style={{
-          position: "absolute",
-          right: 46,
-          top: 110,
-          width: 210,
+          right: 56,
+          top: 130,
+          width: 118,
           height: 210,
-          borderRadius: "50%",
-          background: rgba(BG0, 0.9),
-          border: `5px solid ${OURO}`,
-          boxShadow: `0 0 34px ${rgba(OURO, 0.45)}`,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          opacity: it(f, 190, 202, 0.25, 1, OUT),
-          transform: `scale(${it(f, 190, 204, 0.85, 1, OUT)})`,
+          borderRadius: 60,
+          overflow: "hidden",
+          border: `5px solid ${BRANCO}`,
+          transform: `rotate(${18 + 3 * Math.sin(f / 9)}deg)`,
         }}
       >
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 900,
-            fontSize: 48,
-            color: OURO,
-            lineHeight: 1,
-          }}
-        >
-          TODO
-        </div>
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 900,
-            fontSize: 48,
-            color: OURO,
-            lineHeight: 1.1,
-          }}
-        >
-          DIA
-        </div>
+        <div style={{ height: "50%", background: rgba(CIANO, 0.75) }} />
+        <div style={{ height: "50%", background: rgba(OURO, 0.8) }} />
       </div>
     </div>
   );
 };
 
-// 1. Gráfico de barras: função natural do intestino caindo com as semanas
-const FuncaoCaindoHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
+// ---------------- 1. Dia após dia ----------------
+const DiaADia: React.FC<Peca> = ({ f, at, ate }) => {
   const k = entra(f, at, ate);
   if (k <= 0) return null;
-  const baseY = 900;
-  const barras = [
-    { x: 270, h: 330, rot: "DIA 1", cor: NEON, at: 368 },
-    { x: 450, h: 230, rot: "SEM 2", cor: OURO, at: 450 },
-    { x: 630, h: 130, rot: "SEM 4", cor: OURO, at: 470 },
-    { x: 810, h: 46, rot: "SEM 8", cor: VERM, at: 500 },
+  const linhas = [
+    {
+      r: "DIA 1",
+      s: f < t("toma", C1) ? "intestino preso" : "com laxante",
+      em: C1 + 3,
+      v: t("funciona"),
+      ok: true,
+    },
+    {
+      r: "DIA 2",
+      s: "com laxante",
+      em: t("toma", t("funciona")),
+      v: t("dia", C1),
+      ok: true,
+    },
+    {
+      r: "DIA 3",
+      s: "com laxante",
+      em: t("outro", t("dia", C1)) - 6,
+      v: t("outro", t("dia", C1)) + 6,
+      ok: true,
+    },
+    { r: "DIA 4", s: "SEM laxante", em: t("tenta"), v: t("nada"), ok: false },
   ];
   return (
-    <svg
-      width={W}
-      height={H}
-      style={{ position: "absolute", left: 0, top: 0, opacity: k }}
-    >
-      <text
-        x={540}
-        y={425}
-        textAnchor="middle"
-        fill={CIANO}
-        fontFamily={SANS}
-        fontWeight={800}
-        fontSize={30}
-        letterSpacing={1}
-      >
-        FUNÇÃO NATURAL DO INTESTINO
-      </text>
+    <Tela k={k}>
+      {linhas.map((l, i) => {
+        const e = it(f, l.em, l.em + 10, 0, 1, OUT);
+        const v = it(f, l.v, l.v + 8, 0, 1, OUT);
+        const cor = l.ok ? NEON : VERM;
+        const y = 350 + i * 172;
+        return (
+          <React.Fragment key={l.r}>
+            {i > 0 && (
+              <Espera
+                f={f}
+                at={at + 6 + i * 6}
+                o={1 - e}
+                x={130}
+                y={y}
+                w={820}
+                h={146}
+                s={80}
+              />
+            )}
+            <g opacity={e} transform={`translate(${(1 - e) * -40} 0)`}>
+              <rect
+                x={130}
+                y={y}
+                width={820}
+                height={146}
+                rx={26}
+                fill={rgba(PAINEL, 0.92)}
+                stroke={v > 0.5 ? cor : CIANO}
+                strokeWidth={3}
+              />
+              <Txt x={175} y={y + 68} s={52} w={900} ancora="start">
+                {l.r}
+              </Txt>
+              <Txt
+                x={175}
+                y={y + 114}
+                s={40}
+                cor={l.ok ? MINT : VERM}
+                ancora="start"
+              >
+                {l.s}
+              </Txt>
+              <g opacity={v}>
+                <Txt x={800} y={y + 90} s={46} w={900} cor={cor} ancora="end">
+                  {l.ok ? "FUNCIONA" : "NADA"}
+                </Txt>
+                <circle
+                  cx={872}
+                  cy={y + 73}
+                  r={36}
+                  fill={rgba(cor, 0.2)}
+                  stroke={cor}
+                  strokeWidth={4}
+                />
+                <path
+                  d={
+                    l.ok
+                      ? `M 856 ${y + 74} l 12 13 l 22 -27`
+                      : `M 859 ${y + 60} l 26 26 M 885 ${y + 60} l -26 26`
+                  }
+                  fill="none"
+                  stroke={cor}
+                  strokeWidth={7}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </g>
+            </g>
+          </React.Fragment>
+        );
+      })}
+    </Tela>
+  );
+};
+
+// ---------------- 3. Os três tipos ----------------
+const TresTipos: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  const A = t("aumentam") - 8,
+    B = t("puxam") - 8,
+    D = t("estimulantes") - 4;
+  const cartoes = [
+    { em: A, cor: NEON, a: "AUMENTA O VOLUME", b: "das fezes" },
+    { em: B, cor: CIANO, a: "PUXA ÁGUA", b: "para dentro do intestino" },
+    { em: D, cor: OURO, a: "ESTIMULANTE", b: "faz o músculo empurrar" },
+  ];
+  const ativo = f >= D ? 2 : f >= B ? 1 : 0;
+  return (
+    <Tela k={k}>
+      {cartoes.map((c, i) => {
+        const e = it(f, c.em, c.em + 11, 0, 1, OUT);
+        const y = 340 + i * 232;
+        const o = e * (i === ativo ? 1 : 0.62);
+        const cx = 235,
+          cy = y + 100;
+        return (
+          <React.Fragment key={c.a}>
+            <Espera
+              f={f}
+              at={at + 4 + i * 7}
+              o={1 - e}
+              x={110}
+              y={y}
+              w={860}
+              h={200}
+              s={110}
+            />
+            <g opacity={o} transform={`translate(${(1 - e) * 50} 0)`}>
+              <rect
+                x={110}
+                y={y}
+                width={860}
+                height={200}
+                rx={28}
+                fill={rgba(PAINEL, 0.92)}
+                stroke={c.cor}
+                strokeWidth={i === ativo ? 4 : 2.5}
+              />
+              {i === 0 &&
+                (() => {
+                  const g = it(f, c.em + 8, c.em + 50, 26, 58, OUT);
+                  return [0, 1, 2, 3, 4, 5].map((n) => (
+                    <circle
+                      key={n}
+                      cx={cx + Math.cos(n * 1.047) * g * 0.72}
+                      cy={cy + Math.sin(n * 1.047) * g * 0.72}
+                      r={g * 0.5}
+                      fill={rgba(NEON, 0.28)}
+                      stroke={NEON}
+                      strokeWidth={3}
+                    />
+                  ));
+                })()}
+              {i === 1 && (
+                <>
+                  <path
+                    d={`M ${cx - 70} ${cy + 46} H ${cx + 70} M ${cx - 70} ${cy + 78} H ${cx + 70}`}
+                    stroke={CIANO}
+                    strokeWidth={5}
+                    strokeLinecap="round"
+                  />
+                  {[-42, 0, 42].map((dx, n) => {
+                    const p = ((f + n * 11) % 34) / 34;
+                    const gy = cy - 62 + p * 104;
+                    return (
+                      <path
+                        key={n}
+                        d={`M ${cx + dx} ${gy - 20} q 15 21 0 33 q -15 -12 0 -33 Z`}
+                        fill={CIANO}
+                        opacity={1 - p * 0.5}
+                      />
+                    );
+                  })}
+                </>
+              )}
+              {i === 2 &&
+                [0, 1, 2, 3].map((n) => (
+                  <rect
+                    key={n}
+                    x={cx - 74 + n * 38}
+                    y={cy - 48 + 13 * Math.sin(f / 3.5 - n)}
+                    width={31}
+                    height={96}
+                    rx={13}
+                    fill={rgba(OURO, 0.3)}
+                    stroke={OURO}
+                    strokeWidth={3.5}
+                  />
+                ))}
+              <Txt x={345} y={y + 92} s={50} w={900} cor={c.cor} ancora="start">
+                {c.a}
+              </Txt>
+              <Txt x={345} y={y + 144} s={44} ancora="start">
+                {c.b}
+              </Txt>
+            </g>
+          </React.Fragment>
+        );
+      })}
+    </Tela>
+  );
+};
+
+// ---------------- 4. Gota perdendo água e potássio; depois o traço do coração ----------------
+const Gota: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  const ini = t("perder");
+  const cx = 540,
+    cy = 545,
+    topo = 385,
+    fundo = 690;
+  const nivel = it(f, ini - 10, ini + 90, 0.95, 0.3, OUT);
+  const nY = fundo - (fundo - topo) * nivel;
+  const d = `M ${cx} ${topo} C ${cx + 40} ${topo + 80} ${cx + 118} ${cy + 10} ${cx + 118} ${cy + 45} A 118 100 0 0 1 ${cx - 118} ${cy + 45} C ${cx - 118} ${cy + 10} ${cx - 40} ${topo + 80} ${cx} ${topo} Z`;
+  return (
+    <Tela k={k}>
+      <defs>
+        <clipPath id="gotaLax">
+          <path d={d} />
+        </clipPath>
+      </defs>
+      <path d={d} fill={rgba(PAINEL, 0.8)} />
+      <rect
+        x={cx - 140}
+        y={nY + Math.sin(f / 6) * 5}
+        width={280}
+        height={360}
+        fill={rgba(CIANO, 0.5)}
+        clipPath="url(#gotaLax)"
+      />
+      <path
+        d={d}
+        fill="none"
+        stroke={CIANO}
+        strokeWidth={5}
+        style={{ filter: `drop-shadow(0 0 14px ${rgba(CIANO, 0.5)})` }}
+      />
+      {f >= ini - 6 &&
+        ["K⁺", "H₂O", "K⁺", "H₂O", "K⁺", "H₂O"].map((s, i) => {
+          const p = ((f - ini + 6 + i * 20) % 120) / 120;
+          if (f - ini + 6 < 12) return null;
+          const lado = i % 2 ? 1 : -1;
+          return (
+            <Txt
+              key={i}
+              x={cx + lado * (140 + p * 250)}
+              y={cy - 40 + (i % 3) * 52 + p * 46}
+              s={44}
+              cor={s === "K⁺" ? OURO : CIANO}
+              o={Math.sin(p * Math.PI)}
+            >
+              {s}
+            </Txt>
+          );
+        })}
+    </Tela>
+  );
+};
+const Traco: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  // batidas em intervalos desiguais: só ilustra "ritmo alterado"
+  const pts: string[] = ["M 150 1005"];
+  [0, 250, 390, 640].forEach((x) =>
+    pts.push(
+      `L ${190 + x} 1005 l 14 -14 l 12 14 l 10 0 l 12 -78 l 16 112 l 12 -34`,
+    ),
+  );
+  pts.push("L 930 1005");
+  return (
+    <Tela k={k}>
+      <path
+        d={pts.join(" ")}
+        pathLength={100}
+        fill="none"
+        stroke={VERM}
+        strokeWidth={5}
+        strokeLinejoin="round"
+        strokeDasharray="100 200"
+        strokeDashoffset={it(f, at, at + 34, 100, 0, OUT)}
+        style={{ filter: `drop-shadow(0 0 12px ${VERM})` }}
+      />
+    </Tela>
+  );
+};
+
+// ---------------- 5. Limites de dias ----------------
+const Limites: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  const cart = [
+    {
+      em: t("receita") - 4,
+      num: t("sete"),
+      n: 7,
+      tit: "SEM RECEITA",
+      sub: "no máximo",
+      cor: NEON,
+      x: 305,
+    },
+    {
+      em: t("bisacodil", C5) - 4,
+      num: t("cinco"),
+      n: 5,
+      tit: "BISACODIL",
+      sub: "seguidos, no máximo",
+      cor: OURO,
+      x: 775,
+    },
+  ];
+  return (
+    <Tela k={k}>
+      {cart.map((c) => {
+        const e = it(f, c.em, c.em + 11, 0, 1, OUT);
+        const v = it(f, c.num - 12, c.num + 4, 0, 1, OUT);
+        return (
+          <React.Fragment key={c.tit}>
+            <Espera
+              f={f}
+              at={at + 4}
+              o={1 - e}
+              x={c.x - 215}
+              y={390}
+              w={430}
+              h={520}
+              s={230}
+            />
+            <g opacity={e} transform={`translate(0 ${(1 - e) * 36})`}>
+              <rect
+                x={c.x - 215}
+                y={390}
+                width={430}
+                height={520}
+                rx={32}
+                fill={rgba(PAINEL, 0.92)}
+                stroke={c.cor}
+                strokeWidth={4}
+                style={{ filter: `drop-shadow(0 0 20px ${rgba(c.cor, 0.3)})` }}
+              />
+              <Txt x={c.x} y={462} s={44} w={900} cor={c.cor}>
+                {c.tit}
+              </Txt>
+              <Txt x={c.x} y={690} s={230} w={900} cor={BRANCO} o={v}>
+                {Math.max(1, Math.round(c.n * v))}
+              </Txt>
+              <Txt x={c.x} y={765} s={58} w={900} cor={c.cor} o={v}>
+                DIAS
+              </Txt>
+              <Txt x={c.x} y={818} s={33} cor={MINT} o={v}>
+                {c.sub}
+              </Txt>
+              {Array.from({ length: 7 }, (_, i) => (
+                <rect
+                  key={i}
+                  x={c.x - 171 + i * 50}
+                  y={848}
+                  width={40}
+                  height={32}
+                  rx={8}
+                  fill={i < c.n * v ? c.cor : "none"}
+                  fillOpacity={0.85}
+                  stroke={i < c.n ? c.cor : COR12.CINZA}
+                  strokeWidth={2.5}
+                />
+              ))}
+            </g>
+          </React.Fragment>
+        );
+      })}
+    </Tela>
+  );
+};
+
+// ---------------- 5b. Reduzir aos poucos ----------------
+const Degraus: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  const base = 900,
+    r = t("reduzir"),
+    v = t("tempo", C5B);
+  const sobe = it(f, v, t("funcionar") + 8, 0, 1);
+  return (
+    <Tela k={k}>
       <line
-        x1={170}
-        y1={baseY}
-        x2={910}
-        y2={baseY}
+        x1={150}
+        y1={base}
+        x2={930}
+        y2={base}
         stroke={CIANO}
         strokeWidth={3}
         strokeOpacity={0.7}
       />
-      {barras.map((b, i) => {
-        const hk = it(f, b.at, b.at + 18, 0, 1, OUT);
-        const h = b.h * hk;
+      {[300, 240, 180, 120, 60].map((h0, i) => {
+        const hk = it(f, at + 4 + i * 5, at + 18 + i * 5, 0, 1, OUT);
+        const h =
+          300 + (h0 - 300) * it(f, r - 8 + i * 7, r + 10 + i * 7, 0, 1, OUT);
         return (
-          <g key={i} opacity={Math.min(1, hk * 2)}>
+          <rect
+            key={i}
+            x={185 + i * 146}
+            y={base - h * hk}
+            width={120}
+            height={h * hk}
+            rx={12}
+            fill={rgba(OURO, 0.24)}
+            stroke={OURO}
+            strokeWidth={3}
+            opacity={Math.min(1, hk * 2)}
+          />
+        );
+      })}
+      <Txt
+        x={245}
+        y={base + 44}
+        s={40}
+        cor={OURO}
+        o={it(f, at + 6, at + 18, 0, 1)}
+      >
+        laxante
+      </Txt>
+      <path
+        d="M 185 870 C 420 860 600 800 900 610"
+        pathLength={100}
+        fill="none"
+        stroke={NEON}
+        strokeWidth={9}
+        strokeLinecap="round"
+        strokeDasharray="100 200"
+        strokeDashoffset={100 - 100 * sobe}
+        opacity={sobe > 0.01 ? 1 : 0}
+        style={{ filter: `drop-shadow(0 0 14px ${NEON})` }}
+      />
+      <Txt
+        x={920}
+        y={580}
+        s={40}
+        cor={NEON}
+        ancora="end"
+        o={P(f, t("intestino", v), t("intestino", v) + 12)}
+      >
+        intestino voltando
+      </Txt>
+    </Tela>
+  );
+};
+
+// ---------------- 7. Sinais de alerta ----------------
+const Alerta: React.FC<Peca> = ({ f, at, ate }) => {
+  const k = entra(f, at, ate);
+  if (k <= 0) return null;
+  const l = [
+    { em: t("sangue"), s: "SANGUE NAS FEZES" },
+    { em: t("dor", C7), s: "DOR QUE NÃO PASSA" },
+    { em: t("perda"), s: "PERDA DE PESO SEM MOTIVO" },
+  ];
+  return (
+    <Tela k={k}>
+      {l.map((x, i) => {
+        const e = it(f, x.em - 4, x.em + 8, 0, 1, OUT);
+        const y = 370 + i * 160;
+        return (
+          <g key={x.s} opacity={e} transform={`translate(${(1 - e) * -40} 0)`}>
             <rect
-              x={b.x - 60}
-              y={baseY - h}
-              width={120}
-              height={h}
-              rx={12}
-              fill={rgba(b.cor, 0.28)}
-              stroke={b.cor}
+              x={110}
+              y={y}
+              width={860}
+              height={130}
+              rx={26}
+              fill={rgba(PAINEL, 0.92)}
+              stroke={VERM}
               strokeWidth={3.5}
-              style={{ filter: `drop-shadow(0 0 14px ${rgba(b.cor, 0.5)})` }}
             />
-            <text
-              x={b.x}
-              y={baseY + 46}
-              textAnchor="middle"
-              fill={BRANCO}
-              fontFamily={SANS}
-              fontWeight={800}
-              fontSize={28}
-            >
-              {b.rot}
-            </text>
+            <path
+              d={`M 190 ${y + 32} l 38 66 h -76 Z`}
+              fill={rgba(VERM, 0.2)}
+              stroke={VERM}
+              strokeWidth={5}
+              strokeLinejoin="round"
+            />
+            <Txt x={190} y={y + 90} s={40} w={900} cor={VERM}>
+              !
+            </Txt>
+            <Txt x={262} y={y + 80} s={43} w={900} ancora="start">
+              {x.s}
+            </Txt>
           </g>
         );
       })}
-    </svg>
-  );
-};
-
-// 2a / 5b. Tubo do intestino com ondas de contração (forçadas ou naturais)
-const IntestinoHud: React.FC<{
-  f: number;
-  at: number;
-  ate: number;
-  modo: "forcado" | "natural";
-  rotulo: string;
-}> = ({ f, at, ate, modo, rotulo }) => {
-  const k = entra(f, at, ate);
-  if (k <= 0) return null;
-  const cx = 540,
-    cy = 700;
-  const forcado = modo === "forcado";
-  const vel = forcado ? 3.2 : 7;
-  const amp = forcado ? 30 : 16;
-  const corA = forcado ? VERM : NEON;
-  const corB = forcado ? OURO : CIANO;
-  return (
-    <svg
-      width={W}
-      height={H}
-      style={{ position: "absolute", left: 0, top: 0, opacity: k }}
-    >
-      <rect
-        x={cx - 360}
-        y={cy - 80}
-        width={720}
-        height={160}
-        rx={40}
-        fill={rgba(PAINEL, 0.8)}
-        stroke={corA}
-        strokeWidth={3}
-        strokeOpacity={0.45}
-      />
-      {Array.from({ length: 8 }, (_, i) => {
-        const sx = cx - 320 + i * 90;
-        const wave = Math.sin(f / vel + i * 0.9) * amp;
-        const cor = i % 2 === 0 ? corA : corB;
-        return (
-          <rect
-            key={i}
-            x={sx}
-            y={cy - 55 + wave}
-            width={72}
-            height={110}
-            rx={20}
-            fill={rgba(cor, 0.2 + 0.12 * Math.sin(f / 6 + i))}
-            stroke={cor}
-            strokeWidth={2.5}
-          />
-        );
-      })}
-      {/* Setas do conteúdo sendo empurrado */}
-      {forcado &&
-        [0, 1, 2].map((i) => {
-          const x = cx - 300 + (((f - at) * 9 + i * 240) % 720);
-          return (
-            <path
-              key={i}
-              d={`M ${x} ${cy - 18} L ${x + 30} ${cy} L ${x} ${cy + 18}`}
-              fill="none"
-              stroke={BRANCO}
-              strokeWidth={5}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              opacity={0.75}
-            />
-          );
-        })}
-      <text
-        x={cx}
-        y={cy + 135}
-        textAnchor="middle"
-        fill={corA}
-        fontFamily={SANS}
-        fontWeight={800}
-        fontSize={30}
-      >
-        {rotulo}
-      </text>
-    </svg>
-  );
-};
-
-// 2b. Painel monitor: força própria do cólon caindo (memória muscular → preguiçoso)
-const ForcaColonHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
-  const k = entra(f, at, ate, 10);
-  if (k <= 0) return null;
-  const pct = Math.round(it(f, 1145, 1268, 100, 20, OUT));
-  const cor = pct > 60 ? NEON : pct > 35 ? OURO : VERM;
-  return (
-    <div
-      style={{
-        position: "absolute",
-        top: 380,
-        left: 90,
-        width: 900,
-        height: 500,
-        borderRadius: 32,
-        background: rgba(PAINEL, 0.92),
-        border: `3px solid ${cor}`,
-        boxShadow: `0 0 50px ${rgba(cor, 0.3)}`,
-        opacity: k,
-        padding: "36px 40px",
-        boxSizing: "border-box",
-      }}
-    >
-      <div
-        style={{ fontFamily: SANS, fontWeight: 800, fontSize: 30, color: MINT }}
-      >
-        FORÇA PRÓPRIA DO CÓLON
-      </div>
-      <div
-        style={{
-          fontFamily: SANS,
-          fontWeight: 900,
-          fontSize: 150,
-          lineHeight: 1.05,
-          letterSpacing: -5,
-          color: cor,
-          textShadow: `0 0 34px ${rgba(cor, 0.5)}`,
-        }}
-      >
-        {pct}%
-      </div>
-      <div
-        style={{
-          marginTop: 16,
-          width: 560,
-          height: 40,
-          borderRadius: 20,
-          border: `3px solid ${rgba(BRANCO, 0.6)}`,
-          overflow: "hidden",
-        }}
-      >
-        <div
-          style={{
-            width: `${pct}%`,
-            height: "100%",
-            background: cor,
-            boxShadow: `0 0 20px ${cor}`,
-          }}
-        />
-      </div>
-      <div
-        style={{
-          marginTop: 22,
-          fontFamily: SANS,
-          fontWeight: 800,
-          fontSize: 38,
-          color: BRANCO,
-        }}
-      >
-        {pct > 60 ? "memória muscular" : "contração natural fraca"}
-      </div>
-      <div
-        style={{
-          position: "absolute",
-          right: 40,
-          top: 40,
-          width: 170,
-          height: 170,
-          borderRadius: "50%",
-          background: rgba(BG0, 0.9),
-          border: `4px solid ${OURO}`,
-          boxShadow: `0 0 28px ${rgba(OURO, 0.4)}`,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-        }}
-      >
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 800,
-            fontSize: 24,
-            color: MINT,
-          }}
-        >
-          LAXANTE
-        </div>
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 900,
-            fontSize: 34,
-            color: OURO,
-            lineHeight: 1.1,
-          }}
-        >
-          TODO
-        </div>
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 900,
-            fontSize: 34,
-            color: OURO,
-            lineHeight: 1,
-          }}
-        >
-          DIA
-        </div>
-      </div>
-    </div>
-  );
-};
-
-// 3. Ciclo da dependência (cólon catártico)
-const CicloHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
-  const k = entra(f, at, ate);
-  if (k <= 0) return null;
-  const cx = 540,
-    cy = 660,
-    r = 210;
-  const gira =
-    f < 1797 ? 0 : 0.9 * (f - 1797) + (f > 1862 ? 0.012 * (f - 1862) ** 2 : 0);
-  const anelK = it(f, 1797, 1812, 0.35, 1, OUT);
-  const centro = f < 1797 ? "NÃO CONTRAI|SOZINHO" : "CICLO";
-  const centroK =
-    f < 1797 ? it(f, 1585, 1598, 0, 1, OUT) : it(f, 1800, 1812, 0, 1, OUT);
-  return (
-    <svg
-      width={W}
-      height={H}
-      style={{ position: "absolute", left: 0, top: 0, opacity: k }}
-    >
-      <circle
-        cx={cx}
-        cy={cy}
-        r={r}
-        fill={rgba(PAINEL, 0.55)}
-        stroke={CIANO}
-        strokeWidth={3.5}
-        strokeDasharray="22 14"
-        strokeOpacity={anelK}
-        style={{ filter: `drop-shadow(0 0 12px ${rgba(CIANO, 0.4)})` }}
-      />
-      {f >= 1797 &&
-        [0, 120, 240].map((a0, i) => {
-          const a = ((a0 + gira) * Math.PI) / 180;
-          const x = cx + Math.cos(a) * r;
-          const y = cy + Math.sin(a) * r;
-          const ang = a0 + gira + 90;
-          return (
-            <path
-              key={i}
-              d="M -16 -20 L 14 0 L -16 20"
-              transform={`translate(${x} ${y}) rotate(${ang})`}
-              fill="none"
-              stroke={VERM}
-              strokeWidth={7}
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              opacity={anelK}
-              style={{ filter: `drop-shadow(0 0 10px ${VERM})` }}
-            />
-          );
-        })}
-      <Mira12
-        cx={cx}
-        cy={cy}
-        r={70}
-        cor={f < 1797 ? CIANO : VERM}
-        f={f}
-        k={0.5 * k}
-      />
-      {centro.split("|").map((l, i, arr) => (
-        <text
-          key={l}
-          x={cx}
-          y={cy + 14 + (i - (arr.length - 1) / 2) * 52}
-          textAnchor="middle"
-          fill={f < 1797 ? BRANCO : VERM}
-          fontFamily={SANS}
-          fontWeight={900}
-          fontSize={f < 1797 ? 44 : 64}
-          opacity={centroK}
-          style={{ filter: "drop-shadow(0 2px 8px #000)" }}
-        >
-          {l}
-        </text>
-      ))}
-    </svg>
-  );
-};
-
-// 4. Gota d'água perdendo água e eletrólitos
-const GotaDrenandoHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
-  const k = entra(f, at, ate);
-  if (k <= 0) return null;
-  const cx = 540,
-    cy = 560;
-  const nivel = it(f, 2074, 2260, 1, 0.35, OUT);
-  const topo = cy - 150,
-    fundo = cy + 110;
-  const nivelY = fundo - (fundo - topo) * nivel;
-  const gota = `M ${cx} ${topo} Q ${cx + 115} ${cy - 10} ${cx + 100} ${cy + 40} Q ${cx + 80} ${fundo} ${cx} ${fundo} Q ${cx - 80} ${fundo} ${cx - 100} ${cy + 40} Q ${cx - 115} ${cy - 10} ${cx} ${topo} Z`;
-  const ions = ["Na⁺", "K⁺", "H₂O", "K⁺", "Na⁺", "H₂O"];
-  return (
-    <svg
-      width={W}
-      height={H}
-      style={{ position: "absolute", left: 0, top: 0, opacity: k }}
-    >
-      <defs>
-        <clipPath id="gotaClip">
-          <path d={gota} />
-        </clipPath>
-      </defs>
-      <path d={gota} fill={rgba(PAINEL, 0.7)} />
-      <rect
-        x={cx - 130}
-        y={nivelY + Math.sin(f / 6) * 4}
-        width={260}
-        height={fundo - nivelY + 20}
-        fill={rgba(CIANO, 0.45)}
-        clipPath="url(#gotaClip)"
-      />
-      <path
-        d={gota}
-        fill="none"
-        stroke={CIANO}
-        strokeWidth={4}
-        style={{ filter: `drop-shadow(0 0 14px ${rgba(CIANO, 0.5)})` }}
-      />
-      {f >= 2074 &&
-        ions.map((t, i) => {
-          const p = ((f - 2074 + i * 22) % 130) / 130;
-          const lado = i % 2 === 0 ? -1 : 1;
-          const x = cx + lado * (90 + p * 300);
-          const y = cy + 40 - i * 18 + p * 60;
-          return (
-            <text
-              key={i}
-              x={x}
-              y={y}
-              textAnchor="middle"
-              fill={i % 3 === 2 ? CIANO : OURO}
-              fontFamily={SANS}
-              fontWeight={800}
-              fontSize={32}
-              opacity={(1 - p) * 0.95}
-            >
-              {t}
-            </text>
-          );
-        })}
-    </svg>
-  );
-};
-
-// 5a. Degraus descendo: reduzir aos poucos
-const DegrausHud: React.FC<{ f: number; at: number; ate: number }> = ({
-  f,
-  at,
-  ate,
-}) => {
-  const k = entra(f, at, ate);
-  if (k <= 0) return null;
-  const baseY = 900;
-  const alturas = [300, 240, 180, 120, 60];
-  return (
-    <svg
-      width={W}
-      height={H}
-      style={{ position: "absolute", left: 0, top: 0, opacity: k }}
-    >
-      <line
-        x1={170}
-        y1={baseY}
-        x2={910}
-        y2={baseY}
-        stroke={CIANO}
-        strokeWidth={3}
-        strokeOpacity={0.7}
-      />
-      {alturas.map((h0, i) => {
-        const hk = it(f, 2544 + i * 8, 2544 + i * 8 + 16, 0, 1, OUT);
-        const h = h0 * hk;
-        const x = 230 + i * 130;
-        const cor = i < 2 ? OURO : NEON;
-        return (
-          <rect
-            key={i}
-            x={x}
-            y={baseY - h}
-            width={100}
-            height={h}
-            rx={10}
-            fill={rgba(cor, 0.25)}
-            stroke={cor}
-            strokeWidth={3}
-            opacity={Math.min(1, hk * 2)}
-            style={{ filter: `drop-shadow(0 0 12px ${rgba(cor, 0.45)})` }}
-          />
-        );
-      })}
-    </svg>
+    </Tela>
   );
 };
 
 // ---------------- Vídeo ----------------
+// A pedido dela (27/12/2026): tudo longe dos ícones e do texto do TikTok.
+// As cenas foram desenhadas em x 90..990; aqui encolhem para x 100..850, com a legenda logo abaixo.
+const ESCALA = 0.833;
+const AreaLivre: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <AbsoluteFill
+    style={{
+      transformOrigin: "0 0",
+      transform: `translate(${475 - 540 * ESCALA}px, 100px) scale(${ESCALA})`,
+    }}
+  >
+    {children}
+  </AbsoluteFill>
+);
+
 export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
   comVoz = true,
 }) => {
-  const fr = useCurrentFrame();
-  // f = tempo na 1ª gravação (cenas); fr = quadro real (voz, legenda, finais)
-  const f = Math.min(paraV1(fr), ME_SIGA_V1 + (fr - ME_SIGA));
-  const naNarracao = fr < ME_SIGA;
+  const f = useCurrentFrame();
+  const E = (p: Omit<React.ComponentProps<typeof EtiquetaHud12>, "f">) => (
+    <EtiquetaHud12 f={f} {...p} />
+  );
+  const provaram = t("não", C2),
+    voltou = t("voltou");
 
   return (
     <AbsoluteFill style={{ background: BG0 }}>
       <Fundo12 f={f} />
 
-      {/* Cena 0 — gancho: laxante todo dia (0–7,6 s) */}
-      {f < 228 && (
-        <>
-          <CabecalhoHud12 f={f} at={2} ate={224} texto="LAXANTE" modo="mono" />
-          <EtiquetaHud12
-            f={f}
-            at={63}
-            ate={224}
-            x={540}
-            y={350}
-            texto="PRISÃO DE VENTRE"
-            variante="ciano"
-            size={32}
-          />
-          <ContadorDiasHud f={f} at={14} ate={224} />
-          <EtiquetaHud12
-            f={f}
-            at={152}
-            ate={224}
-            x={540}
-            y={960}
-            texto="O QUE ACONTECE?"
-            variante="ouro"
-            size={34}
-          />
-        </>
-      )}
+      <AreaLivre>
+        {/* 0. gancho */}
+        {f < C1 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={-20}
+              ate={C1 - 2}
+              texto="LAXANTE"
+              destaque="TODO DIA?"
+              modo="pergunta"
+            />
+            <ContadorDias f={f} at={-20} ate={C1 - 2} />
+            {E({
+              at: t("intestino") - 4,
+              ate: t("risco") - 6,
+              x: 540,
+              y: 940,
+              texto: "INTESTINO PREGUIÇOSO?",
+              variante: "ciano",
+              size: 46,
+            })}
+            {E({
+              at: t("risco") - 2,
+              ate: C1 - 2,
+              x: 540,
+              y: 940,
+              texto: "O MAIOR RISCO É OUTRO",
+              variante: "verm",
+              size: 46,
+            })}
+          </>
+        )}
 
-      {/* Cena 1 — começa assim: funciona, depois não (7,6–23 s) */}
-      {f >= 228 && f < 690 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={230}
-            ate={686}
-            texto="COMEÇA ASSIM"
-            modo="mono"
-          />
-          <FuncaoCaindoHud f={f} at={236} ate={686} />
-          <EtiquetaHud12
-            f={f}
-            at={408}
-            ate={686}
-            x={300}
-            y={520}
-            texto="✓ FUNCIONA"
-            variante="neon"
-            size={28}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={536}
-            ate={686}
-            x={690}
-            y={600}
-            texto="✗ SEM ELE, NÃO VAI"
-            variante="verm"
-            size={26}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={643}
-            ate={686}
-            x={540}
-            y={1015}
-            texto="O CÓLON DESISTINDO"
-            variante="verm"
-            size={34}
-          />
-        </>
-      )}
+        {/* 1. dia após dia */}
+        {f >= C1 && f < C2 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C1 + 2}
+              ate={C2 - 2}
+              texto="COMEÇA"
+              destaque="ASSIM"
+              modo="pergunta"
+            />
+            <DiaADia f={f} at={C1} ate={C2 - 2} />
+          </>
+        )}
 
-      {/* Cena 2a — o laxante força a contração (23–31,8 s) */}
-      {f >= 690 && f < 955 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={692}
-            ate={951}
-            texto="LAXANTE ESTIMULANTE"
-            modo="mono"
-          />
-          <IntestinoHud
-            f={f}
-            at={700}
-            ate={951}
-            modo="forcado"
-            rotulo="CONTRAÇÃO FORÇADA"
-          />
-          <EtiquetaHud12
-            f={f}
-            at={802}
-            ate={951}
-            x={540}
-            y={500}
-            texto="CONTRAI MAIS QUE O NORMAL"
-            variante="ouro"
-            size={28}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={892}
-            ate={951}
-            x={540}
-            y={960}
-            texto="EMPURRA PARA FORA"
-            variante="ciano"
-            size={28}
-          />
-        </>
-      )}
+        {/* 2. viciou? */}
+        {f >= C2 && f < C3 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C2 + 2}
+              ate={voltou - 8}
+              texto="O INTESTINO"
+              destaque="VICIOU?"
+              modo="pergunta"
+            />
+            <CabecalhoHud12
+              f={f}
+              at={voltou - 6}
+              ate={C3 - 2}
+              texto="O QUE"
+              destaque="VOLTOU?"
+              modo="pergunta"
+            />
+            <Tela k={entra(f, C2 + 2, C3 - 2)}>
+              <Colon
+                f={f}
+                cor={f < voltou ? CIANO : OURO}
+                onda={f < voltou ? 1 : 0}
+                escala={0.9}
+              />
+              {f >= voltou && (
+                <Mira12
+                  cx={540}
+                  cy={690}
+                  r={78}
+                  cor={OURO}
+                  f={f}
+                  k={P(f, voltou, voltou + 10)}
+                />
+              )}
+            </Tela>
+            {E({
+              at: provaram,
+              ate: voltou - 6,
+              x: 540,
+              y: 370,
+              texto: "LAXANTE ESTRAGA O CÓLON?",
+              variante: "verm",
+              size: 42,
+            })}
+            {E({
+              at: t("provaram"),
+              ate: voltou - 6,
+              x: 540,
+              y: 1035,
+              texto: "NÃO FOI PROVADO",
+              variante: "cheia",
+              size: 46,
+            })}
+            <Tela k={entra(f, t("dose"), voltou - 6)}>
+              <Txt x={540} y={690} s={54} w={900} cor={NEON}>
+                DOSE
+              </Txt>
+              <Txt x={540} y={750} s={54} w={900} cor={NEON}>
+                CERTA
+              </Txt>
+            </Tela>
+            {E({
+              at: t("prisão") - 8,
+              ate: C3 - 2,
+              x: 540,
+              y: 370,
+              texto: "A PRISÃO DE VENTRE",
+              variante: "ouro",
+              size: 46,
+            })}
+            {E({
+              at: t("ninguém"),
+              ate: C3 - 2,
+              x: 540,
+              y: 1035,
+              texto: "SEM INVESTIGAR A CAUSA",
+              variante: "verm",
+              size: 42,
+            })}
+          </>
+        )}
 
-      {/* Cena 2b — memória muscular → cólon preguiçoso (31,8–48 s) */}
-      {f >= 955 && f < 1438 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={957}
-            ate={1434}
-            texto="O CÓLON"
-            destaque="APRENDE"
-            modo="pergunta"
-          />
-          <ForcaColonHud f={f} at={962} ate={1434} />
-          <EtiquetaHud12
-            f={f}
-            at={1252}
-            ate={1434}
-            x={540}
-            y={930}
-            texto="CÓLON PREGUIÇOSO"
-            variante="verm"
-            size={34}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={1353}
-            ate={1434}
-            x={540}
-            y={1015}
-            texto="“PRA QUE EU TRABALHO?”"
-            variante="ouro"
-            size={28}
-          />
-        </>
-      )}
+        {/* 3. três tipos */}
+        {f >= C3 && f < C4 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C3 + 2}
+              ate={C4 - 2}
+              texto="LAXANTE NÃO É"
+              destaque="TUDO IGUAL"
+              modo="pergunta"
+            />
+            <TresTipos f={f} at={C3} ate={C4 - 2} />
+            {E({
+              at: t("bisacodil"),
+              ate: C4 - 2,
+              x: 780,
+              y: 1012,
+              texto: "ex.: bisacodil",
+              variante: "ouro",
+              size: 42,
+            })}
+          </>
+        )}
 
-      {/* Cena 3 — cólon catártico: o ciclo da dependência (48–66,7 s) */}
-      {f >= 1438 && f < 2000 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={1440}
-            ate={1996}
-            texto="CÓLON"
-            destaque="CATÁRTICO"
-            modo="pergunta"
-          />
-          <CicloHud f={f} at={1450} ate={1996} />
-          <EtiquetaHud12
-            f={f}
-            at={1648}
-            ate={1996}
-            x={330}
-            y={900}
-            texto="DEPENDÊNCIA"
-            variante="verm"
-            size={28}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={1704}
-            ate={1794}
-            x={540}
-            y={400}
-            texto="SEM LAXANTE → NÃO SE MOVE"
-            variante="verm"
-            size={28}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={1877}
-            ate={1996}
-            x={540}
-            y={400}
-            texto="MAIS LAXANTE"
-            variante="ouro"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={1947}
-            ate={1996}
-            x={750}
-            y={900}
-            texto="MAIS PREGUIÇOSO"
-            variante="verm"
-            size={28}
-          />
-        </>
-      )}
+        {/* 4. o risco */}
+        {f >= C4 && f < C5 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C4 + 2}
+              ate={C5 - 2}
+              texto="O RISCO"
+              destaque="DE VERDADE"
+              modo="pergunta"
+            />
+            <Gota f={f} at={C4} ate={C5 - 2} />
+            {E({
+              at: t("demais", C4),
+              ate: t("cansaço") - 8,
+              x: 540,
+              y: 780,
+              texto: "DEMAIS OU POR TEMPO DEMAIS",
+              variante: "ouro",
+              size: 40,
+            })}
+            {E({
+              at: t("água", C4),
+              ate: t("cansaço") - 8,
+              x: 330,
+              y: 890,
+              texto: "− ÁGUA",
+              variante: "ciano",
+              size: 46,
+            })}
+            {E({
+              at: t("potássio", C4),
+              ate: t("cansaço") - 8,
+              x: 700,
+              y: 890,
+              texto: "− POTÁSSIO",
+              variante: "ouro",
+              size: 46,
+            })}
+            {E({
+              at: t("cansaço"),
+              ate: C5 - 2,
+              x: 270,
+              y: 780,
+              texto: "CANSAÇO",
+              variante: "verm",
+              size: 38,
+            })}
+            {E({
+              at: t("fraqueza"),
+              ate: C5 - 2,
+              x: 705,
+              y: 780,
+              texto: "FRAQUEZA MUSCULAR",
+              variante: "verm",
+              size: 38,
+            })}
+            {E({
+              at: t("ritmo") - 6,
+              ate: C5 - 2,
+              x: 540,
+              y: 868,
+              texto: "RITMO DO CORAÇÃO ALTERADO",
+              variante: "verm",
+              size: 40,
+            })}
+            <Traco f={f} at={t("alterar")} ate={C5 - 2} />
+          </>
+        )}
 
-      {/* Cena 4 — água e eletrólitos (66,7–79,5 s) */}
-      {f >= 2000 && f < 2386 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={2002}
-            ate={2382}
-            texto="OUTRO PROBLEMA"
-            modo="mono"
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2087}
-            ate={2382}
-            x={540}
-            y={350}
-            texto="ROUBA ÁGUA E ELETRÓLITOS"
-            variante="ciano"
-            size={28}
-          />
-          <GotaDrenandoHud f={f} at={2010} ate={2382} />
-          <EtiquetaHud12
-            f={f}
-            at={2269}
-            ate={2382}
-            x={540}
-            y={830}
-            texto="DESIDRATAÇÃO"
-            variante="verm"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2305}
-            ate={2382}
-            x={540}
-            y={905}
-            texto="FRAQUEZA MUSCULAR"
-            variante="verm"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2350}
-            ate={2382}
-            x={540}
-            y={980}
-            texto="⚠ ARRITMIA"
-            variante="verm"
-            size={34}
-          />
-        </>
-      )}
+        {/* 5. limites */}
+        {f >= C5 && f < C5B && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C5 + 2}
+              ate={C5B - 2}
+              texto="POR QUANTO"
+              destaque="TEMPO?"
+              modo="pergunta"
+            />
+            <Limites f={f} at={C5} ate={C5B - 2} />
+            {E({
+              at: t("britânico") - 8,
+              ate: C5B - 2,
+              x: 540,
+              y: 985,
+              texto: "Fonte: NHS, saúde pública britânica",
+              variante: "ciano",
+              size: 40,
+            })}
+          </>
+        )}
 
-      {/* Cena 5a — a solução: reduzir aos poucos (79,5–91,9 s) */}
-      {f >= 2386 && f < 2758 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={2388}
-            ate={2754}
-            texto="A SOLUÇÃO"
-            modo="mono"
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2425}
-            ate={2754}
-            x={540}
-            y={380}
-            texto="PARAR DE UMA VEZ"
-            variante="verm"
-            size={32}
-            riscado={it(f, 2466, 2490, 0, 1, OUT)}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2544}
-            ate={2754}
-            x={540}
-            y={470}
-            texto="REDUZIR AOS POUCOS"
-            variante="cheia"
-            size={32}
-          />
-          <DegrausHud f={f} at={2530} ate={2754} />
-          <EtiquetaHud12
-            f={f}
-            at={2587}
-            ate={2754}
-            x={540}
-            y={985}
-            texto="COM MÉDICO OU FARMACÊUTICO"
-            variante="ciano"
-            size={30}
-          />
-        </>
-      )}
+        {/* 5b. reduzir */}
+        {f >= C5B && f < C6 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C5B + 2}
+              ate={C6 - 2}
+              texto="JÁ TOMA"
+              destaque="HÁ MESES?"
+              modo="pergunta"
+            />
+            <Degraus f={f} at={C5B} ate={C6 - 2} />
+            {E({
+              at: t("médico", C5B) - 2,
+              ate: C6 - 2,
+              x: 540,
+              y: 365,
+              texto: "COM MÉDICO OU FARMACÊUTICO",
+              variante: "ciano",
+              size: 38,
+            })}
+            {E({
+              at: t("reduzir"),
+              ate: C6 - 2,
+              x: 540,
+              y: 455,
+              texto: "REDUZIR AOS POUCOS",
+              variante: "cheia",
+              size: 44,
+            })}
+            {E({
+              at: t("receitou") - 4,
+              ate: C6 - 2,
+              x: 540,
+              y: 1015,
+              texto: "RECEITADO? NÃO PARE SOZINHO",
+              variante: "verm",
+              size: 40,
+            })}
+          </>
+        )}
 
-      {/* Cena 5b — treinar o cólon (91,9–100,3 s) */}
-      {f >= 2758 && f < ME_SIGA_V1 && (
-        <>
-          <CabecalhoHud12
-            f={f}
-            at={2760}
-            ate={ME_SIGA_V1 - 4}
-            texto="TREINE O CÓLON"
-            modo="mono"
-          />
-          <IntestinoHud
-            f={f}
-            at={2762}
-            ate={ME_SIGA_V1 - 4}
-            modo="natural"
-            rotulo="CONTRAÇÃO NATURAL"
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2766}
-            ate={ME_SIGA_V1 - 4}
-            x={280}
-            y={470}
-            texto="+ FIBRAS"
-            variante="neon"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2797}
-            ate={ME_SIGA_V1 - 4}
-            x={540}
-            y={470}
-            texto="+ ÁGUA"
-            variante="neon"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2825}
-            ate={ME_SIGA_V1 - 4}
-            x={800}
-            y={470}
-            texto="+ MOVIMENTO"
-            variante="neon"
-            size={30}
-          />
-          <EtiquetaHud12
-            f={f}
-            at={2918}
-            ate={ME_SIGA_V1 - 4}
-            x={540}
-            y={990}
-            texto="TREINADO, NÃO SUBSTITUÍDO"
-            variante="cheia"
-            size={32}
-          />
-        </>
-      )}
+        {/* 6. hábitos */}
+        {f >= C6 && f < C7 && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C6 + 2}
+              ate={C7 - 2}
+              texto="O QUE"
+              destaque="AJUDA"
+              modo="pergunta"
+            />
+            <Tela k={entra(f, C6 + 2, C7 - 2)}>
+              <Colon f={f * 1.6} cor={NEON} escala={0.9} />
+            </Tela>
+            {E({
+              at: C6 + 4,
+              ate: C7 - 2,
+              x: 205,
+              y: 365,
+              texto: "+ FIBRA",
+              variante: "neon",
+              size: 40,
+            })}
+            {E({
+              at: t("água", C6),
+              ate: C7 - 2,
+              x: 455,
+              y: 365,
+              texto: "+ ÁGUA",
+              variante: "neon",
+              size: 40,
+            })}
+            {E({
+              at: t("movimento"),
+              ate: C7 - 2,
+              x: 800,
+              y: 365,
+              texto: "+ MOVIMENTO",
+              variante: "neon",
+              size: 40,
+            })}
+          </>
+        )}
+
+        {/* 7. alerta */}
+        {f >= C7 && f < ME_SIGA && (
+          <>
+            <CabecalhoHud12
+              f={f}
+              at={C7 + 2}
+              ate={ME_SIGA - 1}
+              texto="SINAIS DE"
+              destaque="ALERTA"
+              modo="pergunta"
+            />
+            <Alerta f={f} at={C7} ate={ME_SIGA - 1} />
+            {E({
+              at: t("procure"),
+              ate: ME_SIGA - 1,
+              x: 540,
+              y: 930,
+              texto: "PROCURE UM MÉDICO",
+              variante: "cheia",
+              size: 50,
+            })}
+          </>
+        )}
+      </AreaLivre>
 
       <TransicaoScan12 f={f} cortes={CORTES} />
-
-      {naNarracao && (
-        <LegendaHud12 f={fr} frases={FRASES} chaves={CHAVES} y={1155} />
+      {f < ME_SIGA - 4 && (
+        <LegendaHud12
+          f={f}
+          frases={FRASES}
+          chaves={CHAVES}
+          y={1045}
+          margemEsq={100}
+          margemDir={230}
+        />
       )}
-
       <FinaisPadrao12
-        f={fr}
+        f={f}
         meSiga={ME_SIGA}
         final={FINAL}
         duracao={DURATION_LAXANTE}
+        centroLivre
       />
 
-      {comVoz && <Audio src={staticFile("laxanteHud/narracao.mp3")} />}
+      {comVoz && <Audio src={staticFile("laxanteHud/narracao_v3.mp3")} />}
       <Sequence
         from={FINAL + 2}
         durationInFrames={DURATION_LAXANTE - FINAL - 2}
@@ -1129,16 +1279,16 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
           src={staticFile(
             "sfxkit/sfx-kit-main/sounds/logo-stings/sting-bright-short.wav",
           )}
-          volume={0.68}
+          volume={0.6}
         />
       </Sequence>
       {SFX.map(([x, nome, vol], i) => (
-        <Sequence key={i} from={paraNovo(x)} durationInFrames={75}>
+        <Sequence key={i} from={x} durationInFrames={75}>
           <Audio
             src={staticFile(
               nome === "KIT_WHOOSH"
                 ? "sfxkit/sfx-kit-main/sounds/whooshes/whoosh-medium-soft.wav"
-                : OV + nome + ".mp3",
+                : `sfx_openverse/${nome}.mp3`,
             )}
             volume={vol}
           />
@@ -1149,183 +1299,75 @@ export const VideoLaxanteHud: React.FC<{ comVoz?: boolean }> = ({
 };
 
 // ---------------- Capa ----------------
-export const CapaLaxanteHud: React.FC = () => {
-  const f = 40;
-  return (
-    <AbsoluteFill style={{ background: BG0 }}>
-      <Fundo12 f={f} />
+export const CapaLaxanteHud: React.FC = () => (
+  <AbsoluteFill style={{ background: BG0 }}>
+    <Fundo12 f={40} />
+    <div
+      style={{
+        position: "absolute",
+        top: 320,
+        left: 60,
+        right: 60,
+        textAlign: "center",
+        fontFamily: SANS,
+        fontWeight: 900,
+        lineHeight: 1.02,
+        letterSpacing: -4,
+      }}
+    >
+      <div style={{ fontSize: 150, color: BRANCO }}>LAXANTE</div>
       <div
         style={{
-          position: "absolute",
-          top: 330,
-          left: 70,
-          right: 70,
-          textAlign: "center",
-          fontFamily: SANS,
-          fontWeight: 900,
-          lineHeight: 1.0,
-          letterSpacing: -3,
+          fontSize: 150,
+          color: NEON,
+          textShadow: `0 0 40px ${rgba(NEON, 0.55)}`,
         }}
       >
-        <div style={{ fontSize: 118, color: BRANCO }}>LAXANTE</div>
-        <div
-          style={{
-            fontSize: 118,
-            color: NEON,
-            textShadow: `0 0 40px ${rgba(NEON, 0.55)}`,
-          }}
-        >
-          TODO DIA?
-        </div>
-        <div
-          style={{
-            marginTop: 34,
-            display: "inline-block",
-            padding: "14px 34px",
-            borderRadius: 20,
-            background: rgba(PAINEL, 0.92),
-            border: `3px solid ${VERM}`,
-            boxShadow: `0 0 34px ${rgba(VERM, 0.4)}`,
-            fontSize: 50,
-            letterSpacing: -1,
-            lineHeight: 1.15,
-            color: BRANCO,
-            fontWeight: 800,
-          }}
-        >
-          seu cólon pode estar
-          <br />
-          <span style={{ color: VERM, fontWeight: 900 }}>DESISTINDO</span>
-        </div>
-      </div>
-      {/* Painel: força do cólon baixa */}
-      <div
-        style={{
-          position: "absolute",
-          top: 1010,
-          left: 140,
-          width: 800,
-          height: 330,
-          borderRadius: 30,
-          background: rgba(PAINEL, 0.92),
-          border: `3px solid ${VERM}`,
-          boxShadow: `0 0 50px ${rgba(VERM, 0.3)}`,
-          padding: "30px 40px",
-          boxSizing: "border-box",
-        }}
-      >
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 800,
-            fontSize: 30,
-            color: MINT,
-          }}
-        >
-          FORÇA PRÓPRIA DO CÓLON
-        </div>
-        <div
-          style={{
-            fontFamily: SANS,
-            fontWeight: 900,
-            fontSize: 130,
-            lineHeight: 1.05,
-            letterSpacing: -4,
-            color: VERM,
-            textShadow: `0 0 30px ${rgba(VERM, 0.5)}`,
-          }}
-        >
-          20%
-        </div>
-        <div
-          style={{
-            marginTop: 10,
-            width: 520,
-            height: 36,
-            borderRadius: 18,
-            border: `3px solid ${rgba(BRANCO, 0.6)}`,
-            overflow: "hidden",
-          }}
-        >
-          <div
-            style={{
-              width: "20%",
-              height: "100%",
-              background: VERM,
-              boxShadow: `0 0 18px ${VERM}`,
-            }}
-          />
-        </div>
-        <div
-          style={{
-            position: "absolute",
-            right: 40,
-            top: 70,
-            width: 170,
-            height: 170,
-            borderRadius: "50%",
-            background: rgba(BG0, 0.9),
-            border: `4px solid ${OURO}`,
-            boxShadow: `0 0 28px ${rgba(OURO, 0.4)}`,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
-          }}
-        >
-          <div
-            style={{
-              fontFamily: SANS,
-              fontWeight: 800,
-              fontSize: 24,
-              color: MINT,
-            }}
-          >
-            LAXANTE
-          </div>
-          <div
-            style={{
-              fontFamily: SANS,
-              fontWeight: 900,
-              fontSize: 34,
-              color: OURO,
-              lineHeight: 1.1,
-            }}
-          >
-            TODO
-          </div>
-          <div
-            style={{
-              fontFamily: SANS,
-              fontWeight: 900,
-              fontSize: 34,
-              color: OURO,
-              lineHeight: 1,
-            }}
-          >
-            DIA
-          </div>
-        </div>
+        TODO DIA
       </div>
       <div
         style={{
-          position: "absolute",
-          top: 1420,
-          width: W,
-          textAlign: "center",
-          fontFamily: SANS,
-          fontWeight: 800,
-          fontSize: 46,
-          color: MINT,
-          padding: "0 80px",
-          boxSizing: "border-box",
-          lineHeight: 1.25,
+          fontSize: 118,
+          color: OURO,
+          textShadow: `0 0 34px ${rgba(OURO, 0.45)}`,
+          marginTop: 6,
         }}
       >
-        e como sair desse ciclo
+        FAZ MAL?
       </div>
-    </AbsoluteFill>
-  );
-};
+    </div>
+    <svg width={W} height={H} style={{ position: "absolute" }}>
+      <g transform="translate(0 425)">
+        <Colon f={62} cor={CIANO} onda={0} escala={0.86} />
+        <text
+          x={540}
+          y={775}
+          textAnchor="middle"
+          fontFamily={SANS}
+          fontWeight={900}
+          fontSize={230}
+          fill={OURO}
+          style={{ filter: `drop-shadow(0 0 26px ${rgba(OURO, 0.6)})` }}
+        >
+          ?
+        </text>
+      </g>
+    </svg>
+    <div
+      style={{
+        position: "absolute",
+        top: 1485,
+        width: W,
+        textAlign: "center",
+        fontFamily: SANS,
+        fontWeight: 800,
+        fontSize: 60,
+        color: BRANCO,
+      }}
+    >
+      o maior risco é <span style={{ color: VERM }}>outro</span>
+    </div>
+  </AbsoluteFill>
+);
 
 export default VideoLaxanteHud;

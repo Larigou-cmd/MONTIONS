@@ -1,7 +1,7 @@
 # Roteiro: Laxante todo dia faz mal? (vídeo 103, versão corrigida em 27/12/2026)
 
 - **Modelo:** Modelo 12 · HUD Neon (`mecanismo/src/laxanteHud/Video.tsx`)
-- **Situação:** SEGURADO. A 1ª versão ("seu cólon pode estar desistindo") afirmava como certo o que os estudos não provaram e não tinha fontes. Falta gravar a nova fala, refazer as cenas, a capa e os textos.
+- **Situação:** PRONTO em 28/12/2026. A 1ª versão ("seu cólon pode estar desistindo") afirmava como certo o que os estudos não provaram e não tinha fontes. A nova fala foi gravada (gancho 1), e as cenas, a capa e os textos foram refeitos.
 
 ## Ganchos
 1. (na fala) "Laxante todo dia deixa o intestino preguiçoso? Muita gente tem certeza que sim. Mas o maior risco é outro."

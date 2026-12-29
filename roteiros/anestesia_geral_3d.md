@@ -1,9 +1,9 @@
 # Como a anestesia geral desliga o seu cérebro (animação 3D)
 
-Vídeo longo horizontal. Roteiro de 28/12/2026, aguardando a escolha do gancho. Capa: DESLIGADO + cérebro aceso.
+Vídeo longo horizontal. Roteiro de 28/12/2026, versão 2 com o gancho B; aprovada na skill do YouTube (tempo LIMPO, nota 93,5). Capa: DESLIGADO + cérebro aceso.
 
 ## Ganchos
-- A (história): é o que está na fala abaixo.
+- A (história, não usado): contagem de dez até um, parecido com o vídeo de referência.
 - B (contradição): "Anestesia geral não é sono. Se fosse, você acordaria no primeiro corte. É um coma provocado por remédio, que os médicos controlam e sabem desfazer. E o mais estranho: o seu cérebro não fica apagado. As partes dele param de conversar."
 - C (problema): "Tem gente que morre de medo da anestesia. Medo de não acordar. Medo de acordar no meio. Boa parte desse medo vem de não saber o que acontece lá dentro. Então vamos entrar no cérebro e ver o remédio trabalhando."
 
@@ -14,62 +14,66 @@ Vídeo longo horizontal. Roteiro de 28/12/2026, aguardando a escolha do gancho. 
 - Acordar no meio (1 em 19 mil): NAP5, Royal College of Anaesthetists
 - 24 h sem dirigir: NHS
 - Avaliação antes da anestesia: CFM 2.174/2017 e protocolos de hospitais universitários
+- Éter, 16/10/1846, Boston: Harvard Gazette e Massachusetts General Hospital
+- Composição do propofol (10 mg e 100 mg de óleo de soja por ml): bula no DailyMed
+- Coração 4 a 6 L/min e cerca de 15% para o cérebro: University of Minnesota e PMC5536794
+- Queda pela metade em menos de 40 min após até 8 h: revisão de farmacocinética do propofol (estimativa por modelo)
 
 ## Fala
 [GANCHO]
-Pedem para você contar de dez até um. Dez. Nove. Oito. E aí alguém fala: acorda, já acabou. Para você, passou um segundo. No relógio, passaram três horas. Você não dormiu. O seu cérebro foi desligado por um remédio, e depois voltou.
+Anestesia geral não é sono. Se fosse, você acordaria no primeiro corte. É um coma provocado por remédio, que o médico controla e sabe desfazer. E o mais estranho: o seu cérebro não fica apagado. As partes dele param de conversar.
 [PROMESSA]
-Hoje a gente vai seguir esse remédio, da veia do braço até o cérebro. Você vai ver por que você apaga tão rápido, por que a respiração pode parar, por que mandam você ficar em jejum, e o que faz você acordar.
-[BLOCO 1: NÃO É SONO]
-[TELA: duas cabeças lado a lado, SONO e ANESTESIA]
-Primeiro, uma coisa que quase todo mundo ouve no hospital: "você vai dormir". É um jeito carinhoso de falar, mas não é sono. Se você está dormindo e alguém te belisca, você acorda. Na anestesia geral, um cirurgião pode fazer um corte, e você não acorda.
-Os pesquisadores descrevem a anestesia geral como um coma provocado por remédio, controlado e reversível. A palavra assusta, mas repare no final dela: reversível. Ele tem começo, meio e fim, e tem alguém cuidando de você o tempo todo.
-E esse estado é feito de quatro partes. Você fica inconsciente. Você não grava memória. O corpo para de reagir à dor. E os músculos ficam parados. Muitas vezes, cada parte tem o seu próprio remédio. Por isso a anestesia geral costuma ser uma combinação, e não uma injeção só.
-Guarda essas quatro partes, porque uma delas pode falhar. Eu já te conto qual.
-[BLOCO 2: A VIAGEM]
-[TELA: mapa do caminho, veia, coração, pulmão, coração, cérebro]
-Vamos seguir um dos remédios mais usados para apagar a consciência: o propofol. Ele é branco, parece leite. Isso acontece porque ele não se mistura bem com água, então vem em gotinhas de gordura.
-Ele entra na veia do braço e vai com o sangue até o lado direito do coração. O coração manda para os pulmões. Dos pulmões, ele volta para o lado esquerdo do coração. E dali, um jato de sangue sobe pelo pescoço, direto para o cérebro.
-Em geral, essa viagem inteira e o apagão levam menos de um minuto. É por isso que quase ninguém termina a contagem.
-E ele entra fácil no cérebro porque gosta de gordura. O cérebro tem uma barreira que segura muita coisa que está no sangue. O propofol atravessa essa barreira sem dificuldade.
+Hoje a gente vai seguir esse remédio, da veia do seu braço até o seu cérebro. Você vai ver por que apaga em menos de 1 minuto e o que te faz acordar.
+[BLOCO 1: 4 EFEITOS]
+[TELA: 4 luzes acesas, uma para cada efeito]
+Pra você ser operado sem sentir nada, a anestesia geral faz 4 coisas. Número 1: você perde a consciência. Número 2: você não grava memória. Número 3: o seu corpo para de reagir à dor. Número 4: os seus músculos ficam parados.
+Muitas vezes é um remédio pra cada coisa. Por isso é uma mistura, e não uma injeção só.
+Guarda o número 1, tá? Em casos raros, ele falha. Daqui a pouco eu te mostro quantas vezes isso acontece, e o que você conta pro anestesista antes da cirurgia.
+[BLOCO 2: BOSTON, 1846]
+[TELA: anfiteatro antigo, frasco de vidro com éter]
+Só que nem sempre foi assim. Em 16 de outubro de 1846, em Boston, um dentista chamado William Morton fez um paciente respirar éter na frente de uma plateia de médicos. O paciente era o Gilbert Abbott. O cirurgião, John Warren, tirou um tumor do pescoço dele. Foi a 1ª demonstração pública de uma cirurgia com éter.
+Hoje a gente tem remédio na veia. E é um deles que você vai seguir agora.
+[RE-GANCHO: A VIAGEM]
+[TELA: seringa branca e mapa do caminho até o cérebro]
+O nome dele é propofol. Olha a cor: parece leite. É que ele não se mistura bem com água, então vem em gotinhas de óleo de soja. Em cada 1 ml, são 10 mg de propofol e 100 mg de óleo.
+Ele entra na veia do seu braço e chega ao lado direito do coração. Passa no pulmão. Volta pro lado esquerdo. E dali sobe pro cérebro.
+O seu coração bombeia uns 5 litros de sangue por minuto, e perto de 15% disso vai direto pra sua cabeça. Resultado: em menos de 1 minuto, você apaga. Te pedem pra contar de 10 até 1, e quase ninguém termina.
 [CTA MEIO]
-Se você gosta de ver o remédio por dentro do corpo, se inscreve no canal, porque é isso que eu faço aqui. Agora vem a parte que desliga.
+Se você gosta de ver o remédio por dentro do corpo, se inscreve no canal, que aqui a gente faz isso. Agora vem a parte que desliga.
 [BLOCO 3: O FREIO]
-[TELA: neurônio de perto, portão se abrindo, bolinhas de cloreto entrando]
-Os seus neurônios conversam por sinais elétricos. E o cérebro tem um freio natural para essa conversa, uma substância chamada GABA.
-Funciona assim: na parede do neurônio existe um portão. Quando o GABA encosta nele, o portão abre e deixa entrar cloreto, uma partícula de carga negativa. Com mais carga negativa dentro, o neurônio fica difícil de disparar. Ele se acalma.
-O propofol se encaixa nesse mesmo portão, em outro ponto, e faz ele ficar aberto por mais tempo. Entra mais cloreto. O freio que era leve vira um pé pesado no pedal. Neurônio por neurônio, a conversa vai ficando mais baixa.
-[RE-GANCHO: A CONSCIÊNCIA]
-[TELA: cérebro inteiro aceso, com as regiões perdendo a ligação]
-Só que eu falei "desligado", e o cérebro não apaga como uma lâmpada. Aqui está a parte mais curiosa deste vídeo. Mesmo com você inconsciente, ainda existe atividade elétrica lá dentro. O que muda é a conversa entre as regiões.
-Imagine uma cidade em que todos os bairros se falam por telefone. Na anestesia, cada bairro ainda tem alguma luz acesa, mas as ligações entre um bairro e outro falham. O som chega no ouvido, o sinal entra no cérebro, e ninguém junta as peças. Sem essa conversa, não tem "você" para perceber.
-Os aparelhos conseguem ver isso. As ondas do cérebro ficam grandes e lentas.
-E eu preciso ser honesta: a ciência sabe muito bem em qual portão esse remédio age. Mas como a consciência some, em todos os detalhes, ainda está sendo estudado.
-[BLOCO 5: A RESPIRAÇÃO]
-[TELA: descida para o tronco cerebral, na base do cérebro]
-Agora desce comigo até a base do cérebro, o tronco cerebral. É uma parte pequena, que cuida do que você nunca precisa lembrar de fazer. Uma dessas coisas é respirar.
-O remédio também chega aqui, e também pisa no freio. A respiração fica irregular e pode parar. É um efeito esperado, e é por isso que o anestesista está do seu lado, com oxigênio e uma máscara na mão, pronto para respirar por você. Em muitas cirurgias, um tubo e um aparelho fazem esse trabalho até o fim.
-Por isso o propofol só deve ser usado com um profissional treinado e com monitor ligado. Fora desse lugar, ele pode matar.
-[RE-GANCHO: O JEJUM]
-[TELA: garganta em corte, estômago e entrada do pulmão]
-E isso explica o jejum. Acordado, se alguma coisa volta do estômago, você tosse e engole. É o seu corpo protegendo o pulmão. Na anestesia, essa proteção some. Se tiver comida no estômago, ela pode subir e cair dentro do pulmão.
-Então o jejum não é frescura do hospital. E se você comeu sem querer, conta. Ninguém vai brigar com você. O perigo é esconder. O tempo certo de jejum, para comida e para água, quem define é a sua equipe.
-[BLOCO 7: ACORDAR NO MEIO]
-[TELA: os quatro pilares do começo, com um deles piscando]
-Lembra das quatro partes, e que uma pode falhar? É a consciência. Existe gente que percebe alguma coisa durante a cirurgia. É o maior medo de muita gente, então vamos ao número.
-Um levantamento enorme, no Reino Unido e na Irlanda, encontrou cerca de um relato para cada dezenove mil anestesias gerais. É raro. E aconteceu mais quando se usava o remédio que paralisa os músculos. Com ele, a pessoa não consegue se mexer para avisar.
-Por isso a equipe acompanha você o tempo todo, com batimentos, pressão, oxigênio e, em alguns casos, as ondas do cérebro. E se já aconteceu com você, conta para o anestesista antes da próxima cirurgia.
+[TELA: neurônio de perto, portão se abrindo, cloreto entrando]
+Os seus neurônios conversam por sinal elétrico. E o seu cérebro já tem um freio pra essa conversa, uma substância chamada GABA.
+Funciona assim. Na parede do neurônio tem um portão. O GABA encosta, o portão abre e entra cloreto, que tem carga negativa. Aí o neurônio se acalma.
+O propofol gruda nesse mesmo portão, em outro ponto, e segura ele aberto por mais tempo. Entra mais cloreto. É tipo pisar no freio e não tirar o pé.
+[RE-GANCHO: A CONVERSA]
+[TELA: cérebro aceso, ligações entre as regiões se desfazendo]
+E o que acontece com você, com a sua consciência? Essa é a parte que eu acho mais bonita.
+Imagina que o seu cérebro é São Paulo, e cada bairro fala com o outro por telefone. Com a anestesia, a Mooca ainda tem luz. Pinheiros também tem. Só que a ligação entre os 2 não completa. O som até entra no seu ouvido, mas ninguém junta as peças pra você perceber.
+Dá pra ver isso num exame, o eletroencefalograma: as ondas do seu cérebro ficam grandes e lentas.
+A ciência já sabe em qual portão o remédio age. Como a sua consciência some, em cada detalhe, a gente ainda não sabe.
+[BLOCO 4: A RESPIRAÇÃO E O JEJUM]
+[TELA: tronco cerebral, depois garganta em corte]
+Agora desce comigo até a base do cérebro, o tronco cerebral. Ele cuida da sua respiração sem você pensar nela. O remédio também chega aqui. E a sua respiração pode parar.
+Calma, isso é esperado. O anestesista tá do seu lado, com oxigênio e máscara, pronto pra respirar por você. Por isso esse remédio é só pra lugar com monitor e com gente treinada. Fora dali, o risco é muito alto.
+E o jejum? Acordado, você tosse e engole, e isso protege o seu pulmão. Na anestesia, essa defesa some. Se tiver comida no seu estômago, ela pode subir e cair no pulmão.
+Comeu sem querer? Conta pra equipe. É ela que te diz quantas horas de jejum você precisa, de comida e de água.
+[RE-GANCHO: ACORDAR NO MEIO]
+[TELA: as 4 luzes do começo, a número 1 piscando]
+Lembra do número 1, que eu pedi pra você guardar? Tem gente que percebe alguma coisa no meio da cirurgia. Dá medo, né? Então vamos pro número.
+No Reino Unido e na Irlanda, um levantamento chamado NAP5 olhou perto de 3 milhões de anestesias gerais. Deu mais ou menos 1 relato a cada 19 mil. Com o remédio que paralisa o músculo, foi 1 a cada 8 mil. Sem ele, 1 a cada 136 mil.
+É raro. E a equipe fica de olho em você o tempo todo: batimento, pressão, oxigênio. Se já aconteceu com você, conta pro anestesista antes da próxima.
 [RE-GANCHO: A VOLTA]
-[TELA: remédio saindo do cérebro para músculo e gordura]
-Falta a última pergunta: o que faz você acordar?
-Uma dose única de propofol faz efeito por uns dez minutos. Para uma cirurgia longa, o anestesista mantém o propofol entrando na veia, ou troca por um gás anestésico que você respira. Quando a cirurgia acaba, ele fecha a torneira.
-E aí vem a surpresa. Depois de uma dose, você não acorda porque o corpo já eliminou o remédio. Você acorda porque ele saiu do cérebro e se espalhou para outros lugares, como o músculo e a gordura. Uma parte dele ainda está em você. O fígado termina a limpeza depois.
-A volta costuma começar por baixo. Primeiro, a respiração. Depois, a tosse e o engolir. E só mais tarde, você abre os olhos e responde o seu nome. O tronco cerebral volta antes da parte que pensa.
-E como ainda tem remédio no corpo, você pode conversar na sala de recuperação e não lembrar de nada depois. Também não pode sair dirigindo. A orientação mais comum é esperar pelo menos vinte e quatro horas, ou mais, se a sua equipe pedir.
-[BLOCO 9: O QUE LEVAR]
+[TELA: remédio saindo do cérebro para o músculo e a gordura]
+E o que te faz acordar?
+Uma dose de propofol dura uns 10 minutos. Na cirurgia longa, o anestesista deixa ele pingando na sua veia, ou troca por um gás. Acabou a cirurgia, ele fecha a torneira.
+E agora vem a surpresa: depois de uma dose, você acorda com remédio no corpo. Ele só saiu do seu cérebro e foi pro músculo e pra gordura. O fígado limpa o resto depois. E é rápido: mesmo depois de 8 horas pingando, a estimativa é que a quantidade no seu sangue caia pela metade em menos de 40 minutos.
+A volta costuma começar por baixo. Primeiro você respira. Depois tosse e engole. Só mais tarde você abre o olho e fala o seu nome.
+E como ainda tem remédio em você, nada de dirigir. Na Inglaterra, a orientação mais comum é esperar 24 horas. Tem hospital que pede 48. Pergunta pra sua equipe qual é o seu tempo.
+[BLOCO 5: O QUE CONTAR]
 [TELA: lista curta, um item por vez]
-Se você vai passar por uma cirurgia, leva uma lista para o anestesista. Todos os remédios que você toma, até os naturais e os suplementos. Alergias. Se você fuma, bebe ou usa alguma droga. E problema com anestesia, seu ou da família. Não pare nenhum remédio por conta própria: pergunta qual continua e qual para.
+Vai operar? Então leva isso anotado pro anestesista: todo remédio que você toma, até chá e suplemento. A sua alergia. Se você fuma ou bebe. E se você, ou alguém da sua família, já teve problema com anestesia.
+E não para nenhum remédio por conta própria. Pergunta qual fica e qual sai.
 [CTA FINAL]
-Então, da próxima vez que alguém falar "você vai dormir", você já sabe. Um remédio branco vai subir até o cérebro, segurar um portão aberto e cortar a conversa entre as regiões. E alguém vai respirar por você, se precisar, até essa conversa voltar.
-Me siga para mais dicas de farmacologia e curiosidades sobre a área. E se você quer ver outra viagem dessas, clica aqui: é o caminho do paracetamol, da boca até o xixi.
+Então, quando te falarem "você vai dormir", você já sabe: não é sono. É a conversa do seu cérebro que dá um tempo, e depois volta.
+Me siga para mais dicas de farmacologia e curiosidades sobre a área. E clica aqui pra ver a viagem do paracetamol, da boca até o xixi.
 Consulte um profissional de saúde para orientações.

@@ -23,3 +23,5 @@ Depois: pedir o ok para baixar, nomear 01.mp4 a 26.mp4 e montar com a narracao.
 - Clipes: `public/anestesia/01..26.mp4` (originais) e `v/` (60 q/s, para câmera lenta suave).
 - Render: `--public-dir=E:/remotion-temp/pub_anest` com TEMP/TMP em E:/remotion-temp.
 - Finais iguais à imagem que ela mandou: "ME SIGA" (logo + espaço do cartão do paracetamol) e "Consulte um profissional de saúde".
+
+- 29/12/2026: entregue. Clipes, narração e prévias locais apagados a pedido dela; ficaram o vídeo final, a capa e a descrição.

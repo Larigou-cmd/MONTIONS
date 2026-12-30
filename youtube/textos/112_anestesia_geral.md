@@ -39,6 +39,9 @@ Fontes: Brown, Lydic e Schiff, New England Journal of Medicine (2010); StatPearl
 
 #anestesiageral #propofol #cerebro #cirurgia #farmacologia
 
+**Tags (campo "Tags" do YouTube Studio):**
+anestesia geral, como funciona a anestesia geral, anestesia geral como funciona, propofol, o que é propofol, anestesia, anestesia geral é perigosa, acordar durante a cirurgia, jejum antes da cirurgia, medo de anestesia, anestesista, cirurgia, cérebro, consciência, GABA, coma induzido, efeitos da anestesia geral, anestesia animação 3D, farmacologia, farma exe
+
 ---
 
 ## Instagram

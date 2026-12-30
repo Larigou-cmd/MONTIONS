@@ -24,6 +24,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Sex 09/01 | Lei 8.080 Ep. 05 - arts. 15 a 19 (vídeo longo, só YouTube) | concursos |
 | Dom 11/01 | Lei 8.080 Ep. 06 - arts. 19-A a 19-L (vídeo longo, só YouTube) | concursos |
 | Qua 13/01 | Laxante todo dia faz mal? O maior risco é outro (versão corrigida) | pronto em 28/12 |
+| Sex 15/01 | Como a anestesia geral desliga o seu cérebro (vídeo longo 3D, só YouTube) | aprovado em 29/12 |
 
 ## YouTube (conferido em 15/12/2026: 54 Shorts e 6 longos publicados)
 

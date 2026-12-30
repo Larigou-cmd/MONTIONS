@@ -117,6 +117,7 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 109 | Semaglutida × tirzepatida (Gemini/Veo; textos revisados para o TikTok em 15/12/2026) | [109_semaglutida_vs_tirzepatida.md](textos/109_semaglutida_vs_tirzepatida.md) | sem capa |
 | 110 | Mpox: sintomas, como pega e quando procurar o posto (Palito pintado 3D do painel Edição com IA, final com o avatar) | [110_mpox.md](textos/110_mpox.md) | [capa_mpox.png](capas/capa_mpox.png) |
 | 111 | Exagerou na ceia de Natal? O estômago falando (clipes do Seedance 2.5 com fala do personagem) | [111_exagerou_na_ceia.md](textos/111_exagerou_na_ceia.md) | [capa_ceia_estomago.png](capas/capa_ceia_estomago.png) |
+| 112 | Como a anestesia geral desliga o seu cérebro (longo horizontal, clipes 3D do Kling 2.5 + cenas em código, voz Juliana) | [112_anestesia_geral.md](textos/112_anestesia_geral.md) | [capa_anestesia_geral.png](capas/capa_anestesia_geral.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

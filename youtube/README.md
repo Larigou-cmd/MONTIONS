@@ -119,6 +119,8 @@ Lembrete do rótulo de IA: TikTok "Conteúdo gerado por IA" · YouTube "conteúd
 | 111 | Exagerou na ceia de Natal? O estômago falando (clipes do Seedance 2.5 com fala do personagem) | [111_exagerou_na_ceia.md](textos/111_exagerou_na_ceia.md) | [capa_ceia_estomago.png](capas/capa_ceia_estomago.png) |
 | 112 | Como a anestesia geral desliga o seu cérebro (longo horizontal, clipes 3D do Kling 2.5 + cenas em código, voz Juliana) | [112_anestesia_geral.md](textos/112_anestesia_geral.md) | [capa_anestesia_geral.png](capas/capa_anestesia_geral.png) |
 | 113 | Anestesia geral não é sono (Short do 112: HUD neon com cenas 3D em three.js, voz Juliana) | [113_anestesia_short.md](textos/113_anestesia_short.md) | [capa_anestesia_short.png](capas/capa_anestesia_short.png) |
+| 115 | 7 sinais de golpe de calor (curto, HUD neon com cenas 3D em three.js, voz Juliana) | [115_golpe_de_calor.md](textos/115_golpe_de_calor.md) | [capa_golpe_de_calor.png](capas/capa_golpe_de_calor.png) |
+| 114 | Reunião dos órgãos no Réveillon: remédio com bebida (2 clipes do Seedance, vozes do ElevenLabs) | [114_reuniao_orgaos_reveillon.md](textos/114_reuniao_orgaos_reveillon.md) | [capa_reuniao_orgaos_reveillon.png](capas/capa_reuniao_orgaos_reveillon.png) |
 
 ## Lei 8.080 para concursos (YouTube, horizontal)
 

@@ -1,4 +1,4 @@
-POSTAR EM: quarta-feira, 20/01/2027
+POSTADO EM: 31/12/2026
 ONDE POSTAR: TikTok, Kwai, Instagram e YouTube
 
 ==============================

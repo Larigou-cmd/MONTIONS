@@ -3,7 +3,7 @@
 Montada em 15/12/2026 comparando o TikTok Studio (60 publicações) com `1 - Farma.exe\Vídeos prontos`.
 Dias fixos: domingo, quarta e sexta. Quinta = TBT (origem de remédio), opcional. Nas quintas 24/12 e 31/12 não há TBT (ela não quis um novo).
 
-No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos`, no formato `NN - Tema - dia - onde postar` (ex.: `01 - Deixou o remédio no carro - qua 16.12 - TikTok, Kwai, Instagram e YouTube`). Todo vídeo novo entra nessa fila, no próximo dia livre (o próximo é sex 22.01), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
+No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos`, no formato `NN - Tema - dia - onde postar` (ex.: `01 - Deixou o remédio no carro - qua 16.12 - TikTok, Kwai, Instagram e YouTube`). Todo vídeo novo entra nessa fila, no próximo dia livre (o próximo é qua 20.01), com o MP4, a capa e `Descrição.txt`. A reserva está em `Reserva - ainda não postados` e os já postados em `Já postados`. A pasta `Capas` foi apagada: cada capa está na pasta do seu vídeo.
 
 | Dia | Vídeo (arquivo em Vídeos prontos) | Por que nesse dia |
 |---|---|---|
@@ -18,6 +18,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Dom 27/12 | (vago: o laxante foi segurado para corrigir a fala) | |
 | Qua 30/12 | Losartana e anti-inflamatório (ou LosartanaAineHud) | |
 | Qui 31/12 | Reunião dos órgãos no Réveillon (pasta 19, pronto) | véspera de Ano-Novo |
+| Qui 31/12 | 7 sinais de golpe de calor (curto, HUD 3D) | JÁ POSTADO em 31/12 (estava marcado para qua 20/01) |
 | Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |
 | Dom 03/01 | Dengue e El Niño - por que a dengue pode voltar no verão | verão / dengue |
 | Qua 06/01 | Lei 8.080 Ep. 04 - arts. 8º a 14-B (vídeo longo, só YouTube) | concursos |
@@ -26,7 +27,6 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qua 13/01 | Laxante todo dia faz mal? O maior risco é outro (versão corrigida) | pronto em 28/12 |
 | Sex 15/01 | Como a anestesia geral desliga o seu cérebro (vídeo longo 3D, só YouTube) | aprovado em 29/12 |
 | Dom 17/01 | Anestesia geral não é sono (Short que leva ao vídeo longo; postar só depois do longo publicado) | aprovado em 30/12 |
-| Qua 20/01 | 7 sinais de golpe de calor (curto, HUD 3D) | aprovado em 31/12; calor do verão |
 
 ## YouTube (conferido em 15/12/2026: 54 Shorts e 6 longos publicados)
 

@@ -20,6 +20,7 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Qui 31/12 | Reunião dos órgãos no Réveillon (pasta 19, pronto) | véspera de Ano-Novo |
 | Qui 31/12 | 7 sinais de golpe de calor (curto, HUD 3D) | JÁ POSTADO em 31/12 (estava marcado para qua 20/01) |
 | Qui 31/12 | Carrossel: 7 sinais de golpe de calor (10 slides) | JÁ POSTADO em 31/12 |
+| Qui 31/12 | Infográfico: Calor extremo, o que fazer (foto única, só Facebook) | JÁ POSTADO em 31/12 |
 | Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |
 | Dom 03/01 | Dengue e El Niño - por que a dengue pode voltar no verão | verão / dengue |
 | Qua 06/01 | Lei 8.080 Ep. 04 - arts. 8º a 14-B (vídeo longo, só YouTube) | concursos |

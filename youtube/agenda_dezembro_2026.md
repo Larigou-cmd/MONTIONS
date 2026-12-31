@@ -21,8 +21,8 @@ No computador: cada vídeo agendado tem a sua pasta numerada em `Vídeos prontos
 | Sex 01/01 | Dengue - por que alguns remédios para dor são perigosos | verão / dengue |
 | Dom 03/01 | Dengue e El Niño - por que a dengue pode voltar no verão | verão / dengue |
 | Qua 06/01 | Lei 8.080 Ep. 04 - arts. 8º a 14-B (vídeo longo, só YouTube) | concursos |
-| Sex 09/01 | Lei 8.080 Ep. 05 - arts. 15 a 19 (vídeo longo, só YouTube) | concursos |
-| Dom 11/01 | Lei 8.080 Ep. 06 - arts. 19-A a 19-L (vídeo longo, só YouTube) | concursos |
+| Sex 08/01 | Lei 8.080 Ep. 05 - arts. 15 a 19 (vídeo longo, só YouTube) | concursos |
+| Dom 10/01 | Lei 8.080 Ep. 06 - arts. 19-A a 19-L (vídeo longo, só YouTube) | concursos |
 | Qua 13/01 | Laxante todo dia faz mal? O maior risco é outro (versão corrigida) | pronto em 28/12 |
 | Sex 15/01 | Como a anestesia geral desliga o seu cérebro (vídeo longo 3D, só YouTube) | aprovado em 29/12 |
 | Dom 17/01 | Anestesia geral não é sono (Short que leva ao vídeo longo; postar só depois do longo publicado) | aprovado em 30/12 |

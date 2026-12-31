@@ -628,6 +628,7 @@ import {
 } from "./maioridadeModelo/Video";
 import { VideoMaioridade, CapaMaioridade } from "./maioridade/Video";
 import { VideoMpoxFinal, CapaMpox, DURATION_MPOX } from "./mpoxFinal/Video";
+import { VideoOrgaosReveillon, CapaOrgaosReveillon, DURATION_ORGAOS } from "./orgaosReveillon/Video";
 import { VideoCeiaEstomago, CapaCeiaEstomago, DURATION_CEIA, FPS_CEIA } from "./ceiaEstomago/Video";
 import { DUR as DUR_MAIORIDADE } from "./maioridade/tempos";
 export const RemotionRoot: React.FC = () => (
@@ -2131,6 +2132,8 @@ export const RemotionRoot: React.FC = () => (
       width={1280}
       height={720}
     />
+    <Composition id="OrgaosReveillon" component={VideoOrgaosReveillon} durationInFrames={DURATION_ORGAOS} fps={30} width={1080} height={1920} />
+    <Composition id="OrgaosReveillonCapa" component={CapaOrgaosReveillon} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition
       id="CeiaEstomago"
       component={VideoCeiaEstomago}
